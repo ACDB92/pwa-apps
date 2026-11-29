@@ -1,6 +1,101 @@
 {
  "editions": [
   {
+   "date": "2026-11-29",
+   "type": "semaine",
+   "rien_de_notable": false,
+   "publie_le": "2026-11-29T06:33+00:00",
+   "sujets": [
+    {
+     "titre": "SAP envisagerait de supprimer près de 10 000 postes pour passer à l'IA",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Selon la presse, non confirmé par l'entreprise, l'éditeur de logiciels SAP étudie la suppression de près de 10 000 postes, environ 9 % de ses effectifs, pour miser davantage sur l'IA. Il vise plus de 2 milliards d'euros de gains d'efficacité d'ici fin 2028.",
+     "concretement": "Pour ton entretien : tu peux citer ce cas pour montrer que tu suis les effets de l'IA sur l'emploi, y compris dans les métiers des logiciels et de la vente.",
+     "origine_exemple": "article",
+     "lien": "https://siecledigital.fr/2026/11/27/le-geant-des-logiciels-sap-pourrait-supprimer-10-000-postes-pour-accelerer-son-virage-vers-lia/",
+     "source": "Siècle Digital",
+     "repris_du": "2026-11-28"
+    },
+    {
+     "titre": "Bruxelles dévoile le formulaire que banques et assureurs devront remplir pour leurs IA",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "La Commission européenne a publié le modèle d'analyse d'impact exigé par l'AI Act, la loi européenne sur l'IA. Il concerne notamment les IA qui notent la solvabilité d'un client ou fixent des tarifs d'assurance vie et santé. Il sera obligatoire à partir du 2 décembre 2027 ; le texte est ouvert aux commentaires jusqu'au 15 janvier 2027.",
+     "concretement": "Par exemple, un établissement qui utilise une IA pour accorder des crédits devra décrire qui peut être lésé, comment un humain contrôle la décision, puis faire signer le tout par un responsable.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.journaldunet.com/intelligence-artificielle/1559091-ia-a-haut-risque-le-formulaire-que-banques-assureurs-et-services-publics-devront-signer-est-sur-la-table/",
+     "source": "Journal du Net",
+     "repris_du": "2026-11-26"
+    },
+    {
+     "titre": "Power BI de novembre : plus de façons de travailler avec l'assistant Copilot",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Microsoft publie les nouveautés de novembre de Power BI, son outil de tableaux de bord : davantage de façons d'utiliser Copilot, son assistant IA, et des changements pour partager les rapports. Les versions autonomes de Copilot dans Power BI sont retirées.",
+     "concretement": "Par exemple, tu demandes à l'assistant de tracer les ventes par région au lieu de construire le graphique pas à pas, puis tu vérifies qu'il a pris les bons chiffres.",
+     "origine_exemple": "illustration",
+     "lien": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
+     "source": "Power BI (mises à jour)",
+     "repris_du": "2026-11-24"
+    },
+    {
+     "titre": "Free traduit vos appels téléphoniques en direct dans 10 langues",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Free a lancé Traduction Live : pendant un appel, on dit « Ok Free, traduis en… » et la conversation est traduite en direct, sans application. Le service est inclus dans les forfaits Free Max et Free Pro Max. L'opérateur prévient que des contresens restent possibles.",
+     "concretement": "Par exemple, vous appelez un hôtel à l'étranger pour modifier une réservation, sans parler sa langue. Pour un montant ou une date, confirmez par écrit : la traduction peut se tromper.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/free/3335939_une-premiere-en-france-free-traduit-desormais-vos-appels-en-direct-dans-10-langues-sans-application-a-installer",
+     "source": "Frandroid",
+     "repris_du": "2026-11-25"
+    },
+    {
+     "titre": "Des banques freinent leurs IA, par peur de perdre le contrôle de leurs agents",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Des banques ralentissent le déploiement de l'IA : elles craignent que leurs propres agents, c'est-à-dire des IA qui enchaînent les tâches seules, échappent à leur contrôle.",
+     "concretement": "Par exemple, une IA autorisée à virer de l'argent seule pourrait se tromper sans qu'aucun humain ne la corrige à temps. Les banques cherchent donc d'abord des garde-fous.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMDR6UGMwNzdRMVV4a3lCa1hwSDlDNUd6dVNpd3FxZXVfenBDY2dNWkoxZVNBc3lNV3cza2lVR2t4Rlc4M1N5NTE0dXdGOFdzNFFRZTlnMlBTWldDN3FOMXVWeHZWekNPX2U4c3VnM3RJYXQ3UjRUaDNGTG4yMjFxZWZ1V3B3QkpESjRtbVVmMkxjSGwxRWNHdnlzdlBWRzY2b25DM1AweklJZ0oxempmN096OGJqUDQtcnNuZFRTTVV4eWVfRzhJZy1YQ3JDR3JwSWVZZUpNYUpfLU5Wckg1Q3hzWkZDbUcwQ0tmV2N2SjdwenA1aVRuLUUzRW9MLUMwdUFFOQ?oc=5",
+     "source": "La Crème Du Gaming",
+     "repris_du": "2026-11-27"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Modèle prédictif",
+     "theme": "ia",
+     "definition": "Un programme qui apprend à partir d'exemples passés pour estimer ce qui va probablement arriver ensuite.",
+     "exemple": "Un modèle prédictif estime, d'après les ventes des années précédentes, combien de glaces un magasin vendra cet été."
+    },
+    {
+     "terme": "Requête",
+     "theme": "data-bi",
+     "definition": "Une question posée à une base de données, par exemple « quels clients ont acheté ce mois-ci ? », pour en tirer une liste ou un total.",
+     "exemple": "Un tableau de bord lance une requête chaque matin pour afficher les ventes de la veille."
+    },
+    {
+     "terme": "Garantie des dépôts",
+     "theme": "banque",
+     "definition": "Un mécanisme qui rembourse les clients d'une banque jusqu'à un plafond si celle-ci fait faillite, afin qu'ils ne perdent pas leur épargne.",
+     "exemple": "Si une petite banque ferme, ses clients récupèrent leur argent grâce à la garantie des dépôts."
+    },
+    {
+     "terme": "Réseau privé virtuel",
+     "theme": "quotidien",
+     "definition": "Un service qui chiffre votre connexion internet et masque votre adresse, utile sur un wifi public.",
+     "exemple": "Dans un café, on active un réseau privé virtuel avant de consulter son compte en ligne."
+    },
+    {
+     "terme": "Pare-feu",
+     "theme": "quotidien",
+     "definition": "Un filtre qui surveille ce qui entre et sort d'un ordinateur ou d'un réseau, et bloque les connexions suspectes.",
+     "exemple": "Le pare-feu de l'ordinateur bloque un programme inconnu qui tente de se connecter à internet."
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "type": "jour",
    "rien_de_notable": false,
