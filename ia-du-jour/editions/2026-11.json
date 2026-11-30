@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-11-30",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-11-30T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Une IA bancaire permet d'interroger ses données sans passer par un expert",
+     "pour": "Vous deux",
+     "usage": "data-bi",
+     "fait": "Un éditeur de logiciels bancaires lance une IA qui fonctionne à l'intérieur de l'environnement protégé de la banque, pour que les données sensibles n'en sortent pas. Une couche sémantique (un traducteur entre les données brutes et les questions posées) permet de dialoguer avec ses chiffres. Un client britannique revendique des gains de vitesse de 30 à 40 %.",
+     "concretement": "Une équipe a préparé le lancement d'un produit d'épargne en analysant plus vite les historiques et les segments de clients, sans attendre qu'un spécialiste produise un tableau de bord.",
+     "origine_exemple": "article",
+     "lien": "https://www.presse-citron.net/longtemps-freinee-pour-des-raisons-de-securite-lia-debarque-dans-la-banque-bienvenue-dans-lagence-du-futur/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Le Royaume-Uni fixe des limites à l'IA qui gère l'argent des particuliers",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Le Royaume-Uni encadre l'usage de l'IA dans les finances personnelles. Le motif : les agents, c'est-à-dire des IA qui enchaînent les tâches seules, peuvent brouiller la frontière entre les activités régulées et celles qui ne le sont pas.",
+     "concretement": "Par exemple, un assistant qui range tes comptes pourrait t'orienter vers un placement : à partir de quand doit-il suivre les règles d'un conseiller financier ?",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQWTEwZExaR2k4UzhFcWdaQnF1dlR4aW5peE5wWmxLR0MxRWJBcWx5WkdDUjFhRHFYRk5tUTV2X3hobHQ0V2pRbVlUaE00dUhueEtRZmpBdUZIUTFpNlQ4SWtZX1FjUVpOZ2N2aG85VEktdFpSblF3Zm50c1hWbXBNcjIyU0kzdXVMOVQ3YlBXTkxNcVJVeVJUTmNQWExPQ09WMVhxc29LdjNDbjZib0UxMzZTUXVKN2ItRUk4YmFGLV9NenR3Rmc5ZkRmWmhHV1ZjRFRscm93NTVSUzA3MFV2TnZERllqb3hFaGh4Wm9WQklBX3lNMjJQWmlyWEJXM2FFcFBhcDlpejA4MW5FdHRzSXBjUFVyeVM4TTJtWWYwUGxrOVhTVGF4ZHF2UVJiOTZhamZYOWNEUnpSQTNieEFOT2tQYUVQWXR0?oc=5",
+     "source": "Les Echos"
+    },
+    {
+     "titre": "Un faux justificatif d'identité sur téléphone suffit pour récupérer un colis",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "À La Rochelle, un inconnu a retiré l'iPhone d'un autre dans un point relais avec une fausse carte d'identité affichée sur son téléphone, dite falsifiée par IA. Une simple image à l'écran ne prouve rien : la vraie carte numérique s'anime quand on incline le téléphone.",
+     "concretement": "L'article rappelle qu'un commerçant peut basculer l'application officielle en « mode vérifieur » pour contrôler l'authenticité des données.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/os/ios/3345367_fausse-carte-didentite-par-ia-comment-un-iphone-a-disparu-dun-point-relais",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Les femmes occupent 63 % des postes les plus exposés à l'IA",
+     "pour": "Vous deux",
+     "usage": "entretien",
+     "fait": "Les femmes occupent 63 % des postes les plus exposés à l'IA, c'est-à-dire ceux où l'IA peut déjà faire une part du travail.",
+     "concretement": "Par exemple, à un recruteur qui demande ce que l'IA change pour l'emploi, vous pouvez répondre que l'effet n'est pas le même selon les métiers, ni selon les personnes qui les occupent.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNS10SlhFb3JDTWVxOTZOdWhHY2o5WWk0RXpUOEJta0s2MFdFREJSZGQ0UXNGZzZNSmp4ZHdxd1FaVW9kSS1nQ2pic3dWRVdKdEQtNUNSR2psLTFZSWh3UzBESlNyYkJaVHZjaHp5czNLUENyc2RFSm9STGVrem0zeG5ESE5tR2YxSFlmNWNFNVp0RGNoaE45YVZva1Y5d3RPeUtyeQ?oc=5",
+     "source": "Clubic.com"
+    },
+    {
+     "titre": "Le patron de Nvidia auditionné cette semaine par le Congrès américain",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Le patron de Nvidia, le géant des puces d'IA, doit répondre cette semaine aux élus américains. Les questions portent sur la vente de puces à des intermédiaires soupçonnés de les avoir fait passer en Chine.",
+     "concretement": "Par exemple, ces puces sont les moteurs des IA : si leur vente se resserre, la disponibilité des outils que vous utilisez peut changer.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "source": "The Verge"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Anthropic lance Claude Ship, qui fait valider le code par l'IA",
+     "lien": "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html",
+     "source": "Numerama"
+    },
+    {
+     "titre": "Samsung préparerait son premier robot humanoïde pour le salon CES 2027",
+     "lien": "https://www.frandroid.com/events/ces/3345375_samsung-prepare-son-premier-robot-humanoide-pour-le-ces-2027-avec-une-arme-secrete-inspiree-des-galaxy-z-fold",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Huawei place son assistant IA au centre de l'écran d'accueil du téléphone",
+     "lien": "https://www.frandroid.com/os/harmonyos/3344781_la-ou-apple-et-google-cachent-encore-lia-derriere-un-bouton-huawei-lui-offre-la-meilleure-place-de-lecran",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Des robotaxis chinois roulent désormais au Luxembourg, près de la Lorraine",
+     "lien": "https://www.frandroid.com/survoltes/voitures-electriques/3344937_robotaxis-chinois-bolt-lance-des-voitures-autonomes-aux-portes-de-la-france",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Les banques d'Europe et d'Asie vont dépenser plus pour rapatrier leurs données",
+     "lien": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPbTBicmFldmxBSnZIcjQ5SlVHUGJPSnUtRW5EVEdVYVNSYXZ0UTJrSGh3X0Qzak5fWmMzTzk2elB3VTBaRU4ta2hqQ2ZtQjJEaGxCNlZJRkVucnRRV1J0V2E5T3oxR2U2aVppMnk0RkZYMmlfMjU0MnIzUWI4bEVoSkUtYURLejUxemw4UE9INXpTQXU3ZHhkSmpnd2RHSzF5OTdFSUNreXA1RzJselI3OGpUY3VzY29VZkJlZmNFWUt5c2xJTjJneFZzcEtMM2xQeWxJdEVpd2Y2Ni1DeFFGb0JoeWNIUUtoN0luNG5fX2tHSDNCVEhZUHJDZ3JtQlpOVzBnLXdoYW5SYjRjRE5HSkc4NnJzQTBDN2YzdlkxSTdVOElyV2VCNmlNNUEzdk9xVzhkYkZEcVZwQ1Z0ZTVBdkRGNlZJeElIVnRsbGhud29DNEhwMDRoVXQtN0RudGJlSllyWjBPdU9YNVNldnFN0gH0AkFVX3lxTE1KaXRfcTdZbmpabnZWNDhzdjhaMldkSTk1WUxXcVVoQk15c0VFM1JfdnY3eERhcnRXNnBNSDhyQzRSUkFtS1BnS2JmQU1ZUC10MFlSd1FFNjQxUHExcllKU1pJcjl5eXJfVjFKa2s4Ri11OGY1WllGODVTU1NHTDVDSm5tbkFqX3RNTHZDNGljTnVKNVphd3hxbnNfVkJGUVNVdkt6Q0E4UGVpN2YyeVdOdUhNZDlFM0VNUUFybVZvaUZ5Z1lBQ3hsN083N2lIRTk5RVlCVTJfNnFvU2pIcUhqQXNweTRxc1NIU282TW56dWliWlB0UlNCVHc5Z3I1ek9sbnJZbDhwc1p5X09HanJvMzk0RjhVYVpoNHVmWmVVQlNXamJZZVJ6QTB0WGg1V3BoN21kQWNNTG1jOG9ueU93Zm1CZ3NCQ3JPNkxGc05zZGZadUZaMUFQVDVrZF9nTm42d1llRi02di1ma1d6cFNRYTY5Ug?oc=5",
+     "source": "Boursorama"
+    },
+    {
+     "titre": "Les limites américaines sur les puces d'IA menacent le crédit des banques de Singapour",
+     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMG1JQ091b2wyZ3dhR041N0ttQ3RyN0t2SFlkSV96dEhweVN5QWxxZ3Bjd3hlNkxSVi1RaEU3RS0tVHpwMTBubkhUaFlDeHkxaFdzb1FPS0FLMFVyOE9mRElkNW5Vb2RydFlFSWtESHpZVXNlb19fWXZHdC1rN0NVMFphcVZZQ2pJOVVRaktmTXFwM1hhSmwxMjRyaURTdk9RM2NqRnVOVW0tVEhNLXctQlE0M3BxZ2JndlYyM0FuOXd1ZkxLeXhkdmtDUjhMRTVENU4wWkxONUEyZExnMmtrRlE3R0oyU2lGWGFuR3h3?oc=5",
+     "source": "IDNFinancials"
+    },
+    {
+     "titre": "Des experts craignent que l'IA menace les systèmes de chiffrement du monde",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa0NtRVBqdkRYWm9rZEJNckVma1pUM1d0NnlJM2Ywam9HNGxVQ2k1S0RGU2xtakR3cnBjQzJUWXV2R1E1OHpOLWRUM0ZhMEJ6OElMenlZQl9oMTBqVS03NW5OQ1ZuYTVvVTZYRlRyQ2pFV0g0TGJTT2d2YncxWjVHQnNMMkJrSlZYa3FHeXpjOHNSLWwwSDU4ZGU2ZGpVOHNWb3c?oc=5",
+     "source": "Vietnam.vn"
+    },
+    {
+     "titre": "Une IA utilisée pour enregistrer des rendez-vous amoureux à l'insu des personnes",
+     "lien": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+     "source": "TechCrunch"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "IA multimodale",
+     "theme": "ia",
+     "definition": "Une IA capable de comprendre et de produire plusieurs types de contenus à la fois : du texte, des images, du son ou de la vidéo.",
+     "exemple": "Vous photographiez un graphique et vous demandez à l'assistant de l'expliquer à voix haute."
+    },
+    {
+     "terme": "Source unique de vérité",
+     "theme": "data-bi",
+     "definition": "Un endroit de référence où se trouve la version officielle d'une donnée, pour que tout le monde travaille avec les mêmes chiffres.",
+     "exemple": "Deux services annoncent des ventes différentes : sans source unique, personne ne sait qui a raison."
+    },
+    {
+     "terme": "Résidence des données",
+     "theme": "banque",
+     "definition": "Règle qui impose de garder certaines données dans un pays ou une zone précise, et non sur des serveurs situés n'importe où.",
+     "exemple": "Une banque doit prouver que les dossiers de ses clients restent hébergés en Europe."
+    },
+    {
+     "terme": "Identité numérique",
+     "theme": "quotidien",
+     "definition": "Une pièce d'identité qui vit dans le téléphone et qu'on présente sous forme électronique, avec des moyens de vérifier qu'elle est authentique.",
+     "exemple": "Au guichet, on montre sa carte depuis l'application plutôt que le plastique."
+    },
+    {
+     "terme": "Lac de données",
+     "theme": "data-bi",
+     "definition": "Grand espace où l'on stocke des données de toutes sortes, brutes, avant de décider comment s'en servir.",
+     "exemple": "Une entreprise y dépose ses fichiers de ventes, ses courriels et ses enregistrements d'appels pour les analyser plus tard."
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "type": "semaine",
    "rien_de_notable": false,
