@@ -1,0 +1,126 @@
+{
+ "editions": [
+  {
+   "date": "2026-12-01",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-01T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Anthropic repousse son prochain modèle d'IA par sécurité et réclame une loi",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Anthropic, créatrice de Claude, repousse d'au moins six semaines son prochain modèle d'IA (le programme qui fait fonctionner l'assistant), le temps de mieux le sécuriser. Son patron demande une loi qui imposerait ce frein à toutes les entreprises du secteur.",
+     "concretement": "Par exemple, c'est un constructeur de voitures qui retarde un nouveau modèle pour refaire ses essais de freinage, alors que ses concurrents continuent de vendre les leurs.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3346933_six-semaines-de-retard-anthropic-a-fait-expres-de-repousser-la-prochaine-version-de-claude",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Anthropic dément avoir cassé le chiffrement qui protège les banques en ligne",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Après des rumeurs d'une IA capable de casser le chiffrement (le code secret qui protège données et paiements), Anthropic publie ses travaux : ils n'ont pas de conséquence concrète pour les systèmes de sécurité actuels. Des experts indépendants confirment, mais conseillent de passer aux protections prévues contre les futurs ordinateurs quantiques.",
+     "concretement": "Par exemple, si un client inquiet t'interroge sur la sécurité de son compte, tu peux répondre que rien n'a été cassé, mais que les banques doivent préparer leurs nouveaux verrous.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.presse-citron.net/anthropic-rassure-decouverte-cryptographie/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Amazon lance un tableur où l'IA travaille dans le même fichier que vous",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Amazon présente un traitement de texte, un tableur et un outil de présentations où un agent (une IA qui enchaîne les tâches seule) modifie le fichier avec vous. Le tableur gère plus de 500 fonctions et se met à jour seul quand de nouvelles données arrivent.",
+     "concretement": "Les changements de l'IA apparaissent en suivi des modifications, comme ceux d'un collègue : tu acceptes ou tu refuses chacun, en voyant s'il vient d'une personne ou de l'IA.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/marques/amazon/3346731_aws-quick-amazon-lance-docs-sheets-et-slides-une-suite-bureautique-pensee-pour-lia-et-concue-avec-lia",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Doctolib prépare un assistant IA de santé, activé seulement avec votre accord",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Doctolib annonce un assistant IA pour préparer un rendez-vous, comprendre un traitement ou poser des questions de santé. Il ne sera activé qu'avec votre consentement, et l'historique de santé actuel disparaîtra si vous refusez.",
+     "concretement": "Vous verrez deux demandes d'accord à l'écran. En cas de refus, l'historique est supprimé sous trente jours, après un délai pour le télécharger ; les données restent chiffrées et hébergées en Europe.",
+     "origine_exemple": "article",
+     "lien": "https://www.presse-citron.net/doctolib-va-lancer-une-ia-qui-vous-donne-des-conseils-de-sante-et-repond-a-vos-questions-medicales/",
+     "source": "Presse-citron"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "OpenAI réclame aussi des limites à l'IA, sans dire lesquelles",
+     "lien": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "OpenAI contre-attaque en justice et accuse Apple d'avoir volé des secrets",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Apple s'allie à des médias pour que Siri réponde mieux",
+     "lien": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Nvidia renforce ses contrôles pour que ses puces n'aillent pas dans des pays interdits",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Des données de candidats à un examen américain volées, peut-être avec une IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Les achats confiés à une IA restent rares, mais les habitudes se forment",
+     "lien": "https://www.americanbanker.com/news/a-holiday-for-agentic-payments-not-yet-but-the-seeds-are-there",
+     "source": "American Banker"
+    },
+    {
+     "titre": "La banque centrale d'Australie alerte sur les cyberattaques fondées sur l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORFY0T2JQb3FpWWFjRlpsNWNNZTZWd0lobXpfb0w2RWZZeGt0NV82VGdSWVgwbzNPRzdNelF2SUxsUkNvWHlEUDJ5U0NfVngySS1KWWFxZzl6TU5GSDdUQVVhWlNPTDF0ZTUzNkZRQ2V2LU55LWUwM3QxYk5LajZTZmRjTWh3TmdMMmpzM1RyaTh3NHlzX3AtVUtwNnRHYVlUODZLVEFKU01neXZiQXVia08xd3c1NnUyZFVLZFRTZU9pNDlWSGFxZHBzbjFnZl9qR284bTFwVmNJUQ?oc=5",
+     "source": "IDNFinancials"
+    },
+    {
+     "titre": "Une grande banque française nomme un responsable de l'IA pour sa banque commerciale",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM3QwekxsOW1tWWVqU2pNbWpETlRYZW5FNW5oYWVCOXY3N1k3a2l1VEVQdl9aZWJYYl9hc0JhcjQ3eXVycGFpUFIxZHlDUlZwZnhaMWlheTVNX1lPSlVjVi1VTVgyUm1yVzRrN0Z2eVJaQWVTVGZuNG9sZUtlSnIzVl9rUEtmN19TelBYekhBT3ZaWVJjd1ppeUNfQ1Y0UDR3dDN3eUVjTQ?oc=5",
+     "source": "La Revue du Digital"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Fenêtre de contexte",
+     "theme": "ia",
+     "definition": "La quantité de texte qu'une IA peut garder sous les yeux en même temps pour répondre. Au-delà, elle oublie le début de la conversation.",
+     "exemple": "Si vous collez un très long rapport dans l'assistant, il peut en oublier le début quand sa fenêtre est trop petite."
+    },
+    {
+     "terme": "Métadonnées",
+     "theme": "data-bi",
+     "definition": "Les informations qui décrivent une donnée : qui l'a créée, quand, d'où elle vient, ce qu'elle contient.",
+     "exemple": "Dans un tableau de ventes, la date de dernière mise à jour et le nom du service qui l'a rempli sont des métadonnées."
+    },
+    {
+     "terme": "Piste d'audit",
+     "theme": "banque",
+     "definition": "La trace écrite de chaque opération et de qui l'a faite, qui permet de la retrouver et de la contrôler après coup.",
+     "exemple": "Pour comprendre une erreur dans un virement, le contrôleur relit la piste d'audit étape par étape."
+    },
+    {
+     "terme": "Chiffrement",
+     "theme": "quotidien",
+     "definition": "Une façon de brouiller un message avec un code secret, pour que seul celui qui a la clé puisse le lire.",
+     "exemple": "Le petit cadenas du navigateur, quand vous payez en ligne, signale que vos échanges sont chiffrés."
+    },
+    {
+     "terme": "Fuite de données",
+     "theme": "quotidien",
+     "definition": "Quand des informations personnelles sortent d'un service par erreur ou par piratage et peuvent être vues ou revendues.",
+     "exemple": "Après une fuite de données chez un site marchand, on change son mot de passe et on se méfie des faux messages."
+    }
+   ]
+  }
+ ]
+}
