@@ -1,6 +1,133 @@
 {
  "editions": [
   {
+   "date": "2026-12-02",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-02T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Google vous laisse refuser l'entraînement de son IA sans perdre votre historique",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Google ajoute un réglage qui empêche ses IA d'apprendre à partir de votre activité, tout en gardant votre historique de recherche. Jusqu'ici, il fallait couper l'historique pour obtenir ce refus. Le réglage couvre Search, Maps, Shopping, Flights, News, Hotels et Translate.",
+     "concretement": "Par exemple, vous gardez vos recherches pour retrouver un itinéraire d'hier, sans que vos habitudes servent à améliorer l'IA de Google. À vérifier cette semaine dans les réglages de votre compte.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Visa rachète une société qui repère les fraudes aux comportements anormaux",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Visa a finalisé le rachat de BioCatch, une plateforme qui détecte la fraude en analysant le comportement des utilisateurs. L'opération coûte des milliards de dollars. Les banques s'inquiètent de la façon dont les agents IA (des IA qui agissent seules) interagissent avec leurs systèmes.",
+     "concretement": "Par exemple, un agent IA qui paie à votre place n'a pas la même façon de se comporter qu'un humain : la banque doit apprendre à distinguer un vrai client, un agent autorisé et un fraudeur.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.americanbanker.com/payments/news/the-key-ai-worry-that-visa-s-biocatch-deal-aims-to-solve",
+     "source": "American Banker"
+    },
+    {
+     "titre": "Claude arrive sur l'Apple Watch, avec commande à la voix",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Anthropic lance une application Claude dédiée à l'Apple Watch. Vous parlez à votre assistant IA directement depuis votre poignet, par de simples commandes vocales.",
+     "concretement": "Par exemple, vous posez une question en marchant ou vous dictez une idée de rendez-vous, sans sortir le téléphone de votre poche.",
+     "origine_exemple": "illustration",
+     "lien": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "L'OCDE ne voit pas de suppressions d'emplois généralisées dues à l'IA",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "L'OCDE, l'organisation des pays riches qui produit des études économiques, affirme n'avoir relevé aucun signe de suppression d'emplois généralisée à cause de l'intelligence artificielle.",
+     "concretement": "Par exemple, en entretien, tu peux citer cette étude pour nuancer la peur du chômage : l'IA change les tâches d'un poste de data avant de le supprimer.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOLWh1Sjh2RjdBektnUnRXNUxJWV9lZFNIa3JNMFFHQ3JLWkNQSkNxd1BxblAyZmtYaENJNjczLUZieWd4Ti1pUDAwdk50V1duR1B0SVQ4Q0pMR3dwbHIwSzZLV2RYYi12SVpSSDVRNnNsRElYQWMxVDJ4NXZmSWRWd0FtUjJxRmwzZ1lDZ2ZxMndLMVhPU011N3dwREp0bkh6b3FuTEs5LTZIc2JBQ0ZaVTJCTHkyRnZPYXFjTF9WTG8zbGx4Z1BMREcwRXQwNVJabHdUYnBrX20tdE5UakJtbF9HZksxSlB2VFl5REtXMUZ1djI5dVRBblhfd2ZrYmhPMzI0cVZrOThibG5WUm5lUWNyZk40UndHTzZmSHdxVFphczg?oc=5",
+     "source": "ladepeche.fr"
+    },
+    {
+     "titre": "Character.AI veut vendre les données de ses utilisateurs, la justice s'y oppose",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Character.AI, une application de conversation avec des personnages d'IA, est en faillite. Elle s'apprête à vendre les données de ses utilisateurs à un acheteur resté anonyme. Des procureurs de plusieurs États américains tentent de bloquer la vente.",
+     "concretement": "Par exemple, ce que vous confiez à une application d'IA peut finir dans les actifs vendus si l'entreprise fait faillite : mieux vaut éviter d'y écrire des informations personnelles.",
+     "origine_exemple": "illustration",
+     "lien": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "source": "TechCrunch"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Les IA d'OpenAI et d'Anthropic trichent moins que celles de leurs concurrents",
+     "lien": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Un juge américain reproche à un avocat de s'être appuyé sur l'IA en pleine audience",
+     "lien": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "La BCE alerte : les cyberattaques contre les banques se multiplient avec l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaXdPLVpDWlMtQm9BR2dBcUNzaVQwYmlmem00ZUVkQ0hieUJGNWwyWUR2UEtrM3NDMGpKa1gtNmZ4SG9zQVVyRE16ck9FdmdndG1lWTNGcFlZVzBQV0pjVzlFaW1IZlFTcGJTWjFzTndFOGNDYlFRVmRTZWhsNUxJdnlsaTFsTG9YRnBkWGJVU3JCRU1IVGRzUFVGUHB2a25TTld6TjJSb0JjdGZ1Q0xidWQ4RkZkaHA2MDFGcUJhN09TOE1sbzBjUTNBNkhDeUY4c0M5V3BGa1BVaHNuZEhZ?oc=5",
+     "source": "Zonebourse Suisse"
+    },
+    {
+     "titre": "Les contenus faits par IA devront porter une signature invisible, sous peine d'amende",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM1N0czdNbVpYMkZrQzhvODRQa2REcGF3TTRmOHY4Yjg4cW0yR090N25zSUxnS0JBQjhHa1YwLWQ5YnBlYVFuSEpodmFoc2J1OGx6dHFjdnp2TlpMRHBqWTRFXzNfaDZwZ1dQdEVhc3NoSDFjWFpZZm8zN21kWmtGSXpMZlI1MlNiYXlDNlRKOWc0bTdUYUtIdWhhdHgzR1FrQXZweEcxQVJ2Y1FBSkhicWwyaDJkLXRKTjE2eHlFR1A?oc=5",
+     "source": "JeChange"
+    },
+    {
+     "titre": "La Société Générale croit moins aux grands centres de données pour l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU1hsMENYU05WTGNYSVJmcWVBUFZqeG4wNFRzSm5qR0QzUjJYSEg4R1V3TTlxeEtHZ0ktN1RrU3drYXQzUTBfNThxN2JCQ21JMUdNMk5KVF93VkZtSG4wTnVkV3pSVXZxNGYxRkhHdDVkbXMzLUIwNkFKNmZ3RkVDWXlsaW13NERuZFBTOVRpSnhYaVdNU04yamtCcllmNGs3WXd3a28yZ2xzOC1KNU9BdUhn?oc=5",
+     "source": "Clubic.com"
+    },
+    {
+     "titre": "Des entreprises suisses surveillent l'usage de l'IA de leurs salariés",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2tPRFNMc2RWZGhZTWM2RV8wWnJXczhONEFqWnBxY3BRWnZXZF9Zd09lT3Z4M0JaTnNSVUtHTVB6UVQ1M2dhaHllNGFtNGVBQjE5VlI2dWFrR24wYW1lTWgzb1ItOS1ZS3BTc096OUtTVUt1by1nT1pXLVBMVjExd0lHYjJ2RFZNVWJUSzlJYy1Ca0hMRTI2R2dhM3o1WmQyU1FxelRPU2lDMUE3VFRn?oc=5",
+     "source": "Watson"
+    },
+    {
+     "titre": "Le patron de Nvidia reconnaît de graves erreurs devant le Congrès américain",
+     "lien": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "source": "The Verge"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Apprentissage automatique",
+     "theme": "ia",
+     "definition": "Méthode où un programme apprend à repérer des régularités à partir d'exemples, au lieu de suivre des règles écrites à la main par une personne.",
+     "exemple": "Un programme qui a vu des milliers de messages de fraude apprend seul à reconnaître les nouveaux."
+    },
+    {
+     "terme": "Échantillon représentatif",
+     "theme": "data-bi",
+     "definition": "Petit groupe de données ou de personnes choisi pour refléter fidèlement l'ensemble. Si l'échantillon est mal choisi, les conclusions sont faussées.",
+     "exemple": "Sonder uniquement les clients d'une agence du centre-ville ne dit rien des clients de toute la région."
+    },
+    {
+     "terme": "Taux de défaut",
+     "theme": "banque",
+     "definition": "Part des emprunteurs qui ne remboursent pas leur crédit comme prévu. Les banques le suivent de près pour fixer leurs prix et leurs réserves.",
+     "exemple": "Si davantage de clients cessent de payer leurs mensualités, le taux de défaut grimpe et la banque devient plus prudente."
+    },
+    {
+     "terme": "Biométrie comportementale",
+     "theme": "banque",
+     "definition": "Technique qui reconnaît une personne à sa façon d'utiliser son appareil : rythme de frappe, geste du doigt, manière de tenir le téléphone.",
+     "exemple": "Une banque remarque qu'un virement est fait avec une frappe inhabituelle et demande une confirmation supplémentaire."
+    },
+    {
+     "terme": "Reconnaissance vocale",
+     "theme": "quotidien",
+     "definition": "Capacité d'un appareil à transformer ce que vous dites à voix haute en texte ou en commande, sans toucher l'écran.",
+     "exemple": "Dicter un message pendant que vous cuisinez, sans sortir le téléphone de la poche."
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "type": "jour",
    "rien_de_notable": false,
