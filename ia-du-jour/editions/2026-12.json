@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-03",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-03T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "ChatGPT Dots, l'assistant toujours actif, arrive en France",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "OpenAI ouvre Dots aux abonnés ChatGPT Plus, en France et en Europe. Dots est un agent, c'est-à-dire une IA qui travaille seule en continu et vous propose des actions sans attendre vos questions. Il était jusqu'ici réservé aux offres plus chères.",
+     "concretement": "Par exemple, il peut repérer un voyage prévu dans votre messagerie et vous suggérer des billets moins chers, sans que vous ayez rien demandé. À vous de décider ce qu'il peut consulter.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Instagram et Facebook écartent les fausses images d'IA non signalées",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Meta étend ses règles : les images réalistes créées par IA doivent être signalées comme telles. Sinon, elles ne seront plus proposées dans les recommandations. Les vidéos et les voix réalistes l'étaient déjà.",
+     "concretement": "Par exemple, une photo très réaliste d'un événement qui n'a jamais eu lieu aura moins de chances d'arriver dans votre fil, mais ce filtre n'attrape pas tout : gardez un doute.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Des IA attaquent Shadow pour voler ses cartes graphiques",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Le service de jeu vidéo à distance Shadow a tout éteint face à une attaque menée par des agents IA, des programmes qui agissent seuls. Ils convoitaient ses cartes graphiques, des puces très demandées pour faire tourner l'IA. Selon son directeur technique, les données des abonnés sont intactes, mais 5 000 serveurs doivent être vérifiés un par un.",
+     "concretement": "Par exemple, un service que vous utilisez peut être coupé plusieurs jours, non pas parce que vos données sont visées, mais parce que ses machines intéressent des pirates.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/produits-android/console/cloud-gaming/3350915_shadow-attaque-par-des-agents-ia-son-directeur-technique-sexplique-enfin",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "ABN AMRO s'allie à Taktile pour changer plus vite ses règles de crédit",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "La banque ABN AMRO s'associe à Taktile pour optimiser et accélérer les modifications de sa politique de crédit grâce à l'IA. Ces règles décident qui obtient un prêt et à quelles conditions.",
+     "concretement": "Par exemple, quand une banque veut resserrer ses critères parce que les impayés montent, une IA peut tester l'effet du changement sur les dossiers passés avant de l'appliquer. Tu peux en parler à tes clients.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85NlZNYjFJUS1sVDBBLVVGZVQtNnZlc2lhVEgycTZNSDlaZVJIUTJRVExaSXVlVUdzZzJuREtNUEFyRE1BbXlONENmclZnc1A1QzBTSUUzZFhGLUZzelUwZXo2eHB0OGs?oc=5",
+     "source": "Business Wire"
+    },
+    {
+     "titre": "Un salarié sur cinq utilise l'IA chaque jour, selon DécisionIA",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Selon l'étude DécisionIA, un salarié sur cinq utilise l'IA chaque jour au travail. L'usage est donc régulier, sans être encore la norme.",
+     "concretement": "Par exemple, en entretien, on peut citer ce chiffre pour montrer qu'on suit la place de l'IA dans le travail, puis dire comment tu l'utilises toi-même pour analyser des chiffres.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzZ4Zk1hX1RLTll3aVcxbE5PZzBvbDhJQ0pVWjlLMjhxVmQzN1RuMjRzTC1zNkEwSFhmN05vNU8wT1duaVVxSlJzN081NEZwV3N4ZUt3V3dhTGJ2d1RjQXBLejRqcUI2Z3BfQ0VsOU9wUEtrZlBfZkJjQXppWWNtYlRpMFRwYkxMT25lR1FFTQ?oc=5",
+     "source": "Brief IA"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Google accélère la réponse vocale de Gemini 4 Live, avant ses lunettes connectées",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3351065_fini-les-blancs-genants-avec-gemini-live-google-fait-chuter-la-latence-vocale-a-039-seconde",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Amazon lance Ergo, une IA ouverte pensée pour les entreprises",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc2w0R21PS25hZkZkVWx0YVUzSEo4T2ZuSVk3TUx0TGdwVndaOWZENGI2a1V4UDdqc09PWkhwR3JPME84Q3B1R1NlLS1Jb0d4QnN2U2VycWJGVlZaQ05XV3MtSzFJMkF4WERVSnN4UGRPVVVCakRodElNU2M0VTB1SjBwbUt0Z0ZsZEFTdmZpei1TdlhLVWg0bjJaeDNZUQ?oc=5",
+     "source": "Euronews.com"
+    },
+    {
+     "titre": "Emmanuel Macron veut que les géants de l'IA répondent des dérives de leurs modèles",
+     "lien": "https://siecledigital.fr/2026/12/02/pour-emmanuel-macron-les-geants-de-lia-doivent-repondre-des-derives-de-leurs-modeles/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Selon un sondage, 44 % des Français interrogent une IA sur leur santé faute de rendez-vous",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYmU2VlhfMXhNVkJ2bDdQV0d2ZDZHeXBhLVR1bTNhQlZKNGVxRGJjZkd2Tk5TSndsTjA2NmFpZFhmbl9yQndFc29fWWEzZXFKZW5UWnhmZ3QtUFJSSmUyZXhNeFJoSWphMV9uU1ZjQ1dIOF8wZDVNUmpFNTJvN01zaGtMUS1vakFQUnBQQzN2M05tQTduZW1PR09iQmpUM19FZHR5TWRyd2JJODBVeGtDUTFvb2libTNMT2Ew?oc=5",
+     "source": "JeChange"
+    },
+    {
+     "titre": "La Banque d'Angleterre s'inquiète de 4 000 milliards d'engagements liés à l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQUU2RmFqaWdPZWthRWY4U3R1eXI5eTRyYWNoYnFUNnhidHQ3bUVvRDB1TjltQXdKbXY4MTZWbFZQNC1wdE9STnhZLTV4S2RXVGV5cGVpTE5lX0F2NHBSMFFRd1d3cFVxUmhSa2FaY1N4TUJIWFBjZy0zWWJOZS0tYQ?oc=5",
+     "source": "ITforBusiness.fr"
+    },
+    {
+     "titre": "Les banques centrales utilisent presque toutes l'IA, selon un sondage",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQzFXV054MGRqekVKV3UyTFI3Y3VhNlZ1R091bUJ6QjdUSHl2MWg2T0JSb2t2Um4xdjFZQkxBZ29mNzhfbG1pZ1lMajdtRHp2QVJ6UUtWajVJZHZvUmRzLTBpYkN5VjdtakRLQm9JUFRwaVRRRHFvdXF1a1lLSklWbDEzSzUxeWh1MGxGX1FGSUFoNW5q?oc=5",
+     "source": "Mezha.net"
+    },
+    {
+     "titre": "La Banque Scotia alerte sur les risques de cyberattaques liés à l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFlMajZfWDF3enNoOGM1QjFYN1N0d0tpNzJHZ1JWb1pyT1BoZDhIZS1JQjFyeXRzRm1UY0oyWFJkY0RIN2gtYW1YdU9ZRlZQcHJ3YjFaUW1ZTDMxTFVzU1ZZZ3RCS2FkTmszcXJ4YXlickhpWUc4ZU4ycDJxXzJPTXZHczJ4UXJabU4zVWVYeHdIRUV3MkxOdGhOT0pneUpsdzJKM2UyaW5YU1lSZHVnMGNKZGNwTmtVdDFjUzNTUTdxVkxC?oc=5",
+     "source": "Canadian Mortgage Trends"
+    },
+    {
+     "titre": "Amazon et Endava lancent des agents IA destinés aux banques",
+     "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pQVlIRkhpajFxQWlWZi1WWlE4bHJEYU5hOU5WbjFCcENiRVNIejlfZXlnSExEblpKdlFQdm94MU84bS1oWEFoY2VOZlFkNE1LWkE5dGpnVkJMcUxUTFRUOXNYYlRrMGc?oc=5",
+     "source": "lebigdata.fr"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Agent conversationnel",
+     "theme": "ia",
+     "definition": "Un programme avec lequel on échange par écrit ou à la voix, comme avec une personne. Il répond aux questions mais n'agit pas forcément à votre place.",
+     "exemple": "Le petit assistant qui répond dans la fenêtre de discussion du site de votre opérateur téléphonique."
+    },
+    {
+     "terme": "Série temporelle",
+     "theme": "data-bi",
+     "definition": "Une suite de mesures relevées à intervalles réguliers, qui permet de suivre une évolution dans le temps et de repérer des tendances.",
+     "exemple": "Le solde d'un compte relevé chaque soir, pour voir comment il évolue au fil des mois."
+    },
+    {
+     "terme": "Modèle de données",
+     "theme": "data-bi",
+     "definition": "Le plan qui décrit comment les informations d'une organisation sont rangées et reliées entre elles, avant de les analyser dans un outil.",
+     "exemple": "Un schéma montrant que chaque client peut avoir plusieurs commandes, et chaque commande plusieurs produits."
+    },
+    {
+     "terme": "Octroi de crédit",
+     "theme": "banque",
+     "definition": "La décision d'accorder ou de refuser un prêt, après examen de la situation du demandeur selon des règles fixées par la banque, qu'on appelle sa politique de crédit.",
+     "exemple": "Une banque qui refuse un prêt parce que les charges du demandeur dépassent la limite qu'elle s'est fixée."
+    },
+    {
+     "terme": "Notification",
+     "theme": "quotidien",
+     "definition": "Un message qu'une application envoie sur votre téléphone sans que vous l'ayez ouverte, pour vous prévenir d'un événement ou vous proposer une action.",
+     "exemple": "L'alerte qui s'affiche pour vous dire qu'un colis arrive demain."
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "type": "jour",
    "rien_de_notable": false,
