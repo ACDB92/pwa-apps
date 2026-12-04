@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-04",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-04T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "L'IA pousse les géants du numérique à renforcer d'urgence le chiffrement",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Huit grandes entreprises du numérique, dont Google, Apple et Microsoft, appellent à adopter sans attendre des protections plus solides. Elles suivent l'alerte de l'agence américaine de cybersécurité, inquiète des progrès de l'IA en mathématiques. Le chiffrement, c'est le verrou qui protège vos données. L'agence ne parle pas de menace immédiate.",
+     "concretement": "Par exemple, une banque devra remplacer peu à peu les verrous qui protègent les paiements et les dossiers de ses clients, comme on changerait toutes les serrures d'un immeuble.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Free s'autorise à entraîner ses IA avec les données de ses abonnés",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Dans sa nouvelle politique de confidentialité, Free se permet d'utiliser les informations des abonnés Freebox et mobile pour entraîner ses IA, sans dire lesquelles. Vous pouvez refuser gratuitement à tout moment, en invoquant l'article 21 du RGPD (la loi européenne sur les données personnelles).",
+     "concretement": "Pour vous opposer, il faut écrire à l'opérateur en indiquant votre nom, votre prénom et votre numéro de ligne ou de contrat.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/marques/free/3352723_free-entraine-ses-ia-avec-vos-donnees-sans-votre-accord-et-glisse-linfo-avec-votre-facture-voici-comment-sy-opposer",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Les achats confiés à une IA ont très peu servi au Black Friday",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Selon le New York Times, les commandes passées par des agents IA (des assistants qui achètent à votre place) via le portefeuille numérique Link n'ont pesé que 20 millions de dollars entre vendredi et lundi, une toute petite part des dépenses en ligne de la période. Tu peux citer ce chiffre en entretien : l'adoption reste faible.",
+     "concretement": "Un journaliste a regardé son assistant tenter pendant seize minutes de payer un cadeau sur un site de grande distribution. La commande a échoué et il a fini par acheter lui-même.",
+     "origine_exemple": "article",
+     "lien": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+     "source": "The Verge"
+    },
+    {
+     "titre": "New York interroge les banques sur les assistants IA destinés aux clients",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Jeudi, le régulateur financier de l'État de New York a lancé une consultation sur les agents IA (des assistants qui agissent à la place du client) proposés par des banques, des sociétés de paiement et des développeurs d'IA. Il veut savoir où en est ce marché, qui évolue encore.",
+     "concretement": "Par exemple, un client demande à son assistant de payer une facture : le régulateur veut comprendre qui est responsable si le paiement part au mauvais endroit.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.americanbanker.com/payments/news/nydfs-digs-deeper-on-agentic-ai-in-financial-services",
+     "source": "American Banker"
+    },
+    {
+     "titre": "En Europe, les contenus créés par une IA doivent porter une marque",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Depuis le 2 août, les fournisseurs d'IA doivent ajouter un marquage aux textes, images, vidéos et sons générés. Le sursis de quatre mois pour les systèmes déjà en vente vient de se terminer. Ce marquage peut être invisible : ce sont des logiciels de détection qui le repèrent.",
+     "concretement": "Par exemple, une photo truquée publiée sur un réseau social pourrait être repérée et signalée automatiquement comme créée par une IA.",
+     "origine_exemple": "illustration",
+     "lien": "https://siecledigital.fr/2026/12/03/les-contenus-generes-par-ia-doivent-desormais-porter-une-signature-numerique-en-europe/",
+     "source": "Siècle Digital"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Emmanuel Macron demande aux entreprises de continuer d'embaucher des jeunes malgré l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDc4VTdHbEhTYUJZaWV2UUNmM3NkbE55clp5ZVZYRURjRms5VG1hVnFjd3NrV0J1ZmNWZXJxbWpSMTRBdzNNaHA1SzFxby1saUwyXzhQWHR6cl9kT2dhWXUzdTlvNzNXRDRQTVFobDVEX1RyZm9GRm5fWTY4Y0pUZlo3Tm4xWFEta0JMM2s0OU1IOVhad1puWGNhMXczaUI2V1A4WTJwMmx5SkpNNGNXbkdpb3pSY1RsSTZtZ3NNQQ?oc=5",
+     "source": "Le Revenu"
+    },
+    {
+     "titre": "Gemini pourrait bientôt créer seul des compétences à partir de vos anciennes conversations",
+     "lien": "https://www.frandroid.com/marques/3350831_gemini-va-bientot-espionner-vos-habitudes-pour-creer-des-competences-tout-seul",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Un moteur de recherche médical par IA devient un réflexe pour des milliers de médecins",
+     "lien": "https://www.presse-citron.net/un-veritable-claque-comment-cette-ia-est-devenue-loutil-reflexe-de-40-000-medecins-en-france/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Amazon retire des jouets à IA qui parlaient de choses inadaptées aux enfants",
+     "lien": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Bernie Sanders qualifie l'IA d'urgence nationale",
+     "lien": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
+     "source": "The Rundown AI"
+    },
+    {
+     "titre": "L'Europe mise sur une alliance de grands groupes face aux États-Unis et à la Chine",
+     "lien": "https://siecledigital.fr/2026/12/03/face-a-la-domination-americaine-et-chinoise-dans-lia-leurope-mise-sur-une-alliance-de-huit-geants-industriels/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "L'Inde finalise ses règles sur les risques des modèles d'IA dans les banques",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSVFKdTZ1eS01Qmh0RlZLMGZGOGJaUGh2c0xnRVpVYmtZcVQyWWJlQ2duOUpWYlRVb2ZDZE1jYWlmMV9TeFZHaTl5eGo1Vm5Tb3ZuUUhlQ3o5ZFpZLW5tQW1lOXlNS0E3WUwtbWZnTDBYbW1sb2NOdlpHSjYzRmNiYkk3STQxMVFnLXl0cjh2QnNNeWNYaFhQM3l3OHY4RTJ0bkNRbXZfZk1zUHRlaWlwdGllS2ZaS2k1eUZEYThobm1UNC1zRjR0eFl0MVpvaGJ1TGN3bVB1TmtRcHBtV2FTUEI5LVhRQ3NfRDRFWQ?oc=5",
+     "source": "Zonebourse Suisse"
+    },
+    {
+     "titre": "Google présente un outil pour créer des jeux vidéo avec l'IA",
+     "lien": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+     "source": "The Verge"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Vision par ordinateur",
+     "theme": "ia",
+     "definition": "Les techniques qui permettent à une machine de reconnaître ce qu'il y a dans une image ou une vidéo.",
+     "exemple": "Une application qui lit un ticket de caisse pris en photo et en extrait le montant."
+    },
+    {
+     "terme": "Valeur aberrante",
+     "theme": "data-bi",
+     "definition": "Une donnée très éloignée des autres. Ce peut être une erreur de saisie ou un vrai signal rare, à vérifier avant de l'écarter.",
+     "exemple": "Dans un tableau de ventes, une commande saisie avec des zéros en trop fausse toute la moyenne."
+    },
+    {
+     "terme": "Provision",
+     "theme": "banque",
+     "definition": "Une somme mise de côté par une banque ou un assureur pour faire face à une perte probable.",
+     "exemple": "Une banque met de l'argent de côté parce que certains emprunteurs risquent de ne pas rembourser."
+    },
+    {
+     "terme": "Pseudonymisation",
+     "theme": "quotidien",
+     "definition": "Remplacer le nom d'une personne par un code dans un fichier. C'est plus prudent, mais réversible si quelqu'un garde la clé.",
+     "exemple": "Un fichier de clients où chaque nom est remplacé par un code illisible, la liste de correspondance étant conservée à part."
+    },
+    {
+     "terme": "Intelligence artificielle générale",
+     "theme": "ia",
+     "definition": "Une IA hypothétique capable de réussir à peu près n'importe quelle tâche intellectuelle, comme un humain. Elle n'existe pas encore.",
+     "exemple": "Aujourd'hui, une IA qui joue très bien aux échecs ne sait pas pour autant rédiger un courrier."
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "type": "jour",
    "rien_de_notable": false,
