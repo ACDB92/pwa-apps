@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-05T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Microsoft montre une IA qui rejoint seule vos réunions Teams",
+     "pour": "Alix",
+     "usage": "general",
+     "fait": "Microsoft a présenté un agent d'IA (une IA qui agit seule) qui accepte l'invitation à une réunion Teams, apparaît sous les traits d'un avatar réaliste et répond à voix haute. Il peut aussi devenir le « jumeau numérique » d'un dirigeant, avec son visage et son accord. Rien n'est encore ouvert à tous.",
+     "concretement": "Par exemple, un cabinet pourrait envoyer cet agent présenter un diaporama à un client, pendant que l'équipe prépare la suite du dossier.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/microsoft/3353913_microsoft-teams-un-collegue-ia-avec-un-vrai-visage-pourra-bientot-animer-les-reunions-a-votre-place",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Google Meet fabrique un résumé vidéo de vos réunions",
+     "pour": "Alix",
+     "usage": "outil",
+     "fait": "Google déploie dans Meet des résumés vidéo : l'IA tire de l'enregistrement un court film des points clés, avec une voix de synthèse. Il faut avoir activé l'enregistrement et la prise de notes. Pour l'instant, c'est réservé aux réunions en anglais, sans date pour le français.",
+     "concretement": "Par exemple, un collègue absent à un comité de pilotage regarde quelques minutes de film plutôt que de relire tout le compte rendu.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/google/3352891_google-meet-transforme-vos-reunions-en-resumes-video-mais-seulement-en-anglais-pour-linstant",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Microsoft lance une IA qui transcrit une heure d'audio en six secondes",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Microsoft présente MAI Transcribe 2.5, une IA qui transforme la parole en texte. Selon l'entreprise, elle traite une heure d'enregistrement en moins de six secondes, distingue les interlocuteurs et gère le bruit de fond et les accents. Ces chiffres viennent de Microsoft elle-même.",
+     "concretement": "Par exemple, tu enregistres un entretien d'entraînement et tu obtiens aussitôt le texte, pour relire tes réponses et repérer tes hésitations.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/microsoft/3353109_neuf-fois-plus-rapide-trois-fois-moins-cher-microsoft-mai-transcribe-2-5-eteint-openai-sur-la-transcription-audio-par-ia",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "DoorDash piraté par des outils d'IA automatiques",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "DoorDash, une application de livraison de repas, reconnaît une fuite de données après une cyberattaque en novembre. Les pirates ont utilisé des « outils d'IA automatiques ». Des noms, e-mails, téléphones et adresses de livraison ont été exposés, mais ni mots de passe ni données bancaires complètes.",
+     "concretement": "Par exemple, un message qui cite votre adresse et votre dernière commande a l'air sérieux : méfiez-vous, car c'est une méthode courante d'hameçonnage.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Le Cyber Monday bat un record, avec plus de clients venus des IA",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Selon une étude d'Adobe, les ventes en ligne du Cyber Monday ont progressé de 9,5 % aux États-Unis, à 15,6 milliards de dollars. Le trafic venu des outils d'IA vers les sites marchands a augmenté de 91 % en un an. Les clients arrivés ainsi étaient plus enclins à acheter.",
+     "concretement": "Par exemple, à un entretien, tu peux citer ce chiffre pour montrer que l'IA devient une nouvelle porte d'entrée des sites marchands.",
+     "origine_exemple": "illustration",
+     "lien": "https://siecledigital.fr/2026/12/04/le-cyber-monday-bat-tous-les-records-aux-etats-unis-et-confirme-le-role-grandissant-de-lia-dans-les-achats-en-ligne/",
+     "source": "Siècle Digital"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "La Macif tire les premiers enseignements de ses essais d'IA avant un déploiement général",
+     "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZ1NaNDN1dVJGSVdxZmE2ejA5WDhpTXEyRXpfeXJ5dGpFeTdIZXhJWUFqUjdtaHRyaTF1MGszWU11c0I5Q1R2MW51RjFMQjJOVHVHMXB1U245bGZHYmliNkNiR3JSZ1dXRGRwMmR2eXM5bWlyeTNIcnpEM0hCQ1ZzVjZyTkJZZmhhZHVXcmdHLXg1dS1tY2FFWEhXRmFscmdBQ1BKSjlEUmpkM2JmRW5Kc3Yxa0xYWjliMnZHc3Y3bzMxbXczUmc3V0xMcW9SclNSNEFIVFN4Q2pXNmNFaENBZE0yd3RIS2I0UkdNTXNRdDRnNW1FVWhsQmNsRC12MmtOQm84THZHZ3VMMHRrVXFQblJqSmFfUHFBeDI1cEk0MC0?oc=5",
+     "source": "L'Argus de l'assurance"
+    },
+    {
+     "titre": "Wavestone et PwC mesurent l'écart entre bénéfices annoncés de l'IA et valeur réelle",
+     "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPcDJVTzFTLU42UFNEWW1fYllQbDNpSE5fUkpEa2JWeTMwNUpOTmJCeFVjWkNicHlPVnBwQnIxeC1qV21nUDBtQTZla2I4Vm5pY3ZnaXNrd2RCVHlsQjUxSWFKeGpLRHplNVp6X2VOQlZBbTdNc3pRUS15akgwWV9QYUJtLURqc2hXZGZoT3dCTzZTWEtaNkhqbXFpUVFDOU8ydTM4QjFPR0VTNzY5c3dsem9OdmFaQkxIVVpyUFBjdFJMT3F0aWFfWDQ5NFpoc2Y2UnE5Y2xuMTNiT1pTNEF4SUlVMnRHOFdrU2cwZU9rQmFaNnR2V0lOU2F1b2VoRTUzYmF0eUlmanRlUVFrNGMtRTFDa1hLejdVWWtMaW1ENldWRW9kNFQ0TDlGTkRTZXBCaFE?oc=5",
+     "source": "it social"
+    },
+    {
+     "titre": "Polytechnique et Bank of America créent une chaire d'IA appliquée à la finance",
+     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLVFEMXJMVlBBd01PQlNIS3YxZ2lWdTRUWkpld3R6bmptNVNscEdCdlMwR05KakVHYVlGUHFQTEVmd1hWUzByZEZxU01FYWdiSWxwOGVQVy1OdDFjX18tblFLT1lQR0s4bzMwd1J5Y2dFdzc2aDJ5a1d2QzdUTHZOWkVFbG1XRmZpZ0V5TjhTcjJHazB4U3RMVTBwUjZGbmMyeG9WRVc3UDN0SEx1b1FZYVJ5RVAyNDBhSXZvX212c2lLV1Juemo3WERTTjZXWkxiR2RFTGpPMk5GQ3ktSFlZR1BMMEJMVHZmX096X3YzVXlVZw?oc=5",
+     "source": "Boursier.com"
+    },
+    {
+     "titre": "Bruxelles voudrait ouvrir Android aux assistants d'IA concurrents",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkpLdDZOQ0hfWi1HaG1Cb0RCc3ZnR3UtdHBXZlVvYXJ1QkE0TkVhaGtVQkwtVGlUSUEycXJxUE9TTTFPREU0SnhtMVEtbG5PTFE0V081R1F5aWRoRnNVNEJfRHVDSkliQUZBNF9wdTN1WlA3NlAzMFJEQmNic3Q5SGdxZlI5ZEZCZFNKQk0xRmtvRGxKZ0VPamduUndubGZYRkd2azdqYi1feHhE?oc=5",
+     "source": "eWeek"
+    },
+    {
+     "titre": "WordPress rachète un outil de conception de sites par IA",
+     "lien": "https://siecledigital.fr/2026/12/04/wordpress-mise-sur-lintelligence-artificielle-pour-transformer-la-creation-de-sites-web/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Amazon veut faire de son cloud la base des agents d'IA de demain",
+     "lien": "https://www.journaldunet.com/intelligence-artificielle/1559851-comment-aws-veut-devenir-la-pile-des-agents-ia/",
+     "source": "Journal du Net"
+    },
+    {
+     "titre": "Microsoft prépare l'enregistrement automatique des fichiers Word, Excel et PowerPoint",
+     "lien": "https://siecledigital.fr/2026/12/04/microsoft-sinspire-de-google-docs-pour-eviter-aux-utilisateurs-de-word-excel-et-powerpoint-de-perdre-leurs-fichiers/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Android pourra retoucher la photo de vos proches pendant un appel",
+     "lien": "https://www.frandroid.com/marques/google/3353357_nano-banana-pourra-bientot-retoucher-les-photos-de-vos-proches-quand-ils-vous-appellent",
+     "source": "Frandroid"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Moteur de recommandation",
+     "theme": "ia",
+     "definition": "Un programme qui propose à chacun des films, des produits ou des articles, en s'appuyant sur ce que la personne et les autres utilisateurs ont déjà choisi.",
+     "exemple": "Le site de vidéos qui vous suggère une série parce que des gens aux goûts proches des vôtres l'ont regardée."
+    },
+    {
+     "terme": "Médiane",
+     "theme": "data-bi",
+     "definition": "La valeur qui sépare un ensemble de chiffres en deux moitiés égales. Elle est moins sensible aux valeurs extrêmes que la moyenne.",
+     "exemple": "Dans une équipe où un seul salaire est très élevé, la médiane décrit mieux le salaire habituel que la moyenne."
+    },
+    {
+     "terme": "Indicateur avancé",
+     "theme": "data-bi",
+     "definition": "Un chiffre qui bouge avant le phénomène qu'on veut suivre et permet donc de l'anticiper, au lieu de le constater après coup.",
+     "exemple": "Le nombre de visites sur la page d'un produit annonce souvent les ventes de la semaine suivante."
+    },
+    {
+     "terme": "Notation de crédit",
+     "theme": "banque",
+     "definition": "Une note qui résume la capacité d'un emprunteur à rembourser. Les banques s'en servent pour accepter ou refuser un prêt et pour fixer son taux.",
+     "exemple": "Un client qui a toujours payé ses mensualités à temps obtient une bonne note et un taux plus avantageux."
+    },
+    {
+     "terme": "Code à usage unique",
+     "theme": "quotidien",
+     "definition": "Un code reçu par message ou dans une application, valable une seule fois et pendant quelques minutes, pour confirmer que c'est bien vous qui agissez.",
+     "exemple": "Pour valider un paiement en ligne, votre banque vous envoie un code qu'il faut saisir tout de suite."
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "type": "jour",
    "rien_de_notable": false,
