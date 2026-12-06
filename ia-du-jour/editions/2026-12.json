@@ -1,6 +1,101 @@
 {
  "editions": [
   {
+   "date": "2026-12-06",
+   "type": "semaine",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-06T06:33+00:00",
+   "sujets": [
+    {
+     "titre": "Anthropic repousse son prochain modèle d'IA par sécurité et réclame une loi",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Anthropic, créatrice de Claude, repousse d'au moins six semaines son prochain modèle d'IA (le programme qui fait fonctionner l'assistant), le temps de mieux le sécuriser. Son patron demande une loi qui imposerait ce frein à toutes les entreprises du secteur.",
+     "concretement": "Par exemple, c'est un constructeur de voitures qui retarde un nouveau modèle pour refaire ses essais de freinage, alors que ses concurrents continuent de vendre les leurs.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3346933_six-semaines-de-retard-anthropic-a-fait-expres-de-repousser-la-prochaine-version-de-claude",
+     "source": "Frandroid",
+     "repris_du": "2026-12-01"
+    },
+    {
+     "titre": "Amazon lance un tableur où l'IA travaille dans le même fichier que vous",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Amazon présente un traitement de texte, un tableur et un outil de présentations où un agent (une IA qui enchaîne les tâches seule) modifie le fichier avec vous. Le tableur gère plus de 500 fonctions et se met à jour seul quand de nouvelles données arrivent.",
+     "concretement": "Les changements de l'IA apparaissent en suivi des modifications, comme ceux d'un collègue : tu acceptes ou tu refuses chacun, en voyant s'il vient d'une personne ou de l'IA.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/marques/amazon/3346731_aws-quick-amazon-lance-docs-sheets-et-slides-une-suite-bureautique-pensee-pour-lia-et-concue-avec-lia",
+     "source": "Frandroid",
+     "repris_du": "2026-12-01"
+    },
+    {
+     "titre": "Une IA bancaire permet d'interroger ses données sans passer par un expert",
+     "pour": "Vous deux",
+     "usage": "data-bi",
+     "fait": "Un éditeur de logiciels bancaires lance une IA qui fonctionne à l'intérieur de l'environnement protégé de la banque, pour que les données sensibles n'en sortent pas. Une couche sémantique (un traducteur entre les données brutes et les questions posées) permet de dialoguer avec ses chiffres. Un client britannique revendique des gains de vitesse de 30 à 40 %.",
+     "concretement": "Une équipe a préparé le lancement d'un produit d'épargne en analysant plus vite les historiques et les segments de clients, sans attendre qu'un spécialiste produise un tableau de bord.",
+     "origine_exemple": "article",
+     "lien": "https://www.presse-citron.net/longtemps-freinee-pour-des-raisons-de-securite-lia-debarque-dans-la-banque-bienvenue-dans-lagence-du-futur/",
+     "source": "Presse-citron",
+     "repris_du": "2026-11-30"
+    },
+    {
+     "titre": "Visa rachète une société qui repère les fraudes aux comportements anormaux",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Visa a finalisé le rachat de BioCatch, une plateforme qui détecte la fraude en analysant le comportement des utilisateurs. L'opération coûte des milliards de dollars. Les banques s'inquiètent de la façon dont les agents IA (des IA qui agissent seules) interagissent avec leurs systèmes.",
+     "concretement": "Par exemple, un agent IA qui paie à votre place n'a pas la même façon de se comporter qu'un humain : la banque doit apprendre à distinguer un vrai client, un agent autorisé et un fraudeur.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.americanbanker.com/payments/news/the-key-ai-worry-that-visa-s-biocatch-deal-aims-to-solve",
+     "source": "American Banker",
+     "repris_du": "2026-12-02"
+    },
+    {
+     "titre": "ChatGPT Dots, l'assistant toujours actif, arrive en France",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "OpenAI ouvre Dots aux abonnés ChatGPT Plus, en France et en Europe. Dots est un agent, c'est-à-dire une IA qui travaille seule en continu et vous propose des actions sans attendre vos questions. Il était jusqu'ici réservé aux offres plus chères.",
+     "concretement": "Par exemple, il peut repérer un voyage prévu dans votre messagerie et vous suggérer des billets moins chers, sans que vous ayez rien demandé. À vous de décider ce qu'il peut consulter.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "source": "The Verge",
+     "repris_du": "2026-12-03"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Classification",
+     "theme": "ia",
+     "definition": "Tâche où une IA range chaque élément dans une catégorie prévue à l'avance, par exemple « courrier utile » ou « courrier indésirable ».",
+     "exemple": "Une messagerie qui trie vos courriels entre boîte principale et indésirables fait de la classification."
+    },
+    {
+     "terme": "Intervalle de confiance",
+     "theme": "data-bi",
+     "definition": "Fourchette autour d'une estimation, dans laquelle la vraie valeur se trouve très probablement. Plus elle est étroite, plus l'estimation est précise.",
+     "exemple": "Un sondage annonce un score avec une marge d'erreur : la vraie valeur est probablement dans cette fourchette."
+    },
+    {
+     "terme": "Taux d'usure",
+     "theme": "banque",
+     "definition": "Taux maximal au-delà duquel une banque n'a pas le droit de prêter. Il protège les emprunteurs contre des crédits trop chers.",
+     "exemple": "Une banque ne peut pas proposer un crédit à un taux supérieur à ce plafond, même si le client est d'accord."
+    },
+    {
+     "terme": "Logiciel malveillant",
+     "theme": "quotidien",
+     "definition": "Programme conçu pour nuire : voler des informations, bloquer un appareil ou espionner son propriétaire. On l'attrape souvent en ouvrant une pièce jointe piégée.",
+     "exemple": "Une pièce jointe reçue d'un inconnu installe en silence un programme qui copie vos mots de passe."
+    },
+    {
+     "terme": "Anonymisation",
+     "theme": "quotidien",
+     "definition": "Opération qui retire d'un jeu de données tout ce qui permet de retrouver une personne, de façon irréversible. Les données restent utilisables pour des statistiques.",
+     "exemple": "Un hôpital partage des statistiques sur ses patients sans qu'aucun d'eux ne puisse être reconnu."
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "type": "jour",
    "rien_de_notable": false,
