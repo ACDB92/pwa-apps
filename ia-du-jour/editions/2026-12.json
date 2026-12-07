@@ -1,6 +1,118 @@
 {
  "editions": [
   {
+   "date": "2026-12-07",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-07T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Trois IA reçoivent 15 000 dollars pour créer des entreprises : aucune ne gagne d'argent",
+     "pour": "Alix",
+     "usage": "entretien",
+     "fait": "Une jeune entreprise américaine a confié 15 000 dollars à trois IA, chacune chargée de lancer cinq sociétés en 77 heures, sans aide humaine. Aucune n'a dégagé de bénéfice : les quinze sociétés ont fait douze ventes seulement. C'est un banc d'essai, un test qui compare les IA sur la même mission.",
+     "concretement": "Par exemple, une IA qui gérerait seule la publicité d'une petite entreprise dépenserait vite son budget sans savoir si cela rapporte. Elle a besoin d'une personne qui vérifie les comptes.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354559_claude-gpt-et-gemini-avaient-15-000-dollars-et-77-heures-pour-devenir-millionnaires",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "YouTube ne paie plus les musiques entièrement créées par une IA",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "YouTube retire les morceaux entièrement générés par IA du partage des revenus des abonnements Premium et Music. La plateforme lance aussi un outil qui repère les imitations de voix chantées d'artistes.",
+     "concretement": "Par exemple, si un faux morceau imite la voix de votre chanteur préféré, la plateforme pourra le signaler, et l'imitateur ne touchera plus d'argent sur les abonnements.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Le patron d'un détecteur de textes IA admet des erreurs",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Le patron de Pangram, un outil qui estime si un texte vient d'une IA, admet qu'il peut se tromper, surtout sur les textes mixtes : écrits en partie par une IA, puis retouchés par une personne. L'outil sert pourtant de test de référence.",
+     "concretement": "Par exemple, si tu fais relire ta lettre de motivation par une IA pour corriger les fautes, un détecteur pourrait la juger en partie artificielle. Son score n'est pas une preuve.",
+     "origine_exemple": "illustration",
+     "lien": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "source": "TechCrunch"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Un grand cabinet de conseil adresse un bilan IA à 35 000 salariés",
+     "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTWttdXZFU0FoVlVIOF9ES0ozUHpBbW5YRkR5ZWw0dG5rWU5aRXpmYlV5MWlMM0tYMHV1LWJFX1VCREZSOW5kYktLZlU3WUx3WnB4T1JjZENxZ0VNdElBa3hhNDgzSktUa3BpVm4tb3lMTXYtdDFXdWNGNzVNUjFpZzljcw?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Des employeurs misent sur des salariés aidés par l'IA plutôt que remplacés",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdVNyYU1KQU1rZWRaZi1ncjlqZDdBMkUxSEJQN3JzVFJMRkNkRTlKZThiTm83RkNnS3ZlSWpjYVd1LUJFUDRtR2VMenp1djdpaElnTms1YVF6MTdFQThFTTBPUElBM0FUSjVYLVZ2dFBabkRpVmpnME0tNldTOHg0ZVNoTnVHSXkxQUlOX1lWTmZvZzZVNmZudThlWXNyZkhseUdWMURiSktXdGZNVEpfV01DUmhTZnY0U2ZLRkxKNURuUQ?oc=5",
+     "source": "La Lettre de l'Expansion"
+    },
+    {
+     "titre": "Selon un prix Nobel d'économie, l'IA profite d'abord à ceux qui l'utilisent",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSURQa0tyWkR4b2lEeTduU0lBdlBrSG5WTXp5U2hMakdwSTJtNGpRU2VSTXdkY3Fwcy1uSzBTUzI2VUhhQjAyU0pZeW1SX09BWDhkdmEtYlRoT1k4YlFDMUcwRy1NT0RmdHc3MGhyVjU4OHZ4Vl9aOEtaa3ROdVIzRTY0T2NEQTduQkVGUGVrZUU2dy00Ym9DOG9uNmVrTmd3SzdHU0dHV25IMk51TWlV?oc=5",
+     "source": "JeChange"
+    },
+    {
+     "titre": "Une pétition s'oppose à un projet d'IA dans un quotidien lorrain",
+     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUnpyVDQ1QzU1UENhYl9Ed2p6NHBZdlBiNGJRc0huR0plcy1iNnlMZUVyWDJ3Vko5ejlrSWJOOGRxTEFiZEZFbVlwazkxX18xcGZaV29sYndNa0JRZEM1TkxQTmNfZDVHZG5lc19qVVZoTGh5ekxYVXRxR0RzZlM1LWx6YVJFQnJZYk9wTVl3UXJvdw?oc=5",
+     "source": "SNJ-CGT"
+    },
+    {
+     "titre": "Une banque d'investissement prédit que l'IA fera baisser l'inflation",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHVJdUpTY0VMcmlkZFBnTHMwcjRwNmlmUGJ0RVpTUnhMUEdFU1hHWFFPYTFJcGdVVWdsLVlXQ3VhVWxhNnFDTXhEZXBTRnNqa3BoUUhXVEhsVm10QVhGUC1va3BSZXk3M3B0VE9rbzFnQzJ4M0JGS0JPVVFRWlg2S3RrTlNQTU4tcGJuVnVuSzNiUTlDYUgxUVc1VklZblFJZnFST2lPcm5IZHladmc?oc=5",
+     "source": "Le Figaro"
+    },
+    {
+     "titre": "La prochaine crise financière pourrait venir de l'IA autant que de la dette",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2N2RjQ1TktUc3RYSjJEVF8yWDRqNWF3Q20xLUJYNE85VkRoMGN6X3pmb01fYTV5U29MeFhfaDlndGJMNjNRWmU2WjlvY25GNkk4cEV0eVg2VVV1amhobFdnMzlpbkxiN3hPVEgzdEdlTTQ0WjFxd0RoS2hQc2VBdzJvN21zN2ExdEZLQnF1RjVWclVjaEY3Q2hrQzRiU3h5b2pyYmlQaGFKREF6S19HUWpaYkg3TlU?oc=5",
+     "source": "Trends-Tendances"
+    },
+    {
+     "titre": "L'Union européenne reproche à Meta de laisser passer des publicités d'arnaque",
+     "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM3VrZC1SOC1Bb0ZtX1lpdEwxb2h1MDBjcloycmFySEFxNGlxSm8wUUNZb2Z1WnY5eUtjc2ZGSFhmSXJPd01uSmg4ei1MVDZETFNuQUpWSXJEMzNqeUdPX0dPdmtsYnBOMVRIZktidzJTbFNuQzY4M2hvVE5nWWd1RW9wTQ?oc=5",
+     "source": "vu-magazine.com"
+    },
+    {
+     "titre": "Les IA savent déjà qui va gagner la Coupe du monde",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMVJuY2VzZDNkRjJhdVU1amdqMFg5RmZEc3JFSWpyM2tiUUtOMDdWcHlRQk5xMXdQMXVDN0NIcmwzczJnREh0SnR6SkRBWXJvWkpZSV9qV1lidGwxck9LQlk2TWdpNVNLb21DbktISmpuUU1Lcm53eXN0NFphRWRxbDNzbVFQcWhSMzJ2NDFR?oc=5",
+     "source": "Konbini"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Faux positif",
+     "theme": "ia",
+     "definition": "Une erreur où un outil signale quelque chose qui n'existe pas. Un détecteur d'IA qui accuse un texte écrit par une personne produit un faux positif.",
+     "exemple": "Un filtre antispam range dans les indésirables un message important d'un collègue."
+    },
+    {
+     "terme": "Écart-type",
+     "theme": "data-bi",
+     "definition": "Une mesure de la dispersion des valeurs autour de leur moyenne. Plus il est petit, plus les valeurs sont regroupées ; plus il est grand, plus elles sont éparpillées.",
+     "exemple": "Deux magasins ont la même vente moyenne par jour, mais l'un a des ventes très régulières et l'autre des jours très faibles et des jours très forts."
+    },
+    {
+     "terme": "Prêt à taux fixe",
+     "theme": "banque",
+     "definition": "Un crédit dont le taux d'intérêt reste le même pendant toute sa durée. La mensualité ne change donc pas, même si les taux du marché montent.",
+     "exemple": "Un couple emprunte pour un appartement et sait dès le premier jour combien il rembourse chaque mois jusqu'à la fin."
+    },
+    {
+     "terme": "Droit d'auteur",
+     "theme": "quotidien",
+     "definition": "L'ensemble des droits qu'un créateur détient sur son œuvre : musique, texte, image. Il permet de contrôler sa diffusion et d'être rémunéré quand elle est utilisée.",
+     "exemple": "Un internaute ne peut pas publier la chanson d'un artiste dans sa vidéo sans son accord ou celui de sa maison de disques."
+    },
+    {
+     "terme": "Banc d'essai",
+     "theme": "ia",
+     "definition": "Un test standardisé qui sert à comparer des outils sur les mêmes tâches. En IA, on s'en sert pour mesurer ce que chaque système sait vraiment faire.",
+     "exemple": "Une revue d'automobile fait rouler plusieurs voitures sur le même parcours pour les comparer à armes égales."
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "type": "semaine",
    "rien_de_notable": false,
