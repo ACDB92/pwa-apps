@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-08",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-08T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Meta lance en France Muse, un agent IA qui agit à votre place",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Depuis lundi, Meta propose Muse en Europe : un agent IA, c'est-à-dire une IA qui enchaîne les tâches seule. Il lit vos mails, remplit des formulaires et paie en ligne, en revenant vers vous avant d'envoyer ou de payer. Meta prévient que vos échanges servent à développer son IA.",
+     "concretement": "Meta cite des tâches comme chercher un contrat d'énergie moins cher ou réclamer un remboursement : vous confiez la demande, Muse remplit les formulaires et attend votre feu vert avant de payer.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/marques/meta/3354973_meta-lance-muse-en-france-un-agent-ia-gratuit-et-autonome-qui-gere-vos-mails-et-vos-finances",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Microsoft retire son assistant Power BI au profit de Copilot",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Microsoft arrête en janvier l'assistant IA autonome de Power BI, son outil de tableaux de bord. Il est remplacé par Copilot, intégré à Power BI et Fabric, encore en préversion, c'est-à-dire en test.",
+     "concretement": "Par exemple, si ton équipe pose ses questions de chiffres à l'assistant actuel, elle devra passer par le nouveau Copilot avant la date limite.",
+     "origine_exemple": "illustration",
+     "lien": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+     "source": "Power BI (mises à jour)"
+    },
+    {
+     "titre": "Copilot : connectez-vous avant la fin de l'année pour garder vos conversations",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Microsoft a refondu Copilot. Avec un compte personnel, il faut vous connecter à la nouvelle application avant le 31 décembre, sinon l'historique de vos conversations ne sera plus transféré. Les comptes professionnels et scolaires ne sont pas concernés.",
+     "concretement": "Le test le plus simple : ouvrez une fenêtre de navigation privée, allez sur copilot.microsoft.com et connectez-vous. Si le site vous renvoie vers copilot.com, le compte a migré.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/marques/3354781_microsoft-copilot-si-vous-ne-vous-connectez-pas-avant-la-fin-de-lannee-votre-historique-sera-supprime",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "La BCE passe en revue les plans des banques face aux cyberattaques liées à l'IA",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "La BCE examine les plans des banques pour faire face aux cybermenaces liées aux IA les plus avancées.",
+     "concretement": "Par exemple, une banque doit pouvoir montrer à son superviseur ce qu'elle ferait si une attaque bloquait ses services en ligne pendant une journée. Tu peux être amenée à l'aider à le préparer.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRkIwMnlMWkJQN0RULTFOcDZ1a1NOWXkxUDJhREYxS1d3M21TS0hBQWpNZlVCb2N5YTllakJoVDVkWlRFR1NSck0zZGNuMXJYdUNaUjItRmpscWVDNmREYjF5N2lXNzZnZ3dyYmhoOTc0XzdVRndNQlNNcXBEVmpnWld0SWxhbHJHeUtMc2xkWER5NFJYbzBxZ2c2RnRTSWVHOWN2T09wZl9VeW9XenZYUnp6VE1VM05yZV9hYzdjeVhYYXVKTFNsUUdPVGVmeWN0RTJkRWVIc2FrYTRHZTJfSXg4ZG5GYTlzT1NWMnp1NUpLdw?oc=5",
+     "source": "Zonebourse"
+    },
+    {
+     "titre": "L'IA bouleverse déjà l'emploi des jeunes banquiers, chiffres à l'appui",
+     "pour": "Vous deux",
+     "usage": "entretien",
+     "fait": "Un article des Echos réunit des chiffres sur la façon dont l'IA change déjà l'emploi des jeunes banquiers.",
+     "concretement": "Par exemple, les tâches de préparation de dossiers confiées aux débutants sont parmi les premières qu'une IA reprend : en entretien, mieux vaut savoir dire ce que vous apportez en plus.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcU4yT2prOGlwUWlvVWNsMDZHUVEzUzM4QldFZ0ZkWFhscjZVYmpKOGdVNlU0SW53MU5YM09BUGFiaFQzRkE1MXF6Q0NNX19jS29GQVZWZ25DT1dPYTNsNTVyLUdxbE8wSk5iRVRDTnpDU1NlZEtqOFhYWHRwejc5ZDF5Nm9hLWNWWWJfZjZpWVpJNnBJVUVLemdMeFVZMExhRHNXY3duejZhMERmUUZaMFZtUVRMbjNzYnZTMTVBN1licE1ud1dldF95T2lXdUxXQVpYVUd5WmJ5WlRVTjBsN0pB?oc=5",
+     "source": "Les Echos"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Standard Chartered suspend ses services bancaires en ligne par sécurité",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZFlyUlZQZnZfWmtyQzliaXJaeXNoUU9pYS12YXBkQlFQVFJvV1UzenNhQkxUQlA3U2JwbndRdUxKWnJGUnladnhyYXd0cmQ5VDhtaXRKR2h3ZWN1cmIxLUdBMkNwX08wSVFkTXpWY3lSWVNXSXNIVHVuVEJ5eGYwMG85bTdTYzFSanFua0NDMHRxTlpKaW1Qa2dORW9CeENLb29DeFA3TzZfd1VDUXZpYURvSE5xUFJqaU9UN0k4UVdqdzBfX1FCQ0FpLWdTWlZ0aFBKeHJEWGNUeEw4c0tmNlVUd08?oc=5",
+     "source": "Le Monde Informatique"
+    },
+    {
+     "titre": "Un accord secret de Nvidia avec Pékin aurait aidé les labos chinois",
+     "lien": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Suno veut un nouveau label pour la musique créée par une IA",
+     "lien": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Apple pourrait ouvrir une seconde boutique d'applications dédiée à l'IA",
+     "lien": "https://www.presse-citron.net/oubliez-lapp-store-apple-pourrait-lancer-une-seconde-boutique-dediee-a-lia-pour-liphone/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Goldman Sachs signale des fragilités dans l'emploi face à l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYzUtQ25wcTl5emw0ZTM3TzJUOUNFNHNockZvNXRYVWhIWC1uVWtSam0tczQzd3g1RTVFT09IcFNac0EtU1c4S0hhSkw5M09HcWFsMWpZeVZoa3hIbE5XVjh4MmkyQUVZTDBlSEplZ2F5OVBiN1hhYmdVNUFCUDlNRWdjT01hbm4wMHU1T0NxNTFBZjIxbUNnbA?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "La banque centrale indienne doit adapter sa surveillance aux agents IA",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZmxtQ2RvUkFxSzVkUXZoR2pJTEktSTNPMzVSZ0F5eTZZVzRNUklkWVJFX2lUZGFucUNOcTBOc1JJOWpmWDRYM1QwbDZEc2RSaTliUy1kUjdDd01ZZ3AyYWwtamhFa2hBRXZLa3hZdU5RbXVNX2RjVFhQOGFmUlphWldIX3Y1WGtPMnNYUGlaaklfR3pMa0t1ZXBfSVZxT0ZuZFE4WERRcHVLVW16cjViMXFLcVFISHdzMi1JZGhhUTd5emJMRTNJNmw3UlpmdzFNS1pacGJldDhGMmFLcFR6LVlYWDA0MXBIdi1rag?oc=5",
+     "source": "Zonebourse Suisse"
+    },
+    {
+     "titre": "Afrique du Sud : les régulateurs veulent mieux encadrer l'IA en banque",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd2NGNEdCdFh5bktXTUE4U3BNSlhQd194R0tuZUtPZ2RXWG5pV0t1dnVwVVAwNTNKLXp1a253ZXd2cHo3YWJYck1xMGlJajczaDg1eTNRcUJlaHk4bE1qc0QxZkdDbTByUUwwejZmUWxMMWFpQTd3MU5xeENkcmpiUkJPZU9jM1BRZklRUGVvaG1PVjgxLXlvWU5yQVpUS3pCeFF2MUFtR1RHMGpuV2IxUDRpdjB3aXRNbVFTMkE2cEd1TmlJX2d2Tl9sN2pDUklHaC05R2FGcFpodlpwYXJ6Q3dIN0VRTXZ4eWQ3Nw?oc=5",
+     "source": "Financial Afrik"
+    },
+    {
+     "titre": "OpenAI cherche à faire décoller son chiffre d'affaires",
+     "lien": "https://siecledigital.fr/2026/12/07/face-a-lexplosion-de-ses-depenses-openai-cherche-a-faire-decoller-son-chiffre-daffaires/",
+     "source": "Siècle Digital"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Garde-fous",
+     "theme": "ia",
+     "definition": "Règles ajoutées à une IA pour l'empêcher de produire des contenus dangereux ou de faire des actions interdites.",
+     "exemple": "Un assistant qui refuse d'écrire un faux courrier de la banque applique un garde-fou."
+    },
+    {
+     "terme": "Moyenne mobile",
+     "theme": "data-bi",
+     "definition": "Moyenne recalculée en continu sur une période qui glisse, pour lisser les hauts et les bas d'une courbe et en voir la tendance.",
+     "exemple": "Sur un tableau de bord, la moyenne mobile des ventes de la semaine masque les variations d'un jour à l'autre."
+    },
+    {
+     "terme": "Plan de continuité d'activité",
+     "theme": "banque",
+     "definition": "Document qui décrit comment une entreprise continue de travailler quand un incident grave l'atteint, comme une cyberattaque ou une panne.",
+     "exemple": "Si les services en ligne d'une banque tombent, le plan dit qui prévient les clients et quelles opérations repartent en premier."
+    },
+    {
+     "terme": "Portefeuille électronique",
+     "theme": "quotidien",
+     "definition": "Application du téléphone qui garde vos cartes de paiement et permet de payer sans sortir la carte.",
+     "exemple": "À la caisse, vous approchez le téléphone du terminal au lieu de sortir la carte."
+    },
+    {
+     "terme": "Actualisation des données",
+     "theme": "data-bi",
+     "definition": "Mise à jour régulière des chiffres affichés dans un rapport, pour qu'ils reflètent la situation la plus récente.",
+     "exemple": "Un rapport actualisé chaque matin évite de présenter à une réunion des chiffres de la veille."
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "type": "jour",
    "rien_de_notable": false,
