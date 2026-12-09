@@ -1,6 +1,133 @@
 {
  "editions": [
   {
+   "date": "2026-12-09",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-09T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Le président de Microsoft juge que l'humanité a perdu le contrôle de l'IA",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Brad Smith, président de Microsoft, a appelé à Washington à une loi rapide. Selon lui, les cyberattaques ont presque doublé en six mois, et le chiffrement (le codage qui protège comptes bancaires et réseaux d'eau) est menacé.",
+     "concretement": "Par exemple, si le codage qui protège vos virements était cassé, des inconnus pourraient lire ou modifier vos opérations : c'est ce risque que les banques préparent déjà.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Google Analytics teste un assistant qui explique pourquoi les chiffres baissent",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Google ajoute « Ask Advisor » à son outil de mesure d'audience : on pose des questions en langage courant, et l'assistant explique la cause d'une baisse au lieu de la seulement montrer. Il est en test, pour les comptes en anglais.",
+     "concretement": "Tu peux demander pourquoi les ventes ont chuté pendant la semaine des promotions, et l'outil indique où les visiteurs ont abandonné. Un bon exemple d'IA qui répond à des questions de chiffres.",
+     "origine_exemple": "article",
+     "lien": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "source": "Google"
+    },
+    {
+     "titre": "Sur LinkedIn, 42 % des publications seraient écrites par une IA",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Une étude de GPTZero, un détecteur de textes d'IA, a analysé 43 millions de publications. LinkedIn arrive en tête avec 42 %, devant Facebook (25 %). Attention : ces détecteurs se trompent parfois, donc ces chiffres restent des estimations.",
+     "concretement": "Par exemple, en entretien, on peut vous demander comment vous vous démarquez quand beaucoup de profils paraissent écrits par la même machine : parler de vos vrais projets fait la différence.",
+     "origine_exemple": "illustration",
+     "lien": "https://siecledigital.fr/2026/12/08/sur-linkedin-plus-de-quatre-publications-sur-dix-seraient-desormais-generees-par-ia/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Nano Banana 3 : Google modifie vos images objet par objet",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Google déploie Nano Banana 3, son nouveau générateur d'images, dans Gemini et dans sa recherche. Il change la couleur d'un seul objet, corrige un texte, rend un fond transparent et retient un style personnalisé.",
+     "concretement": "Par exemple, pour une présentation, vous retouchez la couleur d'un logo ou le texte d'une affiche sans passer par un logiciel de retouche, simplement en le demandant à l'IA.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+     "source": "The Verge"
+    },
+    {
+     "titre": "L'Europe va obliger les banques à rembourser les victimes de faux conseillers",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "L'Europe s'apprête à imposer aux banques de rembourser intégralement les clients piégés par un faux conseiller bancaire. Le vote final est attendu le 14 décembre.",
+     "concretement": "Par exemple, tes clients du secteur devront renforcer la détection des fraudes, souvent aidée par l'IA, car chaque arnaque réussie leur coûtera désormais le montant entier.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTE12UHFCT0pmYUg3RE9SNktFZXpla1lIV2d4TVpiRFVlV1E1VjlSbGw0YkN0ckZGdy1zMGhCcGRudWZLbUl4M2UyU3JJQ0lJSmxDYjJkQ2F3ZlJqYlpCTk9kdWd4UWtTTjNTazRzeUd4ajNxS2g2Mms2X003ZmZMQ1NKTWMydW9NU28xUGU1X21NOFBGXy1oN1NVeEwtR0VDcUNyX3NaUDczZGhJMy1PZGo1WVhtS3U3UEVYanpsZE51Zw?oc=5",
+     "source": "JeChange"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Canva lance Cora, un nouvel assistant IA, après des licenciements",
+     "lien": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Anthropic interdit à Claude de chercher des failles dans le chiffrement",
+     "lien": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Apple pourrait créer un nouvel App Store pour les agents IA",
+     "lien": "https://siecledigital.fr/2026/12/07/face-a-lessor-des-agents-ia-apple-pourrait-lancer-une-toute-nouvelle-version-de-son-app-store/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Apple laisserait ChatGPT et Gemini s'installer sur son écran HomeView",
+     "lien": "https://www.frandroid.com/os/ios/3356411_contre-toute-attente-apple-va-laisser-chatgpt-et-gemini-sinstaller-sur-son-ecran-homeview",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Le New York Times attaque SpaceXAI pour l'entraînement de Grok sur ses articles",
+     "lien": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Microsoft publie une IA qui lit l'écran d'un Android et appuie à votre place",
+     "lien": "https://www.frandroid.com/marques/microsoft/3356825_sico-gui-microsoft-publie-une-ia-locale-qui-lit-lecran-de-votre-android-et-appuie-a-votre-place",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Roblox ouvre aux États-Unis son outil IA de création de jeux",
+     "lien": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+     "source": "TechCrunch"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Apprentissage fédéré",
+     "theme": "ia",
+     "definition": "Façon d'entraîner une IA à partir de données qui restent chez leurs propriétaires : seul ce que l'IA a appris est mis en commun, pas les données elles-mêmes.",
+     "exemple": "Plusieurs hôpitaux améliorent ensemble une IA de dépistage sans jamais échanger les dossiers de leurs patients."
+    },
+    {
+     "terme": "Biais de sélection",
+     "theme": "data-bi",
+     "definition": "Erreur qui apparaît quand les données étudiées ne représentent pas bien l'ensemble des cas : les conclusions sont alors faussées.",
+     "exemple": "Un sondage mené uniquement auprès des clients qui répondent aux e-mails donne une image trop flatteuse de la satisfaction générale."
+    },
+    {
+     "terme": "Autorité de contrôle",
+     "theme": "banque",
+     "definition": "Organisme public chargé de vérifier que les banques et les assureurs respectent les règles et protègent leurs clients. Il peut contrôler, alerter et sanctionner.",
+     "exemple": "Une banque qui lance un assistant IA pour ses clients doit pouvoir expliquer son fonctionnement à l'autorité de contrôle."
+    },
+    {
+     "terme": "Stockage en ligne",
+     "theme": "quotidien",
+     "definition": "Service qui conserve vos fichiers (photos, documents) sur des serveurs distants plutôt que sur votre appareil, pour les retrouver depuis n'importe où.",
+     "exemple": "Vos photos de vacances restent accessibles même si votre téléphone tombe en panne ou se perd."
+    },
+    {
+     "terme": "Détection d'anomalies",
+     "theme": "data-bi",
+     "definition": "Méthode qui repère automatiquement les valeurs qui s'écartent nettement de l'habitude, pour signaler une erreur, une panne ou une fraude possible.",
+     "exemple": "Un tableau de bord signale qu'un magasin affiche brusquement des ventes très éloignées de son niveau habituel."
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "type": "jour",
    "rien_de_notable": false,
