@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-10",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-10T06:35+00:00",
+   "sujets": [
+    {
+     "titre": "Google met des agents IA au travail dans Gmail, Docs et Sheets",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Google a lancé cette semaine l'agent Gemini dans ses outils de bureau : un agent, c'est-à-dire une IA qui enchaîne les tâches seule. On lui donne un objectif et il travaille d'une application à l'autre. Il arrive d'abord chez les nouveaux clients des forfaits Business, les autres suivront dans les semaines à venir.",
+     "concretement": "Google donne en exemple un mois d'échanges avec des fournisseurs, que l'agent regroupe dans un tableau de suivi budgétaire sur Sheets.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/marques/google/3358811_google-workspace-passe-aux-agents-gemini-enchaine-desormais-seul-vos-taches-dans-gmail-docs-et-sheets",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "OpenAI chiffre l'eau et l'électricité d'une requête ChatGPT",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "OpenAI affirme qu'une requête médiane (celle qui se situe pile au milieu) consomme 0,33 Wh d'électricité et 0,002 mL d'eau sur place. En comptant l'eau des centrales électriques, il faut ajouter 0,91 mL. La moyenne est bien plus haute, tirée par les usages intensifs.",
+     "concretement": "Pour une vingtaine de messages par jour, l'empreinte tourne autour de 240 mL centrales comprises, soit moins d'une demi-bouteille.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3359359_combien-deau-consomme-vraiment-votre-usage-quotidien-de-chatgpt-openai-donne-enfin-les-chiffres",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Canva lance Cora, un assistant IA gratuit pour créer des visuels",
+     "pour": "Côme",
+     "usage": "outil",
+     "fait": "Canva réunit ses agents IA (des programmes qui font des tâches seuls) dans un seul assistant, Cora : présentation, vidéo ou site web se demandent dans la même fenêtre. Canva annonce des coûts d'IA réduits de plus de 90 %, après avoir dû suspendre sa précédente IA, trop utilisée.",
+     "concretement": "Par exemple, pour préparer un support d'entretien, tu décris en une phrase ce que tu veux et l'assistant propose la présentation.",
+     "origine_exemple": "illustration",
+     "lien": "https://siecledigital.fr/2026/12/09/canva-tente-de-simposer-face-aux-geants-de-lia-avec-son-nouvel-assistant-gratuit/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Les entreprises dépensent autant en IA malgré un usage en hausse",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Depuis fin juillet, la consommation d'IA des entreprises a bondi de 89 %, mais leur facture reste stable : le prix moyen payé a baissé de 47 %, selon deux études. Après un an, de nombreuses entreprises testent aussi plusieurs fournisseurs.",
+     "concretement": "Par exemple, un futur employeur peut utiliser l'IA bien plus qu'avant sans que son budget augmente, car il compare les offres.",
+     "origine_exemple": "illustration",
+     "lien": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "1 600 acteurs financiers testés face à une panne due à l'IA",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Un exercice de place a testé 1 600 acteurs de la finance face à une panne des paiements liée à l'IA. Le principe : simuler une panne pour voir si chacun sait réagir.",
+     "concretement": "Par exemple, un jour où les cartes ne passent plus en magasin : le test mesure si la banque prévient, bascule sur un système de secours et rassure ses clients.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNHVSNnV4QXBfYnR3UXNqRnd6c2s1d19FbmhUaXVHUi1VblY1aFN3b2VFN0NKaFVZdUNzajN6ZXVrNEFFWGNuZHo5NkI4Q3pVQ1B0d3R1aVZTcU9lTHpUYVk3QmFYQ2ttdXJhU3gxeTFNQVBVRm1xMjh6WnBIYV9jWWktZlNQWkp2bzRVWVFCQWNuZi1HX0tuMEtqTkdNSUJYRnVKaGo3SW5FTFlMUFZ5OW45aml1VDRhMGhCU1duRk4zZw?oc=5",
+     "source": "Revue économique de France"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Reuters veut vendre ses articles aux agents d'IA",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVhRVENvTWVHV0RuSEMyRjNMSlZPb2RlSTlnT0p1X1ZxdTZydXZCbDIyWTZCNXhXLVI2ZkJDRlJ5aEpxS3hPRElocC1XX3FyVERPWm9BVS1GTi1zZXMxV2k1RHRWOEhsN25NbTNDT2dTaFlYOGRQSVJzdy1GTmdKLWcxbFhhUk1lZ2c?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Claude permettra de retrouver les créations de ses collègues",
+     "lien": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Le New York Times accuse Grok d'utiliser ses articles sans autorisation",
+     "lien": "https://siecledigital.fr/2026/12/09/le-new-york-times-accuse-grok-dexploiter-des-millions-darticles-sans-autorisation/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Un sénateur républicain veut suspendre les nouveaux centres de données",
+     "lien": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Samsung rachète un spécialiste du refroidissement des centres de données",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3BzbkVZWGl5ZXRwRWRXNGtWcnpJSlpNUVREUFdtMkFJVlRlVjVaRVdqSVE2bFdTSUdFMVN6VGx5Z3NndEZVUnV5U21NY1Y4QkZRblA5ZUJZSng0dTdzS1UtMTFhNEJ6T3FOUHZKVTQ2a3lkVEd1VEdlcEY2SUZ5TmZOZHI5TkhiZktXZ2FEQUNDR1FIdk1nZlVRSHdzejRRbDVvcDNPY2oyNzZkbklaZ3g2RXZWWnNiTWFkWDJRTVA?oc=5",
+     "source": "Euronews.com"
+    },
+    {
+     "titre": "Nvidia ramène le salaire de son patron à 1 dollar",
+     "lien": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "ChatGPT interviendra plus tôt face aux risques de violence",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Deezer défend l'étiquetage de la musique créée par une IA",
+     "lien": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
+     "source": "ActuIA"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Reconnaissance de formes",
+     "theme": "ia",
+     "definition": "Capacité d'un programme à repérer des motifs récurrents dans des données, comme un visage sur une photo ou une habitude dans des achats.",
+     "exemple": "Un programme qui repère qu'un client dépense toujours le week-end dans les mêmes commerces."
+    },
+    {
+     "terme": "Analyse de cohorte",
+     "theme": "data-bi",
+     "definition": "Méthode qui suit un groupe de personnes ayant un point commun, par exemple la date d'inscription, pour voir comment son comportement évolue avec le temps.",
+     "exemple": "Comparer combien de clients inscrits en janvier sont encore actifs, par rapport à ceux inscrits en mars."
+    },
+    {
+     "terme": "Taux d'endettement",
+     "theme": "banque",
+     "definition": "Part des revenus d'un ménage consacrée au remboursement de ses crédits. Les banques le regardent avant d'accorder un nouveau prêt.",
+     "exemple": "Si une grande partie du salaire part déjà dans les mensualités, la banque hésitera à prêter davantage."
+    },
+    {
+     "terme": "Géolocalisation",
+     "theme": "quotidien",
+     "definition": "Fonction qui permet à un téléphone ou à une application de connaître votre position, grâce au signal des satellites ou du réseau mobile.",
+     "exemple": "Une application de livraison qui affiche où se trouve le coursier."
+    },
+    {
+     "terme": "Assurance emprunteur",
+     "theme": "banque",
+     "definition": "Contrat qui rembourse tout ou partie d'un crédit si l'emprunteur ne peut plus payer, par exemple en cas de maladie ou de décès.",
+     "exemple": "Une banque qui demande une assurance en même temps qu'un prêt immobilier."
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "type": "jour",
    "rien_de_notable": false,
