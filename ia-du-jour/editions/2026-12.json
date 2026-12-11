@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-11",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-11T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Databricks lance une IA pour les banques et les assureurs",
+     "pour": "Vous deux",
+     "usage": "banque",
+     "fait": "Databricks propose cinq assistants prêts à l'emploi : risque de crédit, trésorerie, lutte contre le blanchiment, assurance et recherche en investissement. Ils s'appuient sur les définitions propres à chaque établissement, et chaque chiffre renvoie à sa source.",
+     "concretement": "Un comité de crédit peut demander quels groupes de prêts font monter les impayés et obtenir la réponse en quelques secondes, avec la définition utilisée. Les assistants ne font que lire : ils n'accordent aucun crédit.",
+     "origine_exemple": "article",
+     "lien": "https://www.databricks.com/blog/genie-for-financial-services",
+     "source": "Databricks"
+    },
+    {
+     "titre": "Gemini Notebook annonce 93 % d'hallucinations en moins",
+     "pour": "Côme",
+     "usage": "outil",
+     "fait": "Google a mis à jour Gemini Notebook, l'outil où l'on dépose ses documents pour les interroger. Il promet 93 % d'hallucinations en moins, ces erreurs où l'IA invente un fait. Le chiffre vient d'un test conçu par Google, sans taux de départ.",
+     "concretement": "Pour les calculs, l'outil écrit désormais un petit programme au lieu d'estimer : c'est utile pour additionner une colonne de chiffres. Clique tout de même sur chaque citation avant de reprendre un chiffre.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3359405_gemini-notebook-passe-a-gemini-4-et-promet-93-dhallucinations-en-moins",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Chrome applique seul vos consignes enregistrées à Gemini",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Google permet à Gemini dans Chrome d'appliquer seul des compétences, c'est-à-dire des consignes enregistrées une fois pour toutes, quand elles conviennent à la page. On les crée en discutant avec Gemini et on peut y joindre des fichiers de référence.",
+     "concretement": "Une compétence peut servir à rédiger un courriel dans votre style : Gemini l'utilise sans qu'on le lui demande. Elle s'active ou se coupe pour chaque compétence, sur Chrome pour ordinateur.",
+     "origine_exemple": "article",
+     "lien": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "L'Europe voudrait interdire de licencier par algorithme",
+     "pour": "Vous deux",
+     "usage": "entretien",
+     "fait": "Selon Euronews, la Commission européenne présenterait le 15 décembre un projet de loi sur la qualité des emplois. Une décision de licenciement devrait être prise par un humain, jamais par un système automatique. Le texte doit encore être débattu avant d'être adopté.",
+     "concretement": "Par exemple, un logiciel pourrait repérer un salarié peu actif, mais une personne devrait décider et pouvoir expliquer pourquoi. C'est un bon fait à citer en entretien sur l'IA au travail.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.presse-citron.net/si-vous-avez-peur-detre-licencie-par-un-algorithme-cette-nouvelle-loi-europeenne-devrait-vous-rassurer/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "TIME élit le patron d'Anthropic personnalité de l'année",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Le magazine TIME a désigné jeudi 10 décembre Dario Amodei, dirigeant d'Anthropic, personnalité de l'année 2026. L'an dernier, il partageait encore ce titre avec d'autres patrons de l'IA.",
+     "concretement": "Par exemple, en entretien, cela peut servir de repère pour dire quelles entreprises dominent aujourd'hui le débat sur l'IA.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3360343_person-of-the-year-2026-pourquoi-time-a-choisi-le-patron-de-claude-plutot-que-celui-de-chatgpt",
+     "source": "Frandroid"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "ChatGPT permet désormais de réserver une consultation médicale",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjB3aHdlNTJEU2FoRDJPdFNKX3JKZ200V3lFX2lBc3ZOeUplVTBoTUtrZGp1U09RMm9FMFpkN2JuTWdWSFY5MmQxZU5rdl9sNVNhX3FCNl9oYkVsNzRKX2ROb3NEd3l2Y1Q1TDVITzNadGYtWmdPb0RsZ0tKcE9UUEd5cjNGRjNNWlZnSQ?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "JPMorgan discute du paiement par des agents IA avec ses cartes bancaires",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmxTMzJvLUxydWpzLXl3dXhrdHptLWcxRDhoN2Y2NnRzTHUtUEw3MGFzS25LaGxCWDdMeVdRZGhIcVZLM0ZWNm5wZ1FoQ28ySVRVWWZHZks4ZzAzVXluS0doUEkwQlV6WXhnenVPaFRtZl80ZVRyM2s1MWJYQmk4cWdpZl9WYW5TZVBGYW5vNA?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Une banque s'apprête à faire travailler une centaine d'agents IA",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdlFoX3p1UlQzWGNVWlZGWkNTdEpfVVFyNkRodTVaSnEzeHI4aGgtSjJtOUNCSUwzSU5jSmNzdGU0SUVjY0lxMDFvYmtFZzB3LWhSMWZPbEF2V2pIcFBxM3FGR01ZbTZvRVZJeGRvODE?oc=5",
+     "source": "Paperjam"
+    },
+    {
+     "titre": "Confier son budget à une IA : elle conseille surtout de couper les dépenses",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZkdadmpTQS1ZYk5NamxCcUNnTVdNNWFCMDFnaU1YQ0ZGSzlSMGc4c24tcUVzaVdXQTBfUk41eWc5UGx6dFZxX1ZmTUNsSXVOOVNKYmFvT1g5Z293LTFhZkU2TUlob0ZJUnZ2T0xENTJiYXRLelVBMTdsSGN3OVpRb3owOS1INWNCUVVpMEw3aXVpeURkbGc?oc=5",
+     "source": "JeChange"
+    },
+    {
+     "titre": "Une IA antifraude de Mollie fait mieux qu'un modèle classique, en test",
+     "lien": "https://www.actuia.com/actualite/le-transformer-antifraude-de-mollie-bat-un-lightgbm-qui-voyait-les-memes-paiements/",
+     "source": "ActuIA"
+    },
+    {
+     "titre": "ChatGPT Dots veut aussi passer des appels à votre place",
+     "lien": "https://www.frandroid.com/marques/openai/3359693_apres-les-mails-chatgpt-dots-veut-aussi-passer-des-appels-telephoniques-a-votre-place",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Gemini pourra bientôt retrouver votre chien ou vos clés dans la maison",
+     "lien": "https://www.frandroid.com/marques/3359787_gemini-pourra-bientot-retrouver-votre-chien-ou-vos-cles-sur-google-home",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Rivian intègre Claude, ChatGPT et Gemini dans ses voitures",
+     "lien": "https://www.frandroid.com/marques/rivian/3359347_rivian-branche-claude-chatgpt-et-gemini-dans-ses-voitures",
+     "source": "Frandroid"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Supervision humaine",
+     "theme": "ia",
+     "definition": "Principe selon lequel une personne garde la décision finale sur ce que propose une IA, et peut la corriger ou la refuser.",
+     "exemple": "Un logiciel propose de refuser un dossier, mais c'est un conseiller qui valide ou non."
+    },
+    {
+     "terme": "Traçabilité",
+     "theme": "data-bi",
+     "definition": "Capacité à remonter d'un chiffre affiché jusqu'aux données et aux calculs qui l'ont produit.",
+     "exemple": "Un directeur demande d'où vient un résultat d'un tableau de bord, et l'équipe retrouve la source en quelques clics."
+    },
+    {
+     "terme": "Souscription",
+     "theme": "banque",
+     "definition": "Étape où un assureur étudie un risque, accepte ou non de le couvrir, et fixe le prix de la couverture.",
+     "exemple": "Avant de proposer un contrat habitation, l'assureur examine la maison et son quartier."
+    },
+    {
+     "terme": "Extension de navigateur",
+     "theme": "quotidien",
+     "definition": "Petit programme que l'on ajoute à son navigateur pour lui donner une fonction de plus.",
+     "exemple": "Une extension qui bloque les publicités ou qui range vos onglets ouverts."
+    },
+    {
+     "terme": "Référentiel de données",
+     "theme": "data-bi",
+     "definition": "Liste commune qui fixe le sens et le mode de calcul des indicateurs, pour que tout le monde parle de la même chose.",
+     "exemple": "Deux services calculent le « client actif » différemment ; le référentiel impose une seule définition."
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "type": "jour",
    "rien_de_notable": false,
