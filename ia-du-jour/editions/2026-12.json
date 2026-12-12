@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-12T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "OpenAI lance GPT-6.3 Astra, avec trois fois plus d'usage pour les abonnés",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "OpenAI déploie GPT-6.3 Astra dans ChatGPT pour les abonnés payants. Le quota d'utilisation est triplé au même prix, et l'IA comprend directement le son et le mouvement d'une vidéo, pas seulement des images fixes.",
+     "concretement": "Par exemple, vous pouvez lui donner l'enregistrement d'une réunion en vidéo et lui demander qui a dit quoi, avec l'intonation de chacun.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/openai-chatgpt/3362965_openai-corrige-le-tir-en-urgence-avec-gpt-6-3-astra-quotas-triples-dans-chatgpt-analyse-video-native-et-prix-casse-face-a-claude",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Google vérifie désormais l'origine d'une photo ou d'une vidéo",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "L'outil gratuit de Google lit maintenant les informations cachées dans un fichier (on parle de C2PA) qui indiquent qui l'a créé et avec quels outils. Il repère aussi le filigrane invisible de Google. Un fichier sans ces marques n'est pas forcément authentique.",
+     "concretement": "Par exemple, avant de partager une photo d'actualité qui vous semble étrange, vous la déposez dans l'outil pour savoir si une IA l'a fabriquée.",
+     "origine_exemple": "illustration",
+     "lien": "https://siecledigital.fr/2026/12/11/google-ameliore-son-outil-gratuit-pour-distinguer-les-vraies-photos-des-images-generees-par-ia/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Anthropic et OpenAI visés par des procédures européennes, selon Bloomberg",
+     "pour": "Alix",
+     "usage": "general",
+     "fait": "Selon Bloomberg, la Commission européenne prépare des procédures contre les deux entreprises, au titre de sa loi sur l'IA. Elle pourrait exiger l'accès à leurs modèles, voire leur retrait du marché européen, avec des amendes jusqu'à 3 % du chiffre d'affaires mondial.",
+     "concretement": "Par exemple, un client de ton cabinet qui utilise ces IA devra peut-être prouver qu'il garde le contrôle si l'un des outils est retiré.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+     "source": "ActuIA"
+    },
+    {
+     "titre": "Le trafic du site de Claude a bondi de 1 739,5 % en moins de deux ans",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "Selon Similarweb, le site de Claude est passé de 76,76 millions de visites mensuelles en janvier 2025 à 1,408 milliard en novembre 2026. Cela ne compte ni les applications ni l'accès réservé aux développeurs, et reste inférieur à ChatGPT.",
+     "concretement": "Par exemple, en entretien, tu peux citer ce chiffre pour montrer que les outils d'IA entrent vite dans le quotidien des entreprises, tout en précisant ses limites.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.presse-citron.net/ce-chiffre-confirme-lascension-fulgurante-de-claude-en-2026/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Des attaques attribuées à l'IA saturent les défenses par leur nombre",
+     "pour": "Alix",
+     "usage": "general",
+     "fait": "Les attaques de fin novembre reprennent des techniques connues, comme essayer des mots de passe en série, mais à un rythme qui force des organisations à fermer des services. Microsoft a corrigé plus de cinq fois plus de failles qu'en 2025. Le FBI conseille d'exposer moins de choses sur internet.",
+     "concretement": "Par exemple, un site qui laisse essayer des mots de passe sans limite sera vite submergé, alors qu'un blocage après quelques essais ralentit l'attaque.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/",
+     "source": "ActuIA"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "ING lance un assistant IA pour les opérations bancaires aux Pays-Bas",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0hqT1pKTmRLUzRsdUpZVWFjd2RKQUFHSi02T1dJR2ZSdnBJODVaWTUwcWNmQURRQzFxMzk1RWJrekM1SEFPOHFWS0d2SjFtZDFmQk5wa2k5aTFZaVNFVFhlb2Nub3JhYURnTU9uZzE4cmNxUDJCOGkyYmxZOFZ1eU9rRm9EaDB5MDV0LWdZa3ZtYS0td0JTUXBoNUprN2htMjIxei1GV3JPa2x0?oc=5",
+     "source": "Business AM"
+    },
+    {
+     "titre": "Une grande banque française réorganise sa banque d'investissement, avec l'IA en cause",
+     "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSU1BOEJLR1FXRmV5Q3dMSHF6VWRCdkdVS2F1TTZRZ0FYSkEwNDd5QW5ncWhDcjNoMERKWUFEYmp5Q3RrUmZtZEFpMFpsQUhtSDRteUpySUV4MmlNNmJFS0pSNHFpVXRRU0tQNEtkR09kdy10aXZUbEN3d2duYjZ3NUx5ZmxWTXo3dk5jSmQ0WFNEaDFWUmpNb2hBaXBFdDNUOEZKS3lVOHR1RUZ3LXFWZlhHQlM4OUFUYlB6ZFRjM3EzeHZlY0dSd1pEdkRHeF8zZGRvdWh6RG1KaV9tek9hX2YwWTlPM0FDcTNaQUhEa09wQVBnOGpfZHl4OFR2TGI4a1J6Umo0MTg?oc=5",
+     "source": "Les Echos"
+    },
+    {
+     "titre": "Un utilisateur de ChatGPT aurait vu l'IA repérer son mini-AVC",
+     "lien": "https://www.presse-citron.net/chatgpt-la-sauve-lia-devine-quil-fait-un-avc-sans-utiliser-le-moindre-capteur/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "ChatGPT peut suspendre un compte 24 heures en cas de fixation sur la violence",
+     "lien": "https://www.frandroid.com/marques/openai/3361425_chatgpt-peut-desormais-suspendre-votre-compte-24-heures-si-vous-faites-une-fixation-sur-la-violence",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Le chantier d'un centre de données promis à Anthropic est suspendu faute de financement",
+     "lien": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
+     "source": "ActuIA"
+    },
+    {
+     "titre": "Proton lance Lumo Code, un agent de programmation plus respectueux de la vie privée",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3361179_besoin-dune-alternative-a-claude-code-et-openai-codex-voici-lumo-code-un-agent-de-codage-qui-protege-vraiment-vos-projets",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Amazon veut mettre Alexa dans les lunettes, les enceintes et même un pendentif",
+     "lien": "https://www.frandroid.com/marques/amazon/3361123_lunettes-enceintes-pendentif-amazon-veut-mettre-alexa-dans-tous-les-recoins-de-votre-vie",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "La haute-commissaire à l'enfance ne veut pas de jouets dotés d'IA",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3361047_les-jouets-dotes-dia-sont-des-predateurs-la-haute-commissaire-a-lenfance-ne-veut-pas-dia-sous-le-sapin-de-vos-enfants",
+     "source": "Frandroid"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Invite",
+     "theme": "ia",
+     "definition": "La consigne qu'on écrit à une IA pour lui demander quelque chose. Plus elle est précise, plus la réponse est utile.",
+     "exemple": "Écrire « résume ce rapport en trois phrases pour un lecteur pressé » donne une meilleure réponse que « résume »."
+    },
+    {
+     "terme": "Entonnoir de conversion",
+     "theme": "data-bi",
+     "definition": "Le chemin que suivent les clients, de la première visite jusqu'à l'achat. À chaque étape, une partie d'entre eux s'en va, ce que l'on mesure.",
+     "exemple": "Sur un site de voyage, beaucoup de visiteurs regardent une offre, moins la réservent, moins encore paient."
+    },
+    {
+     "terme": "Risque de contrepartie",
+     "theme": "banque",
+     "definition": "Le risque que l'autre partie d'un contrat ne puisse pas payer ce qu'elle doit. Les banques le surveillent pour chaque client et chaque partenaire.",
+     "exemple": "Une banque prête à une entreprise qui dépend d'un seul gros client : si ce client fait faillite, le prêt est menacé."
+    },
+    {
+     "terme": "Mémoire cache",
+     "theme": "quotidien",
+     "definition": "Une réserve où un appareil garde des copies de pages ou d'images déjà vues, pour les réafficher plus vite sans les retélécharger.",
+     "exemple": "Quand une page s'affiche vite la deuxième fois, c'est que votre navigateur a gardé ses images en mémoire cache."
+    },
+    {
+     "terme": "Données ouvertes",
+     "theme": "data-bi",
+     "definition": "Des données publiées par une administration ou une organisation, que chacun peut consulter et réutiliser librement.",
+     "exemple": "Une carte des pistes cyclables d'une ville, téléchargeable par tous, permet à un analyste de construire son propre tableau de bord."
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "type": "jour",
    "rien_de_notable": false,
