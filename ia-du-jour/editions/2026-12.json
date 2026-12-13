@@ -1,6 +1,101 @@
 {
  "editions": [
   {
+   "date": "2026-12-13",
+   "type": "semaine",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-13T06:33+00:00",
+   "sujets": [
+    {
+     "titre": "Anthropic et OpenAI visés par des procédures européennes, selon Bloomberg",
+     "pour": "Alix",
+     "usage": "general",
+     "fait": "Selon Bloomberg, la Commission européenne prépare des procédures contre les deux entreprises, au titre de sa loi sur l'IA. Elle pourrait exiger l'accès à leurs modèles, voire leur retrait du marché européen, avec des amendes jusqu'à 3 % du chiffre d'affaires mondial.",
+     "concretement": "Par exemple, un client de ton cabinet qui utilise ces IA devra peut-être prouver qu'il garde le contrôle si l'un des outils est retiré.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+     "source": "ActuIA",
+     "repris_du": "2026-12-12"
+    },
+    {
+     "titre": "Google met des agents IA au travail dans Gmail, Docs et Sheets",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Google a lancé cette semaine l'agent Gemini dans ses outils de bureau : un agent, c'est-à-dire une IA qui enchaîne les tâches seule. On lui donne un objectif et il travaille d'une application à l'autre. Il arrive d'abord chez les nouveaux clients des forfaits Business, les autres suivront dans les semaines à venir.",
+     "concretement": "Google donne en exemple un mois d'échanges avec des fournisseurs, que l'agent regroupe dans un tableau de suivi budgétaire sur Sheets.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/marques/google/3358811_google-workspace-passe-aux-agents-gemini-enchaine-desormais-seul-vos-taches-dans-gmail-docs-et-sheets",
+     "source": "Frandroid",
+     "repris_du": "2026-12-10"
+    },
+    {
+     "titre": "Databricks lance une IA pour les banques et les assureurs",
+     "pour": "Vous deux",
+     "usage": "banque",
+     "fait": "Databricks propose cinq assistants prêts à l'emploi : risque de crédit, trésorerie, lutte contre le blanchiment, assurance et recherche en investissement. Ils s'appuient sur les définitions propres à chaque établissement, et chaque chiffre renvoie à sa source.",
+     "concretement": "Un comité de crédit peut demander quels groupes de prêts font monter les impayés et obtenir la réponse en quelques secondes, avec la définition utilisée. Les assistants ne font que lire : ils n'accordent aucun crédit.",
+     "origine_exemple": "article",
+     "lien": "https://www.databricks.com/blog/genie-for-financial-services",
+     "source": "Databricks",
+     "repris_du": "2026-12-11"
+    },
+    {
+     "titre": "Google Analytics teste un assistant qui explique pourquoi les chiffres baissent",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Google ajoute « Ask Advisor » à son outil de mesure d'audience : on pose des questions en langage courant, et l'assistant explique la cause d'une baisse au lieu de la seulement montrer. Il est en test, pour les comptes en anglais.",
+     "concretement": "Tu peux demander pourquoi les ventes ont chuté pendant la semaine des promotions, et l'outil indique où les visiteurs ont abandonné. Un bon exemple d'IA qui répond à des questions de chiffres.",
+     "origine_exemple": "article",
+     "lien": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "source": "Google",
+     "repris_du": "2026-12-09"
+    },
+    {
+     "titre": "L'IA bouleverse déjà l'emploi des jeunes banquiers, chiffres à l'appui",
+     "pour": "Vous deux",
+     "usage": "entretien",
+     "fait": "Un article des Echos réunit des chiffres sur la façon dont l'IA change déjà l'emploi des jeunes banquiers.",
+     "concretement": "Par exemple, les tâches de préparation de dossiers confiées aux débutants sont parmi les premières qu'une IA reprend : en entretien, mieux vaut savoir dire ce que vous apportez en plus.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcU4yT2prOGlwUWlvVWNsMDZHUVEzUzM4QldFZ0ZkWFhscjZVYmpKOGdVNlU0SW53MU5YM09BUGFiaFQzRkE1MXF6Q0NNX19jS29GQVZWZ25DT1dPYTNsNTVyLUdxbE8wSk5iRVRDTnpDU1NlZEtqOFhYWHRwejc5ZDF5Nm9hLWNWWWJfZjZpWVpJNnBJVUVLemdMeFVZMExhRHNXY3duejZhMERmUUZaMFZtUVRMbjNzYnZTMTVBN1licE1ud1dldF95T2lXdUxXQVpYVUd5WmJ5WlRVTjBsN0pB?oc=5",
+     "source": "Les Echos",
+     "repris_du": "2026-12-08"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Modèle de fondation",
+     "theme": "ia",
+     "definition": "Un très grand modèle d'IA entraîné sur une énorme masse de textes ou d'images, qui sert ensuite de base à de nombreux outils différents.",
+     "exemple": "Par exemple, un même modèle de base peut alimenter un assistant d'écriture et un outil de résumé de réunions."
+    },
+    {
+     "terme": "Indicateur retardé",
+     "theme": "data-bi",
+     "definition": "Une mesure qui constate un résultat une fois qu'il est acquis, comme le chiffre d'affaires du mois écoulé. Elle confirme une tendance mais ne la prévoit pas.",
+     "exemple": "Le chiffre d'affaires du trimestre passé dit ce qui s'est produit, pas ce qui va arriver."
+    },
+    {
+     "terme": "Réassurance",
+     "theme": "banque",
+     "definition": "Une assurance prise par un assureur auprès d'une autre société pour se protéger contre des sinistres très coûteux ou très nombreux.",
+     "exemple": "Après une grande tempête, l'assureur est remboursé en partie par son réassureur."
+    },
+    {
+     "terme": "Fil d'actualité",
+     "theme": "quotidien",
+     "definition": "La liste de publications qu'un réseau social ou une application affiche, classées par un algorithme selon ce qu'il pense vous intéresser.",
+     "exemple": "Deux personnes qui suivent les mêmes comptes ne voient pas forcément les mêmes publications en premier."
+    },
+    {
+     "terme": "Donnée de référence",
+     "theme": "data-bi",
+     "definition": "Une information stable et partagée par toute l'entreprise, comme la liste des pays ou des codes produits, qui sert de point commun entre les tableaux.",
+     "exemple": "Si chaque service écrit le nom d'un pays à sa façon, les totaux ne tombent pas juste."
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "type": "jour",
    "rien_de_notable": false,
