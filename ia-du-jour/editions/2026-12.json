@@ -1,6 +1,133 @@
 {
  "editions": [
   {
+   "date": "2026-12-14",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-14T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Anthropic lance Claude Data, un outil de tableaux de bord",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Anthropic entre sur le terrain des tableaux de bord avec Claude Data. Selon le site spécialisé Decideo, cela menace surtout le métier d'analyste de données débutant.",
+     "concretement": "Par exemple, les tâches de départ d'un premier poste, comme monter un rapport de ventes, pourraient être confiées à l'IA. En entretien, montre que tu sais poser la bonne question aux chiffres et juger le résultat.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeVJ3MGdOWGRnenE1VVRqTWQ1ZVQ0X01tUTRJQ05ReC13bHZpMjJ4MUQzVXJuUlpYVTB4eWU4M1pNRFdwc0VoV0xFWHl0QWNINW9wSVBpaU1hWjYtM1dfTmJNOGMwR2J0WFowSnowd2theVRfaGh5cGl3Xy14M1d6S21mVm5pX3RJVzJuclBHa2RXU1BYX0EySmx4a2RBTThDa0p2cGRNS244Z1FmekJIWGpRZVp6NUlfcWRDeklPVTFWNUFIc1pTSE9HbHl1MlVGX1NnWlZ2NUQ1dm9jekxkS1RB?oc=5",
+     "source": "Decideo - Actualités sur le Big Data, Business Intelligence, Data Science, Data Mining"
+    },
+    {
+     "titre": "L'IA pourrait emporter la facturation à l'heure des cabinets",
+     "pour": "Alix",
+     "usage": "entretien",
+     "fait": "Dans les cabinets d'avocats, on facture le temps passé. Si l'IA fait le travail bien plus vite, Les Echos se demandent si ce modèle tiendra : un professionnel juge qu'il faudrait facturer dix fois moins.",
+     "concretement": "Par exemple, une analyse qui prenait des jours en prend quelques heures avec l'IA. Tu peux t'attendre à ce que des clients de conseil demandent un prix au résultat plutôt qu'à l'heure passée.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNTkJXTTRPaW0xaFNaRHZJUi1JeU1kZGJ4S3ViY1ZiZDJEZzYxLThlSUNoajZBVkVncnpsNEV4S1Zaby1WUGZDWkNSZlpWM0tpU2w1emZsWHE4blBYSDZyWU16cGJ5TmFrZy1WcC03Yk5iXzlmd2F4T05DdlhYUmx0d1NSdjlzUkZzc3E1WjNWYW5tTEw5RUg3SjV2ZDU2UjBkUk85MVBmdkwtbkNRQURXMjJtQkhJUWNqV2ZDMXVwUjNYeEpJcnZ2MlNUaVNCMTNDdTVrdmUwTThlMDJjSkEyeTJQLXZPRHlfVnlpclRKYWl2WHJEdjU3SkV3TTZFRXB0ZjZKNEVFRVdSNTFTRWE2eEZPVm9xOTFRengzd0FWd01VbWhhUkJkMU9EdjNnMEYtYWhjelpjWXFXa2NrUUY4enVlbzZrZC1OYmRHMGdSZS1BaEpoelE?oc=5",
+     "source": "Les Echos"
+    },
+    {
+     "titre": "Des fraudeurs utilisent l'IA pour contourner la biométrie",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Des cybercriminels se servent de l'IA pour tromper les contrôles biométriques, comme la reconnaissance du visage. Les experts conseillent de protéger les applications dès leur conception.",
+     "concretement": "Par exemple, un faux visage fabriqué par IA peut servir à ouvrir un compte bancaire en ligne. Pour une banque cliente, cela renforce l'intérêt de contrôles complémentaires à la simple reconnaissance du visage.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVYzU3J3Q2ZxeFJkaGp6Q0RZNGNjOEtxZldPdGJiVzVLWFg2UEJKMHpCTjhXcVU4Tk1Jenhxa2pPeXhqWVppQ3dRTC1XaVZsV2ljQUc3RWJ4NDE3Y2xrTE9iNFRNdWxGdTFtLUJCOGhHOUhEeHFmLTFkZmhaek9BUnkxdFVBblBjWEVPbGY3cTRHQm5uX3c1VXJSRERfQWM2RVdEMWhjMkpxX2ZlVDNVUlVKUQ?oc=5",
+     "source": "Vietnam.vn"
+    },
+    {
+     "titre": "Plaud One : un enregistreur IA caché dans des écouteurs",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Plaud glisse son enregistreur IA dans une paire d'écouteurs. Un journaliste du site Frandroid l'a testé en visio et en interview : la transcription est bien meilleure que celle d'un iPhone. L'abonnement et l'encombrement sont les points à vérifier.",
+     "concretement": "Par exemple, vous pourriez transcrire une réunion ou un entretien d'embauche répété, puis relire le texte. Vérifiez le prix de l'abonnement avant d'acheter.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/plaud/3363129_test-du-plaud-one-jai-compare-sa-transcription-a-celle-dun-iphone-en-conference-lecart-est-enorme",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "L'IA pour apprendre à gérer son argent en peu de temps",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Les Echos racontent comment l'IA change la gestion de son argent au quotidien. Un témoin dit avoir appris à son père à gérer ses finances en peu de temps grâce à elle.",
+     "concretement": "Par exemple, on peut demander à un assistant IA d'expliquer un relevé de compte ligne par ligne, puis de proposer un budget simple. Gardez un œil critique sur ses réponses.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNS3IxamptZEV6X0ltamtpb3BRUzNURHZuOUZYNzktdnBHXzB6WExBcV9ZZUQ5QTlMXzBCcmdFUXhDNDJJMVJCLUR4czZDLTc1aExiS0x0YnNnY29JQndVSXNCcXUxb2ZjeGlONGFpVnU5VzFpLTFVaS03NkdPNWRTS3cyZmg2dkRQSFBNN2h6YXUybzQ1ejVFVWNBcTE1NlVjdkNPSFNQYUNtOUVHVkRlQmhnYV9wVkI5LW9fLURrVXZodXpiX0tTcU9NMlRNWjRoWlZfZ0h6NlRkZUJkZ2ZORXFrcjBOeDFVRmlLTEI3Z0NTZw?oc=5",
+     "source": "Les Echos"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Nvidia ne vend plus seulement ses puces d'IA, il les loue aussi",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjX2JSSmlXVkJjWjJjczQxQzEzOGFfSmtNNXZvNU5zNmxRZUlxclg5LWpYbG5SMlE4OUFDbFBmYVpkdlk2SEJaNnBJc3dXd2c4LVg5aENKa0owVGpjUmg3NkE5enB0cGo4YUk5MGJUSlAtNjRpaEdn?oc=5",
+     "source": "Vietnam.vn"
+    },
+    {
+     "titre": "Geoffrey Hinton alerte sur les cyberattaques menées par des IA",
+     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVN5LW5XblBNVUJlNlVZVHdONW5BZngzQXExM2dtdTBWTURqaE9OdlJHcEFFNU5NNFpubjJyRzA4T0dQcTBGOHdpcno3bkQ5VUFQSGJqamxEWk9KUXRxWGE0VU53SDgyTjZoU2ZjQU5RU2hyemFKa0xQR2x4TFZfcjd2VklPb1NrWVdYRzFnOEs4N28?oc=5",
+     "source": "NeoTeo"
+    },
+    {
+     "titre": "Microsoft s'inquiète d'un langage que les IA utiliseraient entre elles",
+     "lien": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
+     "source": "Numerama"
+    },
+    {
+     "titre": "De faux logiciels piègent les assistants IA pour leur faire recommander un virus",
+     "lien": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+     "source": "Numerama"
+    },
+    {
+     "titre": "Le risque d'une crise de crédit liée à l'IA inquiète les marchés",
+     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEJ5RUZEbFdxeWxrN3RjdEdPMnFvcndOSjFRa21tVndpSzVKQ0hLMUY1WjFuanlyaFZVcFRQNkNVZWxLWWtjanJTSUtTU3pUcG5yeWxCU1BLWkdBd1NyUEluMVNGWTIzWDk5Zi1YQjg4LVdrSXJXNmpEUU9FTWdZU2pyNUUxWVVsSmdCOG5BWGNENUtCaXVON1RDaFUwRjFsTkRsT25R?oc=5",
+     "source": "L'Agefi"
+    },
+    {
+     "titre": "Des chercheurs montrent que des jeux comme Tetris freinent des cyberattaques d'IA",
+     "lien": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Les utilisateurs de Claude demandent avant tout plus de sécurité",
+     "lien": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "source": "TechCrunch"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Apprentissage continu",
+     "theme": "ia",
+     "definition": "Capacité d'une IA à se corriger et à s'améliorer au fil du temps, avec de nouvelles données, sans repartir de zéro.",
+     "exemple": "Un outil de tri de courriels qui s'ajuste à mesure que vous corrigez ses erreurs."
+    },
+    {
+     "terme": "Fouille de données",
+     "theme": "data-bi",
+     "definition": "Recherche automatique de régularités cachées dans une grande masse de données, pour en tirer des enseignements utiles.",
+     "exemple": "Repérer que les clients qui achètent un produit en rachètent souvent un autre le mois suivant."
+    },
+    {
+     "terme": "Cube de données",
+     "theme": "data-bi",
+     "definition": "Manière d'organiser des chiffres pour les regarder sous plusieurs angles à la fois : le temps, le lieu, le produit.",
+     "exemple": "Passer d'un total annuel à la vue mois par mois, puis région par région, d'un simple clic."
+    },
+    {
+     "terme": "Taux effectif global",
+     "theme": "banque",
+     "definition": "Coût réel d'un crédit exprimé en pourcentage par an : il inclut les intérêts, mais aussi les frais et l'assurance obligatoires.",
+     "exemple": "Pour comparer deux offres de prêt, on regarde ce taux plutôt que le seul taux affiché."
+    },
+    {
+     "terme": "Wi-Fi public",
+     "theme": "quotidien",
+     "definition": "Connexion sans fil ouverte à tous dans un lieu comme une gare ou un café : pratique, mais d'autres personnes peuvent espionner ce qui y circule.",
+     "exemple": "On évite d'ouvrir son application bancaire depuis le réseau d'une gare."
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "type": "semaine",
    "rien_de_notable": false,
