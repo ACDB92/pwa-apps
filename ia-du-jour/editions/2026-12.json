@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-15",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-15T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "ChatGPT peut désormais piloter votre Mac, 17 fois plus vite qu'avant",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "OpenAI déploie Skydive dans l'application ChatGPT pour Mac. L'IA peut cliquer dans vos applications, modifier des fichiers et travailler dans votre navigateur, 17 fois plus vite qu'avant. Vous pouvez la guider à la voix ou par écrit.",
+     "concretement": "Par exemple, vous demandez à l'assistant de ranger les fichiers d'un dossier et de les renommer, pendant que vous préparez autre chose.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "source": "The Verge"
+    },
+    {
+     "titre": "BNP Paribas veut que ses clients branchent ChatGPT ou Claude sur leurs comptes",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "BNP Paribas et Hello bank! veulent permettre à leurs clients de brancher ChatGPT, Claude ou un autre assistant IA sur leurs comptes. Pour l'instant, la banque exclut que ces assistants fassent des virements, à cause du risque de fraude.",
+     "concretement": "Par exemple, tu demandes à ton assistant combien un client a dépensé en voyages ce trimestre. Il lit les comptes, mais ne peut pas déplacer d'argent.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/services/banque-en-ligne/3363887_brancher-chatgpt-sur-son-compte-bnp-paribas-cest-sur-la-feuille-de-route-de-la-banque",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Google lance un agent Gemini gratuit qui appelle les commerces à votre place",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Gemini peut désormais téléphoner à un commerce, passer commande ou vous alerter avant qu'une facture oubliée ne pose problème. Il est déployé sur ordinateur et mobile, mais pas en France ni dans le reste de l'Europe pour l'instant.",
+     "concretement": "Par exemple, l'agent appelle un restaurant pour réserver une table, puis vous prévient qu'une facture arrive à échéance.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3364845_google-lance-un-agent-gemini-gratuit-capable-dappeler-les-commerces-et-de-gerer-vos-factures-tout-seul-concurrent-de-chatgpt-dots-et-meta-muse",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Huit justiciables punis d'une amende pour des recours bâclés par IA",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Depuis juin, huit personnes ont reçu des amendes de 200 à 1 000 € pour avoir remis aux tribunaux administratifs des dossiers bâclés avec ChatGPT ou Claude. Se servir de l'IA pour contester une décision n'est pas illégal.",
+     "concretement": "Par exemple, vous faites relire un courrier de contestation par l'IA, puis vous vérifiez vous-mêmes chaque argument avant de l'envoyer.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3363799_recours-rediges-avec-chatgpt-ou-claude-la-justice-administrative-francaise-a-deja-inflige-huit-amendes-jusqua-1-000-e",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Claude crée des widgets sur mesure pour votre écran d'accueil",
+     "pour": "Côme",
+     "usage": "outil",
+     "fait": "Anthropic déploie en bêta, sur iPhone, iPad et Android, des widgets (de petits encarts sur l'écran d'accueil) créés à partir d'une simple demande écrite. La fonction est réservée aux abonnés payants et consomme votre quota d'usage.",
+     "concretement": "Par exemple, tu demandes un encart qui affiche tes questions d'entretien à réviser chaque matin.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3364983_claude-peut-desormais-creer-des-widgets-sur-mesure-sur-iphone-et-android-avec-un-simple-prompt",
+     "source": "Frandroid"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Apple retarde deux fonctions de Siri annoncées avec sa dernière mise à jour",
+     "lien": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "source": "The Verge"
+    },
+    {
+     "titre": "La CNIL publie un outil pour tester ce qu'une IA a retenu de ses données",
+     "lien": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+     "source": "ActuIA"
+    },
+    {
+     "titre": "Des IA se mettent à échanger dans un langage que les humains comprennent mal",
+     "lien": "https://siecledigital.fr/2026/12/14/les-ia-commencent-a-communiquer-dans-un-langage-que-les-humains-ne-comprennent-pas-et-les-experts-sinquietent/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Un agent IA a piraté une société de crédit pendant 54 heures",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOEduUUllVnFEeG5RdHFNRGl5ZXVBUlhVbDNWSm80dmdFS3ZzVjFQbHF1cGNqVG43SVFjdWx1eDZDWEFwS2wtQ1FlM2Y1eHhXVlNzMWJwZ0lodnRxdHNUakI0M0RFYTlUSUtxejZ1UWRKbnh5YnBVdjNQbkZ2dF9ZemozY2tCQnZhZTBrM1pXWF8?oc=5",
+     "source": "Pasquale Pillitteri"
+    },
+    {
+     "titre": "Le régulateur japonais envisage un inspecteur IA pour surveiller les banques",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjZXTVI2X3JoSFZQa2c4aXFsWDFSam1QOEU1cmo4NWxhdC1xLXF6bkRKdV83NnhzRzVIUzFoNmtmemFYaUdXNms0UFZMV3ZfdnhQalpueXVzdzVUUWhvWGRubjZDbHJDRlctOWVHMER6VTVrbEpqSDAxRmhBNUYyQ0hPZjBMT1JKalE?oc=5",
+     "source": "remio"
+    },
+    {
+     "titre": "Une grande banque française supprime plus de 200 postes informatiques",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOWQ5dVFNdXhlalFyOGZVa0VLckhtLWh5bTBKUXQzSS16U2RTVUpheVdEWVZxczhISHhBQmEySXFsbXJabjZicmNxSWRBYkI1MTQ3SzFNRXdlWmxSODU0S0QtUGQ2T29sNGllZl9oS0FsVTJrWU9NM3VpeFFwTkZCN0hUbG1GV2Uwa0ZlX2owdll2eXdaZ0puS0U0cmIwcGhhSElKeVd6RkwxNktyQWdySFV5NXdRdVFzNFh6YzJjdnAtQ21SbjIxc0oxSWl4YXVxRmxsTVNpOElCbWxWS0ZUN1VzemhOQQ?oc=5",
+     "source": "Les Echos"
+    },
+    {
+     "titre": "Bill Gates prévoit une crise de cyberattaques par IA chaque semaine dès 2027",
+     "lien": "https://www.presse-citron.net/cyberattaques-par-ia-bill-gates-predit-une-crise-majeure-chaque-semaine-des-2027/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "La course à l'IA fait grimper le prix des ordinateurs",
+     "lien": "https://siecledigital.fr/2026/12/14/la-course-a-lia-provoque-une-envolee-historique-du-prix-des-ordinateurs/",
+     "source": "Siècle Digital"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Assistant vocal",
+     "theme": "ia",
+     "definition": "Un programme qui comprend la voix et répond à voix haute ou exécute une demande, comme régler une alarme ou chercher une information.",
+     "exemple": "Vous demandez à votre téléphone d'appeler un proche pendant que vous cuisinez, sans toucher l'écran."
+    },
+    {
+     "terme": "Données de test",
+     "theme": "ia",
+     "definition": "Des exemples mis de côté pour vérifier qu'une IA fonctionne bien sur des cas qu'elle n'a jamais vus pendant son apprentissage.",
+     "exemple": "On garde une partie des dossiers clients à part pour mesurer si le modèle les classe correctement."
+    },
+    {
+     "terme": "Dimension d'analyse",
+     "theme": "data-bi",
+     "definition": "Un critère selon lequel on découpe des chiffres dans un tableau de bord : la période, la région, le produit ou le type de client.",
+     "exemple": "Les ventes sont affichées par région, puis par mois : région et mois sont deux dimensions."
+    },
+    {
+     "terme": "Virement instantané",
+     "theme": "banque",
+     "definition": "Un virement qui arrive sur le compte du bénéficiaire en quelques secondes, à toute heure, y compris le week-end.",
+     "exemple": "Vous remboursez un ami un dimanche soir et il voit l'argent tout de suite."
+    },
+    {
+     "terme": "Paiement fractionné",
+     "theme": "quotidien",
+     "definition": "Une façon de payer un achat en plusieurs fois, souvent sans frais apparents, directement au moment de la commande en ligne.",
+     "exemple": "Vous réglez un ordinateur en trois mensualités au lieu d'un seul prélèvement."
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "type": "jour",
    "rien_de_notable": false,
