@@ -1,6 +1,133 @@
 {
  "editions": [
   {
+   "date": "2026-12-16",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-16T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "L'Assurance Maladie prépare une IA publique pour vos questions de santé",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "L'État et l'Assurance Maladie veulent lancer un assistant IA gratuit, avec des données hébergées en France. Une version d'essai est prévue dans quelques semaines, l'ouverture au public au printemps 2027. Il ne posera aucun diagnostic et ne conseillera aucun médicament.",
+     "concretement": "Vous pourrez lui demander comment vous faire rembourser des lunettes, ou si votre pharmacien peut vous aider pour un mal de gorge. Il renverra toujours vers un humain si besoin.",
+     "origine_exemple": "article",
+     "lien": "https://www.presse-citron.net/elle-repondra-a-vos-questions-de-sante-lassurance-maladie-va-lancer-une-ia-publique-medicale-en-2027/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Power BI retirera les graphiques faits avec du code en mai 2027",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Microsoft annonce que Power BI, son outil de tableaux de bord, retirera en mai 2027 les visuels en R et en Python, c'est-à-dire des graphiques créés avec du code. Le bilan de décembre apporte aussi de nouvelles options de mise en forme des rapports.",
+     "concretement": "Par exemple, si un tableau de bord contient un graphique sur mesure fait avec du code, il faudra le refaire avec un graphique standard avant cette date.",
+     "origine_exemple": "illustration",
+     "lien": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+     "source": "Power BI (mises à jour)"
+    },
+    {
+     "titre": "Geoffrey Hinton craint que des cyberattaques par IA fassent tomber des banques",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Dans un entretien publié le 11 décembre, ce pionnier de l'IA, prix Nobel de physique 2024, juge qu'il y a « de bonnes chances » que de grandes banques soient mises à terre par des cyberattaques conçues avec l'aide de l'IA. Il a réparti ses économies entre trois banques.",
+     "concretement": "Par exemple, une banque pourrait voir ses services en ligne paralysés pendant des heures, sans que ses équipes comprennent tout de suite pourquoi : un scénario à garder en tête face à des clients inquiets.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.presse-citron.net/votre-argent-plus-securite-banque-face-risques-piratage-parrain-ia-mis-fortune-abri/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Allstate attribue sa panne géante à des cyberattaques pilotées par l'IA",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "L'assureur américain Allstate reconnaît, dans un document remis au régulateur boursier, que sa panne de novembre venait de cyberattaques qu'il croit conduites par l'IA. Il avait dû mettre ses applications hors ligne.",
+     "concretement": "Des clients ne pouvaient plus accéder à leur compte, et leurs agents n'en savaient pas plus : le manque d'information a coûté de la confiance.",
+     "origine_exemple": "article",
+     "lien": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Apple suspend deux fonctions IA de sa montre qui écoutent en continu",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Apple reporte Siri Recap et Live Rewind, deux fonctions de l'Apple Watch qui gardent le micro ouvert pour résumer vos conversations ou transcrire les dernières secondes entendues. Face à la polémique sur les données, elles restent réservées aux versions d'essai.",
+     "concretement": "Par exemple, une montre qui écoute vos échanges à table ou en réunion pour en faire un résumé : c'est ce qui a inquiété. Elles n'étaient pas prévues chez nous.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/apple/3365721_watchos-27-3-apple-suspend-deux-fonctions-ia-controversees",
+     "source": "Frandroid"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Gemini peut piloter un Mac gratuitement, dans quelques pays seulement",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Le New York Times signe un accord avec Google pour l'usage de ses articles par l'IA",
+     "lien": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Mistral AI emprunte 229 millions d'euros avec l'appui de l'État",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcEZCNXdkUlZ4dU1SZEJPOEhHMkFhdzQxTmFHdG40WHBGVjEyd3A3cnh4TWt0OV9XekIzbHBiOVQxdnFVa2lyOVhSaXhHNzhGYy1iOUx5WEFmN3Azc3VzUVpiTTZXd3k0TWttODJVb3hzSFZhemRhYkFDblpoTkh4dGdJbDF5elJFblExUjhGcTUxSElKV1E?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Nvidia suspendrait ses livraisons de certaines puces d'IA vers la Chine",
+     "lien": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Au G20, Donald Trump refuse toute régulation mondiale de l'IA",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3366633_au-g20-donald-trump-refuse-toute-regulation-mondiale-de-lia-et-veut-en-ecrire-les-regles-seul-avec-la-chine",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Le régulateur britannique impose à WhatsApp d'accepter d'autres assistants IA",
+     "lien": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Nintendo part en guerre contre les jeux de mauvaise qualité faits par IA",
+     "lien": "https://www.frandroid.com/marques/nintendo/3365099_nintendo-declare-la-guerre-aux-jeux-en-slop-ia-sur-switch",
+     "source": "Frandroid"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Dérive de modèle",
+     "theme": "ia",
+     "definition": "Perte progressive de qualité d'une IA, parce que le monde change et que les données d'aujourd'hui ne ressemblent plus à celles qui ont servi à l'entraîner.",
+     "exemple": "Un outil qui repérait bien les fraudes il y a deux ans les repère moins bien : les fraudeurs ont changé de méthode."
+    },
+    {
+     "terme": "Échantillonnage",
+     "theme": "data-bi",
+     "definition": "Fait d'étudier une petite partie des données, bien choisie, pour tirer des conclusions sur l'ensemble sans tout analyser.",
+     "exemple": "Pour estimer la satisfaction de tous les clients, on interroge un groupe tiré au hasard plutôt que chacun d'eux."
+    },
+    {
+     "terme": "Diligence raisonnable",
+     "theme": "banque",
+     "definition": "Ensemble des vérifications menées avant une acquisition ou un investissement : comptes, contrats, risques juridiques. On l'appelle aussi « due diligence ».",
+     "exemple": "Avant de racheter une société, un cabinet de conseil passe ses contrats au crible pour repérer les risques cachés."
+    },
+    {
+     "terme": "Reconnaissance optique de caractères",
+     "theme": "quotidien",
+     "definition": "Technologie qui lit le texte d'une image ou d'un document numérisé pour le transformer en texte que l'on peut copier ou chercher.",
+     "exemple": "Vous photographiez un ticket de caisse et l'application en recopie seule le montant."
+    },
+    {
+     "terme": "Capital-risque",
+     "theme": "banque",
+     "definition": "Financement apporté à de jeunes entreprises innovantes par des investisseurs qui acceptent un risque élevé, dans l'espoir d'un gain important si elles réussissent.",
+     "exemple": "Une jeune entreprise de logiciels reçoit des fonds d'investisseurs pour grandir avant d'être rentable."
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "type": "jour",
    "rien_de_notable": false,
