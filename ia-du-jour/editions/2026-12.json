@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-17",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-17T06:35+00:00",
+   "sujets": [
+    {
+     "titre": "89 millions d'emplois en plus d'ici 2032, mais 15 métiers menacés",
+     "pour": "Vous deux",
+     "usage": "entretien",
+     "fait": "Selon une étude du Forum économique mondial, le monde gagnerait 89 millions d'emplois nets d'ici 2032. Mais 15 métiers reculent à cause de l'IA, dont comptable, agent de saisie et guichetier de banque. Les plus recherchés seront des métiers du soin, du bâtiment et de l'agriculture.",
+     "concretement": "Par exemple, dans un service de comptabilité, la saisie des factures passe à la machine et le poste évolue vers la vérification des écarts et le conseil. Ce déplacement des tâches se cite bien en entretien.",
+     "origine_exemple": "illustration",
+     "lien": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Databricks lance un dictionnaire commun des termes de l'entreprise pour ses IA",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Databricks, éditeur d'outils de données, lance Unity Ontology : une couche de contexte, c'est-à-dire un dictionnaire commun où chaque terme de l'entreprise, comme « client actif », est défini une seule fois. Toutes les IA de l'entreprise s'y réfèrent.",
+     "concretement": "Aujourd'hui, un « client actif » est défini différemment selon l'IA interrogée, et une correction faite à un endroit n'arrive pas aux autres. Tu connais le problème : deux tableaux de bord, deux chiffres. Un dictionnaire commun vise à l'éviter.",
+     "origine_exemple": "article",
+     "lien": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+     "source": "Databricks"
+    },
+    {
+     "titre": "Pour la première fois, les robots dépassent les humains sur le web",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Selon le bilan annuel de Cloudflare, un grand opérateur du réseau, environ trois requêtes sur cinq viennent désormais de robots (des programmes automatiques) plutôt que de personnes. Une part croissante vient d'IA qui agissent à la place d'un humain.",
+     "concretement": "Au lieu d'une personne qui visite cinq sites pour réserver des vacances, mille robots parcourent le web pour trouver un hôtel bon marché. Dans tes chiffres d'audience, une partie des visites n'est donc pas humaine.",
+     "origine_exemple": "article",
+     "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "source": "MIT Technology Review"
+    },
+    {
+     "titre": "Quatre États américains attaquent en justice les géants de l'IA",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Quatre États américains poursuivent OpenAI, Anthropic, Google, Meta et SpaceX pour tenter d'arrêter le développement d'IA toujours plus puissantes. Ils jugent ces systèmes dangereux et mal maîtrisés, et parlent d'« activité ultradangereuse ».",
+     "concretement": "Par exemple, si la justice leur donnait raison, certains outils d'IA pourraient arriver plus tard, ou plus encadrés, dans les entreprises que vous côtoyez.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Adobe permet de couper toutes les fonctions d'IA de Photoshop",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Adobe ajoute un réglage qui désactive toutes les fonctions d'IA générative (celles qui créent des images) dans Creative Cloud, à commencer par Photoshop et Lightroom. Il est disponible dès maintenant, dans le menu des réglages.",
+     "concretement": "Par exemple, pour un visuel destiné à un client qui exige des images sans IA, on coupe l'option en un geste avant de commencer à retoucher.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+     "source": "The Verge"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Citi déconseille de laisser des IA accéder aux comptes bancaires",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWVRenY2ejBnYmpialhEbUp4ZkFES0NNYk91ZFhWNzh6bUtlamJfSl9pTERTUjRPOE1maGF5ay1aOFNHbkFFZFhvNW1RQ2s4NUw0aVhJZG1IV19ZUFp3VzJxMEtJb3Bua2hVcFZsbjlKS2xSUktBOG4yRGVzUzRNTTZGaHo3NUhhSVh1akxKaFJQczBlSHc?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Phishing : une banque belge retarde de quatre heures le premier virement",
+     "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ0o2R0lSbVFDYThpTGpWM005dEFrVmRpNFA1aUlubVp6Q05RWjJtZ0trMTg4YTdVcHdITXdEVFA1b0RoaHl0UnNxSFRGemFqYlZ5Y2lHSHZTMUptQk9zX1A4VVNXTHFsTXVjVW5Xa1A4OEFDekh3cFpmenhMQ2Rsd2dZVWR2RDc1SzQyOHJ0UTZlS1NxR3FSTFVXUHMta3JwOUN2MFBIR2JraUR2a01HeUhRekxYSGY1VmVhS0wwSXpxLXpUZWhYd1ZwMUticWVxR1h5WGN2WktzMVBzYktlaWRwc1JaU0pyNkJiSEtNSmxnVWxySkxR?oc=5",
+     "source": "L'Echo"
+    },
+    {
+     "titre": "OpenAI voudrait que l'État américain puisse suspendre les IA trop dangereuses",
+     "lien": "https://siecledigital.fr/2026/12/16/openai-veut-que-washington-puisse-suspendre-le-developpement-des-modeles-dia-juges-trop-dangereux/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Google lance une IA conçue pour la cybersécurité",
+     "lien": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "OpenAI retarde le lancement de son premier appareil IA",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTV5dEg3Tk1naFlTT3J0d0k3ZXJoMENiT1d0RjVWVzdzTEtLbTgyck51V295X2t6c3Vpck0tMndENExCMGVsSTJNdlRqRVdNSlVvMy00cVlNbGNtdlRnVzhuS3hFVFR6QXFua1d4dlF5SkhBRUllTURmbGZ6WGtIT3JCY2ZWQ3gwcU5XQXdOMzlBVWcxN3NTVDdwQUNNQVhu?oc=5",
+     "source": "Clubic.com"
+    },
+    {
+     "titre": "Google lance Lyria 4, une IA qui transforme un air fredonné en chanson",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3366703_lyria-4-google-transforme-un-air-fredonne-en-chanson-de-5-minutes",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Meta déploie son agent IA Muse sur Windows",
+     "lien": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Android 18 permettra de remplacer Gemini par l'assistant de son choix",
+     "lien": "https://www.frandroid.com/marques/google/3366869_android-18-vous-pourrez-bientot-remplacer-gemini-par-lassistant-ia-de-votre-choix-par-defaut",
+     "source": "Frandroid"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Biais d'automatisation",
+     "theme": "ia",
+     "definition": "Tendance à trop faire confiance à ce que propose une machine, même quand elle se trompe, et à ne plus vérifier.",
+     "exemple": "Un conseiller recopie la réponse d'un assistant sans la relire, alors qu'elle contient une erreur."
+    },
+    {
+     "terme": "Agrégation",
+     "theme": "data-bi",
+     "definition": "Opération qui regroupe de nombreuses lignes de données en une seule valeur, comme une somme ou une moyenne.",
+     "exemple": "Additionner toutes les ventes d'une boutique pour obtenir le total du mois."
+    },
+    {
+     "terme": "Rétrofacturation",
+     "theme": "banque",
+     "definition": "Procédure par laquelle la banque reprend à un commerçant le montant d'un paiement par carte contesté par son client.",
+     "exemple": "Un client conteste un achat qu'il n'a jamais reçu ; sa banque récupère la somme auprès du commerçant."
+    },
+    {
+     "terme": "Robot d'indexation",
+     "theme": "quotidien",
+     "definition": "Programme automatique qui parcourt les sites web pour les répertorier, afin qu'un moteur de recherche puisse les proposer.",
+     "exemple": "Quand une nouvelle page d'un site apparaît dans les résultats de recherche, un robot d'indexation est passé la lire."
+    },
+    {
+     "terme": "Ontologie",
+     "theme": "data-bi",
+     "definition": "Description organisée des notions d'une activité et des liens entre elles, pour que tout le monde, humain ou machine, entende la même chose.",
+     "exemple": "Définir une fois pour toutes ce qu'est un client, un contrat et un sinistre dans une compagnie d'assurance."
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "type": "jour",
    "rien_de_notable": false,
