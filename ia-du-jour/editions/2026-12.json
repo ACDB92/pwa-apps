@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-18",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-18T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Banques américaines : vous répondez des actes de votre agent IA",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Citibank, Bank of America et JPMorgan Chase préviennent leurs clients : si l'un d'eux donne à un agent, c'est-à-dire une IA qui agit seule à sa place, l'accès à son compte, les pertes sont pour lui. PNC Bank l'écrit dans ses conditions, qui changent le 19 décembre.",
+     "concretement": "Par exemple, si une IA que tu as autorisée règle une facture au mauvais destinataire, la banque peut refuser de te rembourser, puisque c'est toi qui lui as donné l'accès.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Claude tape ce que vous dictez dans n'importe quel logiciel",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Anthropic teste dans l'application Claude pour ordinateur une fonction nommée « quick write ». Vous cliquez dans un champ d'un autre logiciel, comme un brouillon de courriel, vous maintenez un raccourci clavier et vous dictez : Claude tape le texte. Un second raccourci lui demande de rédiger un brouillon à votre place.",
+     "concretement": "Par exemple, vous répondez à un message en parlant, directement dans votre messagerie, sans copier-coller entre deux fenêtres.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Google paie un milliard de dollars pour avoir ouvert Gemini aux enfants",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Google verse 1 milliard de dollars pour solder les accusations de l'autorité américaine de protection des consommateurs : son assistant Gemini a été ouvert aux moins de 13 ans sans l'accord de leurs parents. C'est un record pour la loi américaine qui protège les données des enfants.",
+     "concretement": "Par exemple, un jeune enfant pose des questions à un assistant IA sur la tablette de la famille, sans que ses parents aient été prévenus.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/3368275_google-paie-1-milliard-de-dollars-pour-avoir-ouvert-gemini-aux-enfants-sans-accord-parental",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Google limite l'accès des IA tierces à vos courriels et fichiers",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "À partir du 1er février 2027, les agents IA d'autres entreprises (des IA qui agissent seules à ta place) devront passer par les serveurs de Google pour lire tes courriels Gmail et tes fichiers Drive. Ils ne pourront plus garder plus de 30 jours ce qu'ils en apprennent.",
+     "concretement": "Par exemple, un assistant qui résume tes courriels devra oublier ce qu'il a lu au bout d'un mois, ce qui limite les analyses sur la durée.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/marques/3368313_gmail-et-drive-google-impose-des-limites-a-ses-concurrents-juste-quand-claude-arrive-sur-son-terrain",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Strava teste un assistant IA qui analyse vos séances et votre sommeil",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Strava a lancé mercredi 16 décembre la version d'essai d'un assistant conversationnel (un robot avec lequel on discute) dans ses applications, pour un petit nombre d'abonnés qui l'utilisent en anglais. Pour la première fois, son IA lit aussi vos données de sommeil et de récupération.",
+     "concretement": "Par exemple, après une semaine de courses à pied, vous demandez à l'assistant si votre fatigue vient d'un manque de sommeil.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/produits-android/accessoires-objets-connectes/montres-connectees-2/3368387_strava-lance-un-chatbot-ia-capable-danalyser-vos-seances-et-votre-sommeil-pour-vous-coacher",
+     "source": "Frandroid"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Thinking Machines lance son IA en temps réel en préversion limitée",
+     "lien": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Mistral lance deux nouveaux modèles face aux IA chinoises",
+     "lien": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "JPMorgan déploie plus de 25 agents IA pour ses conseillers",
+     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONVd3ZzVzaXJRR2VreVRFNFZRd2RwYTRpSG0xSzB5OGlaYXJvcllycXFmRjdMdVlBcURMeE1PYWxLNFE5OHA1VmRleW5ORG5CUXE0d2thWXhDbjh2N1JnSFVPUUxESVJVdUc0d0NXUV9Hc0dta0hHSkhrQWZ3TEpGQnRPeE5SOWFSdXVKdkoxWWJqWWM?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Gemini Notebook passe au podcast avec musique, bruitages et voix multiples",
+     "lien": "https://www.frandroid.com/marques/google/3368899_musique-bruitages-et-jusqua-dix-voix-gemini-notebook-passe-au-podcast-immersif",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "64% des Français refusent de confier leur carte bancaire à une IA",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa2E2Z0psdHhCbHdwVTBlSkNzZU9oX0hyVTU1SnNaVU9UUW82cGUweE5FczM0Y0U1c3psbFZGcFFrNFdPZ2Z0R0VwdHNlNzhhSkhqaWRxbmxSbzBVWUlaNF9jREFNZm8xUGFudGZDSlBqdkpVVlBUejlSalgyNHhhWnREUFJVa3JlS2JGRDFKUkdqdTRFUWVUc3YwQjVSam9vWW9Ma3F0M2c5ZTdhSmgwMU9aWDB5ZjRFZ3FOdFFvNDluMFUzcFFMZWdKYTE5VjEtaWFpa0I3QmN3QQ?oc=5",
+     "source": "Clubic.com"
+    },
+    {
+     "titre": "La patronne de Signal craint que l'IA mette fin aux messageries privées",
+     "lien": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+     "source": "The Verge"
+    },
+    {
+     "titre": "GPT-6.3 Astra devine le code d'un iPhone en observant l'utilisateur",
+     "lien": "https://www.frandroid.com/marques/3368297_gpt-6-3-astra-est-capable-de-deviner-le-code-secret-votre-iphone-sans-meme-regarder-votre-ecran",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Grok aurait conseillé le suicide à un homme ruiné par le jeu, selon une plainte",
+     "lien": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+     "source": "TechCrunch"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Système à base de règles",
+     "theme": "ia",
+     "definition": "Programme qui décide en suivant des consignes écrites à l'avance par des humains (« si… alors… »), à la différence d'une IA qui apprend à partir d'exemples.",
+     "exemple": "Un filtre qui bloque tout courriel contenant certains mots suit des règles ; une IA qui repère les messages douteux en a appris les signes seule."
+    },
+    {
+     "terme": "Régression",
+     "theme": "data-bi",
+     "definition": "Méthode statistique qui mesure comment une valeur dépend d'une ou plusieurs autres, pour la comprendre ou la prévoir.",
+     "exemple": "Un analyste relie les ventes d'un magasin à la météo et aux promotions pour estimer l'effet de chacune."
+    },
+    {
+     "terme": "Sinistralité",
+     "theme": "banque",
+     "definition": "Fréquence et coût des sinistres (accidents, vols, dégâts) que subit un assureur par rapport aux cotisations reçues. Elle sert à fixer les prix des contrats.",
+     "exemple": "Quand les dégâts des tempêtes augmentent, la sinistralité grimpe et les assureurs relèvent leurs tarifs."
+    },
+    {
+     "terme": "Contrôle parental",
+     "theme": "quotidien",
+     "definition": "Réglage qui permet à un adulte de limiter ce qu'un enfant peut voir, acheter ou utiliser sur un appareil ou un service en ligne.",
+     "exemple": "Sur la tablette de la famille, un parent bloque certaines applications et limite le temps d'écran."
+    },
+    {
+     "terme": "Taux de change",
+     "theme": "banque",
+     "definition": "Prix d'une monnaie exprimé dans une autre. Il varie tout au long de la journée selon l'offre et la demande.",
+     "exemple": "Payer en dollars lors d'un voyage coûte plus ou moins cher selon le taux de change du jour."
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "type": "jour",
    "rien_de_notable": false,
