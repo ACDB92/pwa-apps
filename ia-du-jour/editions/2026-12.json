@@ -1,6 +1,133 @@
 {
  "editions": [
   {
+   "date": "2026-12-19",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-19T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Claude propose 270 pistes de recherche en biologie à vérifier",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Pendant deux mois, des milliers d'agents (des IA qui enchaînent les tâches seules) ont analysé des données de biologie accessibles à tous. Anthropic en a tiré 270 hypothèses et offre jusqu'à 100 millions de dollars aux laboratoires qui voudraient les vérifier.",
+     "concretement": "Par exemple, une IA repère dans des données publiques un détail étrange que personne n'avait remarqué. Ensuite, des chercheurs doivent prouver en laboratoire que ce détail est réel.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html",
+     "source": "Numerama"
+    },
+    {
+     "titre": "ChatGPT peut désormais voir en direct ce que filme votre téléphone",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "OpenAI lance une version de sa voix qui comprend la vidéo : vous montrez ce qui vous entoure avec la caméra, ou l'écran de votre téléphone, et ChatGPT répond en direct. Elle est proposée par défaut aux abonnés payants.",
+     "concretement": "L'entreprise cite la traduction d'un menu, la fonction d'une pièce dans un appareil ou le montage pas à pas d'un meuble.",
+     "origine_exemple": "article",
+     "lien": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Les agents IA coûtent plus cher que prévu aux grandes entreprises",
+     "pour": "Alix",
+     "usage": "entretien",
+     "fait": "Selon une enquête d'un cabinet de conseil, 77 % des responsables financiers de grandes entreprises ont constaté des coûts imprévus liés aux agents (des IA qui enchaînent les tâches seules). Seules 17 % des entreprises peuvent arrêter un agent qui atteint sa limite de dépense.",
+     "concretement": "Un agent lâché sur un service informatique en ligne a cumulé 6 531 dollars de facture en une journée environ, avant que son responsable s'en aperçoive.",
+     "origine_exemple": "article",
+     "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+     "source": "ActuIA"
+    },
+    {
+     "titre": "Une extension gratuite retire les résumés IA de Google et Bing",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Une association de défense des libertés numériques propose Just the Links, une extension (un petit module à ajouter à son navigateur) qui supprime les résumés faits par l'IA dans les résultats de Google et de Bing. Elle ne collecte pas vos données.",
+     "concretement": "Par exemple, vous cherchez une recette : au lieu d'un résumé en haut de page, vous ne voyez que la liste des sites, comme avant.",
+     "origine_exemple": "illustration",
+     "lien": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "source": "TechCrunch"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "ChatGPT arrive sur Apple Watch, réservé aux abonnés payants",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/openai-chatgpt/3370379_chatgpt-debarque-enfin-sur-apple-watch-mais-uniquement-pour-les-abonnes-payants",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Google remplace déjà son modèle Gemini par une version plus rapide",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3371979_google-remplace-deja-gemini-4-hydrogen-apres-seulement-36-jours-voici-gemini-helium-plus-rapide-et-moins-cher",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Un éditeur de jeux vidéo rend l'IA obligatoire pour ses salariés",
+     "lien": "https://www.frandroid.com/produits-android/console/3370035_refuser-a-des-consequences-paradox-rend-lia-generative-obligatoire-pour-ses-salaries",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Un faux recruteur sur LinkedIn a permis de pirater un gestionnaire de mots de passe",
+     "lien": "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html",
+     "source": "Numerama"
+    },
+    {
+     "titre": "Le patron de Bank of America juge coûteux de se défendre contre l'IA",
+     "lien": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+     "source": "Banking Dive"
+    },
+    {
+     "titre": "Près d'une entreprise sur deux risque de surestimer ce que l'IA lui rapporte",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1IzV0g1MTVsdkJZWDIxR0ZCOXRoYkFKTUtOLW5kVDlrS0RzSnpYN0huQnFiUmZtU0RZTzBHOFBvXy1KdzJjaGpibmUxc1kwSkFscW5GSzBDX0UxdFRIQm1CaTM4bEZpVXFVTmJ5S0dBa0t5X2dzb2gxa1ZFbXpmNnVrZ3h0UzRDVUYxbk10cUVRTnZuWWJmWmlyZW1ndw?oc=5",
+     "source": "ITforBusiness.fr"
+    },
+    {
+     "titre": "Morgan Stanley déploie des agents Claude dans la finance et l'administration de fonds",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN3FCRV95TzVHOFoyT29oem5oUU91bm5BcXNfVlNoME5CWkV4SkEyb0hvRC1RQkUwalBBaV80RnJWeFNfZldIVEdUY1dyM1g0dGFyY0IyZERmc0xPZU5WelM4aEJMRWc2anNYT3NyMEJIS3plb1NFdFJoYklhZkNFQ2JYRlhLYWdiRE5wQWJuVExmaF9YdnhTa3pBRQ?oc=5",
+     "source": "Unite.AI"
+    },
+    {
+     "titre": "BNP Paribas ajoute des opérations bancaires à ses assistants Telmi et HelloïZ",
+     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0ljakhNWnR1V2ZEeXdwOFh0LWViSDczQ3VPczlfM1ZITUJHSGdlbDJOdlFhOW8yMklmRjg2U2t0T0ZRQzE4V2Z6RXFOVjA0SFhjXzJPOHlrdmlSSzlIdUZ1TG5jTjJaMW5LQWlqRXZsT2NZcDFyUm1KNng0Mk9mQUdZa1B0bGlaUkJ4RUx4YTNEQXlNdXpFQ0IxQWZtbmFybmFxZVItbnZJVVlfUWxCWlNEUmtrM3JMc1pQRA?oc=5",
+     "source": "ZDNET"
+    },
+    {
+     "titre": "La commande vocale de l'ordinateur par ChatGPT arrive sur Windows",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "source": "The Verge"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Jumeau numérique",
+     "theme": "ia",
+     "definition": "Une copie virtuelle d'un objet, d'une machine ou d'une organisation, nourrie par des données réelles. Elle sert à tester des scénarios sans toucher à l'original.",
+     "exemple": "Une entreprise simule sur ordinateur le fonctionnement de son entrepôt pour voir l'effet d'un changement avant de le faire."
+    },
+    {
+     "terme": "Données non structurées",
+     "theme": "data-bi",
+     "definition": "Des informations qui ne rentrent pas dans un tableau de lignes et de colonnes : textes, courriels, images, enregistrements audio. Elles sont difficiles à analyser sans outils adaptés.",
+     "exemple": "Les messages envoyés par des clients au service d'assistance forment un ensemble de données non structurées."
+    },
+    {
+     "terme": "Agios",
+     "theme": "banque",
+     "definition": "Les frais facturés par une banque quand un compte est à découvert. Ils comprennent les intérêts et diverses commissions.",
+     "exemple": "Un client dépense plus que son solde en fin de mois : sa banque lui prélève des agios sur la période de découvert."
+    },
+    {
+     "terme": "Pourriel",
+     "theme": "quotidien",
+     "definition": "Un message non sollicité, souvent publicitaire ou frauduleux, envoyé en masse par courriel. Le mot courant en anglais est « spam ».",
+     "exemple": "Votre messagerie range automatiquement dans un dossier à part les courriels qu'elle juge indésirables."
+    },
+    {
+     "terme": "Franchise",
+     "theme": "banque",
+     "definition": "La somme qui reste à la charge de l'assuré après un sinistre. L'assureur ne rembourse que ce qui dépasse ce montant.",
+     "exemple": "Après un dégât des eaux, l'assuré paie d'abord la franchise prévue au contrat, puis l'assurance couvre le reste."
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "type": "jour",
    "rien_de_notable": false,
