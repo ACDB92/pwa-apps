@@ -1,6 +1,101 @@
 {
  "editions": [
   {
+   "date": "2026-12-20",
+   "type": "semaine",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-20T06:33+00:00",
+   "sujets": [
+    {
+     "titre": "Banques américaines : vous répondez des actes de votre agent IA",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Citibank, Bank of America et JPMorgan Chase préviennent leurs clients : si l'un d'eux donne à un agent, c'est-à-dire une IA qui agit seule à sa place, l'accès à son compte, les pertes sont pour lui. PNC Bank l'écrit dans ses conditions, qui changent le 19 décembre.",
+     "concretement": "Par exemple, si une IA que tu as autorisée règle une facture au mauvais destinataire, la banque peut refuser de te rembourser, puisque c'est toi qui lui as donné l'accès.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "source": "The Verge",
+     "repris_du": "2026-12-18"
+    },
+    {
+     "titre": "Anthropic lance Claude Data, un outil de tableaux de bord",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Anthropic entre sur le terrain des tableaux de bord avec Claude Data. Selon le site spécialisé Decideo, cela menace surtout le métier d'analyste de données débutant.",
+     "concretement": "Par exemple, les tâches de départ d'un premier poste, comme monter un rapport de ventes, pourraient être confiées à l'IA. En entretien, montre que tu sais poser la bonne question aux chiffres et juger le résultat.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeVJ3MGdOWGRnenE1VVRqTWQ1ZVQ0X01tUTRJQ05ReC13bHZpMjJ4MUQzVXJuUlpYVTB4eWU4M1pNRFdwc0VoV0xFWHl0QWNINW9wSVBpaU1hWjYtM1dfTmJNOGMwR2J0WFowSnowd2theVRfaGh5cGl3Xy14M1d6S21mVm5pX3RJVzJuclBHa2RXU1BYX0EySmx4a2RBTThDa0p2cGRNS244Z1FmekJIWGpRZVp6NUlfcWRDeklPVTFWNUFIc1pTSE9HbHl1MlVGX1NnWlZ2NUQ1dm9jekxkS1RB?oc=5",
+     "source": "Decideo - Actualités sur le Big Data, Business Intelligence, Data Science, Data Mining",
+     "repris_du": "2026-12-14"
+    },
+    {
+     "titre": "Power BI retirera les graphiques faits avec du code en mai 2027",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "Microsoft annonce que Power BI, son outil de tableaux de bord, retirera en mai 2027 les visuels en R et en Python, c'est-à-dire des graphiques créés avec du code. Le bilan de décembre apporte aussi de nouvelles options de mise en forme des rapports.",
+     "concretement": "Par exemple, si un tableau de bord contient un graphique sur mesure fait avec du code, il faudra le refaire avec un graphique standard avant cette date.",
+     "origine_exemple": "illustration",
+     "lien": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+     "source": "Power BI (mises à jour)",
+     "repris_du": "2026-12-16"
+    },
+    {
+     "titre": "BNP Paribas veut que ses clients branchent ChatGPT ou Claude sur leurs comptes",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "BNP Paribas et Hello bank! veulent permettre à leurs clients de brancher ChatGPT, Claude ou un autre assistant IA sur leurs comptes. Pour l'instant, la banque exclut que ces assistants fassent des virements, à cause du risque de fraude.",
+     "concretement": "Par exemple, tu demandes à ton assistant combien un client a dépensé en voyages ce trimestre. Il lit les comptes, mais ne peut pas déplacer d'argent.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/services/banque-en-ligne/3363887_brancher-chatgpt-sur-son-compte-bnp-paribas-cest-sur-la-feuille-de-route-de-la-banque",
+     "source": "Frandroid",
+     "repris_du": "2026-12-15"
+    },
+    {
+     "titre": "ChatGPT peut désormais voir en direct ce que filme votre téléphone",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "OpenAI lance une version de sa voix qui comprend la vidéo : vous montrez ce qui vous entoure avec la caméra, ou l'écran de votre téléphone, et ChatGPT répond en direct. Elle est proposée par défaut aux abonnés payants.",
+     "concretement": "L'entreprise cite la traduction d'un menu, la fonction d'une pièce dans un appareil ou le montage pas à pas d'un meuble.",
+     "origine_exemple": "article",
+     "lien": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "source": "TechCrunch",
+     "repris_du": "2026-12-19"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Biais de confirmation",
+     "theme": "ia",
+     "definition": "Tendance à ne retenir que les informations qui confirment ce qu'on pensait déjà. Une IA entraînée sur des données orientées peut la reproduire.",
+     "exemple": "Une analyste ne garde que les chiffres qui vont dans le sens de son hypothèse de départ."
+    },
+    {
+     "terme": "Flux de données",
+     "theme": "data-bi",
+     "definition": "Circuit par lequel des données passent d'un système à un autre, par exemple d'une caisse de magasin vers un tableau de bord, souvent de façon automatique.",
+     "exemple": "Chaque nuit, les ventes du jour sont envoyées vers le rapport des directeurs régionaux."
+    },
+    {
+     "terme": "Coût du risque",
+     "theme": "banque",
+     "definition": "Somme qu'une banque met de côté pour couvrir les prêts que ses clients risquent de ne pas rembourser. Elle pèse directement sur ses résultats.",
+     "exemple": "Quand les impayés augmentent, la banque doit provisionner davantage et son bénéfice diminue."
+    },
+    {
+     "terme": "Abonnement automatique",
+     "theme": "quotidien",
+     "definition": "Service qui se renouvelle et se paie tout seul à chaque échéance, tant qu'on ne l'a pas résilié. Il est facile de l'oublier.",
+     "exemple": "Un essai gratuit d'application devient payant le mois suivant sans qu'on s'en aperçoive."
+    },
+    {
+     "terme": "Boucle de rétroaction",
+     "theme": "ia",
+     "definition": "Mécanisme où les résultats d'un système servent à l'ajuster ensuite. Les corrections des utilisateurs permettent ainsi d'améliorer peu à peu une IA.",
+     "exemple": "Chaque fois qu'on signale une mauvaise réponse, l'assistant en tient compte pour mieux répondre."
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "type": "jour",
    "rien_de_notable": false,
