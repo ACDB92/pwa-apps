@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-22",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-22T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Cyberattaques : Bercy alerte sur l'IA, la Banque centrale conseille du liquide",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Bercy et la Banque de France alertent : les progrès de l'IA augmentent le risque de cyberattaques contre les banques. De son côté, la Banque centrale européenne conseille de garder un peu d'argent liquide chez soi.",
+     "concretement": "Par exemple, un client dont l'application de sa banque tombe en panne un samedi ne peut plus payer par carte : quelques billets évitent le blocage, et tu peux t'en servir pour parler de résilience à tes clients.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNlJjaXZZdk5ZNHRNcllnNEZOSWlzN1IwTnltSHFEVUhRVnVkeDBfR2ZhRWVwSEJ6VkNVdldFT251VmNRc1JBVlFVSGFMWlBHdGI2SC1uUjVabDBMYVd2OVRFWl9henFUUGloWDFwVjk5Y2FablVPM2xPdk1wT2xwTFh0MjFuMXNPMnh4YVZaWTdMdFhwNGQzSXZ2VWZiOU5fVDBiM0ZfalVjbFY5ZHM5Q2wwSWNtQ2NQQkRRV1g0bFJ4ODRkanBhQ3FmaUh4N0RtakNnTjVabw?oc=5",
+     "source": "20 Minutes"
+    },
+    {
+     "titre": "Anthropic place tous les comptes gratuits de Claude sur son nouveau modèle",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Anthropic a lancé le 21 décembre deux nouveaux modèles de Claude. Le plus léger, Sonnet 5.6, devient le modèle par défaut de l'offre gratuite. Les abonnés payants voient leurs limites d'usage doublées jusqu'au 4 janvier.",
+     "concretement": "Pour reformuler un mail ou préparer une réponse, l'écart avec l'ancien modèle restera presque imperceptible : le gain se voit surtout sur les gros projets.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3373605_claude-opus-5-6-et-sonnet-5-6-sont-disponibles-prix-performances-et-limites-des-nouveaux-modeles-danthropic",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Mistral conseille de donner moins de consignes à l'IA, pas plus",
+     "pour": "Côme",
+     "usage": "outil",
+     "fait": "Chez Mistral, le responsable de la science explique qu'empiler règles et exceptions dans une demande finit par donner de moins bonnes réponses, car elles se contredisent. Il conseille de faire court, puis de demander à l'IA de relire son propre travail.",
+     "concretement": "Par exemple, pour résumer un rapport de ventes, une phrase claire suffit. Demande ensuite à l'IA de relire son résumé et de signaler ce qui manque.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3372359_trop-de-consignes-rendent-lia-moins-bonne-le-conseil-de-mistral-pour-mieux-sen-servir",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Deezer permet d'exclure les musiques créées par une IA de la recherche",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Depuis le lundi 21 décembre, Deezer propose un bouton qui fait disparaître de la recherche les titres entièrement générés par une IA. La plateforme en reçoit près de 90 000 par jour.",
+     "concretement": "Par exemple, si vous cherchez une ambiance jazz pour un dîner et ne voulez que des musiciens humains, vous activez le filtre une fois pour toutes.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.frandroid.com/services/streaming-musical/3372873_donner-la-priorite-a-la-creativite-humaine-deezer-vous-permet-de-filtrer-les-musiques-ia-de-vos-recherches",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Vos pubs Facebook et Instagram s'inspireront de vos échanges avec l'IA de Meta",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Dès 2027, Meta va personnaliser les publicités de Facebook et d'Instagram selon les centres d'intérêt évoqués dans vos discussions avec son assistant, Muse.",
+     "concretement": "Par exemple, si vous demandez à l'assistant des idées de week-end à la montagne, vous pourriez voir ensuite des annonces pour des séjours au ski.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.presse-citron.net/meta-personnaliser-pubs-facebook-instagram-conversations-ia-muse/",
+     "source": "Presse-citron"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "OpenAI ouvre son futur modèle GPT-Ada à quelques partenaires choisis",
+     "lien": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html",
+     "source": "Numerama"
+    },
+    {
+     "titre": "Trois grandes banques européennes se retirent de la dette liée à l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1hGT2VmRTdBVzh6ZjFlUjFvWFdxZVpWcWtfNXlYc3RxWlFMR2I0MW1ncUVEUUlZZnhSTlc5SHM5Y1ljaG9xeGJmZVg0R1ZVRHFQRE5naGk3NGRSWTZKWVhfdk5qdFIwX1hucjh1bnZ3R0V1dm4yTTlWTzExVjZuczlycGNIRThDRWRoQWZR?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Santander et Mastercard réalisent un paiement confié à un agent IA",
+     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDV3WmpXOEktbTZSd1NkTmI5NThqTnEwSmliTkloYnN3cDE0a1EtVXczZThIRUx0bHBXYmZ1V2t6Z1VnRWlKcWVUcmd3Y3ZJRm9jdnI3N1hHOTItdGtKaFFVM3R4UlJmZDY3T3VBMmo5S2dudm5raEdGaER0NHBMRVQ5Wm5mWUlJbHVCcmNKS216NUE?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Un assistant IA peut désormais afficher les produits d'Amazon",
+     "lien": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Bill Gates alerte sur les emplois que l'IA pourrait faire disparaître",
+     "lien": "https://siecledigital.fr/2026/12/21/bill-gates-alerte-sur-les-emplois-que-lia-pourrait-faire-disparaitre-definitivement/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "Le patron de Mistral critique une limite imposée aux chercheurs par Anthropic",
+     "lien": "https://www.presse-citron.net/le-francais-mistral-tacle-anthropic-a-cause-de-cette-nouvelle-limite-pour-les-utilisateurs-de-claude/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Google durcit l'accès à son moteur de recherche contre le pillage de ses données",
+     "lien": "https://siecledigital.fr/2026/12/21/google-durcit-lacces-a-son-moteur-de-recherche-pour-lutter-contre-le-pillage-de-ses-donnees/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "L'embauche de jeunes diplômés recule dans les métiers exposés à l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY3BoWlhqRG01YXF1cVVTeko1Q0UxMUQ5YWIwdGlHWUY1MEZCZXl0UXZCUUpJUG5pV1J2anpRTjRUd0tTWWRsZTVLQXM1aUFFR3llY2NzNU1OWnMzclNHUXVNc0NFbFR1SUF3cnYwTDV5cWZpQkgzOW9Cb0pTQU0xNnJDWGJTWE0xYnJMSFNSeklDTmMxc1V3dDlHNkF0N29xN0hySVJNaHhXZlBHN0xrQ2NpZjI3c245eks1TlhuelFZRGRaSjVGeGg2cnpqLVVh?oc=5",
+     "source": "lefilia.fr"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Étiquetage des données",
+     "theme": "ia",
+     "definition": "Travail qui consiste à indiquer, cas par cas, ce que contient chaque donnée (une photo de chat, un mail indésirable). C'est ainsi qu'une IA apprend à reconnaître les choses.",
+     "exemple": "Des personnes marquent des milliers de mails comme « normal » ou « indésirable » pour qu'un filtre apprenne à faire le tri."
+    },
+    {
+     "terme": "Transparence algorithmique",
+     "theme": "ia",
+     "definition": "Obligation ou effort d'expliquer comment un programme prend ses décisions et avec quelles données. Elle permet de contester un résultat jugé injuste.",
+     "exemple": "Un client refusé pour un crédit demande sur quels critères la machine s'est appuyée."
+    },
+    {
+     "terme": "Causalité",
+     "theme": "data-bi",
+     "definition": "Lien de cause à effet : un phénomène en provoque un autre. Deux courbes qui évoluent ensemble ne prouvent pas, à elles seules, que l'une explique l'autre.",
+     "exemple": "Les ventes de glaces et les coups de soleil montent ensemble en été, mais les glaces ne causent pas les coups de soleil."
+    },
+    {
+     "terme": "Monnaie fiduciaire",
+     "theme": "banque",
+     "definition": "Les pièces et les billets, que l'on peut tenir en main. Elle s'oppose à la monnaie des comptes bancaires, qui n'existe que sous forme d'écritures informatiques.",
+     "exemple": "Garder quelques billets à la maison permet de payer une course même si les paiements par carte sont en panne."
+    },
+    {
+     "terme": "Publicité ciblée",
+     "theme": "quotidien",
+     "definition": "Publicité choisie selon ce qu'une plateforme sait de vous : vos recherches, vos centres d'intérêt, vos échanges. Deux personnes ne voient pas les mêmes annonces.",
+     "exemple": "Après avoir cherché des chaussures de marche, vous voyez des annonces de randonnée partout."
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "type": "jour",
    "rien_de_notable": false,
