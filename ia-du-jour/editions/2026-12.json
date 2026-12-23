@@ -1,6 +1,128 @@
 {
  "editions": [
   {
+   "date": "2026-12-23",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-23T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "OpenAI muscle ChatGPT pour les analystes financiers",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "OpenAI met à jour sa version de ChatGPT pour la finance. Elle ajoute des filtres qui repèrent les entreprises répondant à des critères d'investissement, une recherche plus fine dans les rapports annuels et des données de marché supplémentaires.",
+     "concretement": "Par exemple, tu cherches si la croissance d'une entreprise vient de son activité ou d'un rachat : l'outil retrouve la note en bas de page qui le dit, au lieu de la chercher à la main dans cent pages.",
+     "origine_exemple": "illustration",
+     "lien": "https://openai.com/index/chatgpt-financial-services-updates",
+     "source": "OpenAI"
+    },
+    {
+     "titre": "dbt lance un langage pour que l'IA fabrique des tableaux de bord contrôlables",
+     "pour": "Côme",
+     "usage": "data-bi",
+     "fait": "L'éditeur dbt propose dbt Charts : demande un tableau de bord à une IA, et tu obtiens un seul fichier lisible. On peut ainsi vérifier d'où vient chaque chiffre, ce que les tableaux faits au hasard par l'IA ne permettent pas.",
+     "concretement": "Par exemple, un collègue crée un graphique avec une IA. Dans ton équipe, tu peux relire ce fichier unique et corriger la source d'un chiffre, au lieu de fouiller dans dix fichiers éparpillés.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents",
+     "source": "dbt"
+    },
+    {
+     "titre": "Google reconnaît puis retire que ses réponses IA font baisser les visites",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Un article du blog de Google Cloud, publié le 15 décembre puis supprimé, disait que « bien moins de gens » cliquent vers les sites cités par les réponses de l'IA. Google contestait cela depuis des mois.",
+     "concretement": "Par exemple, vous posez une question et la réponse de l'IA vous suffit : vous ne visitez plus le site qui a fourni l'information. Les médias et les petits sites y perdent des lecteurs.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Meta laisse les assistants Muse discuter entre eux pour organiser vos sorties",
+     "pour": "Vous deux",
+     "usage": "quotidien",
+     "fait": "Meta lance Muse Network : votre assistant Muse peut échanger en arrière-plan avec ceux de vos proches ou collègues. Meta cite l'organisation d'un anniversaire, de vacances ou des trajets d'école.",
+     "concretement": "Par exemple, pour fixer un dîner entre quatre amis, chaque assistant connaît l'agenda de son propriétaire et propose une date, sans groupe de messages interminable.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "source": "The Verge"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Société Générale avoue qu'un premier agent IA a demandé 18 mois de travail",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWDZ6Vk1CdXVlZ0dHYnpOcEJuLW5VUWswRV9IYlAzblBLQnBneFAxS0lNa1VlZ1haSkUxSUc5V01RWU1tWURwR051anB4RFNuX1NBUkFEaHV0OGV3TW5rcG5SUTVyX3hFQ0tta19OM2JZRzkwamxfbmdUc1NaM0xGWF9TTlBCRG9GazNtWFZDWjBObC1RbWt4TldQZkJ6MV9UMjVJWGdnNDNLcjhqcTRsNzYzUFFlQTVncXN1aTlfTUl4Tm9iWHR5QnI2TnVxM1RMQk1RZS12bjVpUQ?oc=5",
+     "source": "ZDNET"
+    },
+    {
+     "titre": "Une spécialiste du travail : l'IA fait qu'on remplace moins les jeunes partis",
+     "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZVdPeVdhVGRqSEdUZ2xrLXpOeXd4d0hjajRCYmsxUlFxSWQ0TDd5SmZmRVR2YkpENlk3ZWFEVld3SnpkMEJId0dCR2hJN0o2d3hKYWhET09leE81ZmUxQXNvVjdIdERhMUdONWlzR3RYUFN0VGVQUDI5SFlyN1g2T2s5czFyV1FzQkpxSGpGNm9nRFp5RHNPQ3o5ZG1wZkFRNENVTk9aSXgtdERPV0JhclBXeGFLbTdUeHNWMnVfNTZhczR4UkFUZDE4Q0tGOFk5U3ctbEFCb2RHWktGcTJoZ2NsdGhFRHZFamZFN19pZzNZVFVPMko0?oc=5",
+     "source": "Le Temps"
+    },
+    {
+     "titre": "Mistral crée une équipe dédiée à l'IA pour les scientifiques",
+     "lien": "https://mistral.ai/news/mistral-discovery",
+     "source": "Mistral"
+    },
+    {
+     "titre": "Grammarly met fin à une plainte d'auteurs sur sa fonction d'avis d'experts IA",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Un chercheur de Google DeepMind démissionne et réclame plus de contrôle de l'IA",
+     "lien": "https://www.presse-citron.net/je-suis-tres-inquiet-un-chercheur-de-google-deepmind-demissionne-il-souhaite-un-plus-grand-controle-des-ia/",
+     "source": "Presse-citron"
+    },
+    {
+     "titre": "Une association indienne veut bloquer l'assistant de Meta sur WhatsApp",
+     "lien": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "OpenAI précise comment elle justifie la sécurité de ses modèles",
+     "lien": "https://openai.com/index/openai-safety-cases-update",
+     "source": "OpenAI"
+    },
+    {
+     "titre": "Un pendentif IA fait vos courses, pour un abonnement très cher",
+     "lien": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+     "source": "TechCrunch"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Génération augmentée par récupération",
+     "theme": "ia",
+     "definition": "Méthode où l'IA va d'abord chercher des documents fiables, puis rédige sa réponse à partir d'eux. Cela limite les erreurs inventées.",
+     "exemple": "Un assistant de banque retrouve la bonne note interne avant de répondre à une question sur un produit."
+    },
+    {
+     "terme": "Extraction, transformation, chargement",
+     "theme": "data-bi",
+     "definition": "Les trois étapes qui amènent des données brutes dans un entrepôt : on les récupère, on les nettoie et on les range, avant de les analyser.",
+     "exemple": "Chaque nuit, les ventes de toutes les boutiques sont rassemblées et mises au même format pour le tableau de bord du matin."
+    },
+    {
+     "terme": "Titrisation",
+     "theme": "banque",
+     "definition": "Technique par laquelle une banque regroupe des prêts, puis les revend à des investisseurs sous forme de titres. Elle récupère ainsi de l'argent pour prêter de nouveau.",
+     "exemple": "Une banque regroupe des milliers de crédits immobiliers et les vend à des fonds de placement."
+    },
+    {
+     "terme": "Référencement naturel",
+     "theme": "quotidien",
+     "definition": "Ensemble des efforts pour qu'un site apparaisse haut dans les résultats d'un moteur de recherche, sans payer de publicité.",
+     "exemple": "Une boulangerie rédige des pages claires pour apparaître en premier quand on cherche du pain près de chez soi."
+    },
+    {
+     "terme": "Surveillance des transactions",
+     "theme": "banque",
+     "definition": "Contrôle automatique des opérations d'un compte pour repérer celles qui semblent suspectes : fraude, blanchiment, comportement inhabituel.",
+     "exemple": "Un virement très inhabituel vers l'étranger déclenche une alerte examinée par un conseiller."
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "type": "jour",
    "rien_de_notable": false,
