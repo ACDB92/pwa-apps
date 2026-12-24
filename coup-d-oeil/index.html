@@ -159,6 +159,7 @@
   .etiquettes { display: flex; flex-wrap: wrap; gap: .3rem; margin: .5rem 0 0; }
   .etiquette { border: 1px solid var(--bord); border-radius: 999px; padding: .02rem .5rem; font-size: .82rem; color: var(--doux); }
   .champ-ligne { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+  .champ-ligne select { font: inherit; padding: .4rem .6rem; border: 1px solid var(--bord); border-radius: 8px; background: var(--fond); color: var(--texte); }
   .champ-ligne input { font: inherit; padding: .4rem .6rem; border: 1px solid var(--bord); border-radius: 8px; background: var(--fond); color: var(--texte); flex: 1 1 10rem; }
   .resultat-ok { color: var(--v-meilleur); font-weight: 600; }
   .resultat-ko { color: var(--v-gaffe); font-weight: 600; }
@@ -201,22 +202,23 @@
   </section>
 
   <section class="colonne-retour">
-    <!-- Analyse : tes parties chess.com, à relire. Repliée une fois la partie choisie. -->
+    <!-- Analyse : tes parties chess.com ou Lichess, à relire. Repliée une fois la partie choisie. -->
     <article id="analyse-panneau" class="carte" hidden>
       <form id="formulaire-import">
         <div class="partie-tete">
-          <h2>Tes parties chess.com</h2>
+          <h2>Tes parties en ligne</h2>
           <button type="button" id="bouton-autre" class="bouton discret" hidden>Autre partie</button>
         </div>
         <div id="import-choix">
-          <label class="champ">
-            <span>Ton pseudo chess.com</span>
+          <div class="champ">
+            <span>Ton pseudo</span>
             <span class="champ-ligne">
-              <input type="text" name="pseudo" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+              <select name="site" aria-label="Site où tu joues"></select>
+              <input type="text" name="pseudo" aria-label="Ton pseudo" autocomplete="username" autocapitalize="none" spellcheck="false" required>
               <button type="submit" class="bouton">Charger</button>
             </span>
-            <small>Rien à relier, rien à installer : l’API publique de chess.com ne publie que des parties <strong>terminées</strong>. ⚠️ Jamais à côté d’une partie en cours — ce serait de l’aide extérieure.</small>
-          </label>
+            <small>Rien à relier, rien à installer : l’app ne lit que des parties <strong>terminées</strong>, par l’API publique de chess.com ou de Lichess. ⚠️ Jamais à côté d’une partie en cours — ce serait de l’aide extérieure.</small>
+          </div>
           <ul id="import-liste" class="lignes"></ul>
         </div>
         <p id="import-etat" class="doux"></p>
@@ -258,7 +260,7 @@
     <label class="case"><input type="checkbox" name="gardeFou"> Garde-fou : m’arrêter avant une gaffe</label>
     <small>Il reprend le coup sans donner la réponse. Après trois parties sans gaffe rattrapée, joue sans.</small>
     <div class="boutons">
-      <button type="button" id="bouton-relire" class="bouton discret">Relire une partie chess.com</button>
+      <button type="button" id="bouton-relire" class="bouton discret">Relire une partie en ligne</button>
       <button value="annuler" class="bouton discret">Annuler</button>
       <button value="jouer" class="bouton">Jouer</button>
     </div>
@@ -274,7 +276,9 @@ import { PromotionDialog, PROMOTION_DIALOG_RESULT_TYPE } from './vendor/cm-chess
 import { Moteur } from './uci.js';
 import { LIBELLES, NOMS_SIGNAUX, doitIntercepter, indiceGardeFou, sanFr, lignesJouables } from './coach.js';
 import { jugerCoup, analyserPartie, PROFONDEUR, PROFONDEUR_MIN, PROFONDEUR_RAPIDE, OPTIONS_ANALYSTE, OPTIONS_ADVERSAIRE, OPTIONS_FAIRY, ELO, niveau, eloChessCom } from './analyste.js';
-import { chargerParties, partiesAAnalyser, resumeFr, normaliserPseudo } from './chesscom.js';
+import * as chesscom from './chesscom.js';
+import * as lichess from './lichess.js';
+import { resumeFr, adversaireFr, normaliserPseudo } from './chesscom.js';
 import { creerFairy } from './fairy.js';
 import { formaterScore, formaterChances } from './explication.js';
 import {
@@ -319,7 +323,12 @@ const lire = (cle, defaut) => { try { return JSON.parse(localStorage.getItem(cle
 const ecrire = (cle, valeur) => { try { localStorage.setItem(cle, JSON.stringify(valeur)); } catch { /* stockage indisponible */ } };
 const effacer = cle => { try { localStorage.removeItem(cle); } catch { /* stockage indisponible */ } };
 
-const reglages = { couleur: 'w', elo: ELO.defaut, gardeFou: true, pseudo: '', ...lire(CLES.reglages, {}) };
+const reglages = { couleur: 'w', elo: ELO.defaut, gardeFou: true, site: 'chess.com', pseudo: '', ...lire(CLES.reglages, {}) };
+
+// Où tu joues. Les deux modules rendent des parties de même forme ; la clé est aussi l'`origine` des exercices.
+const SITES = { 'chess.com': { nom: 'chess.com', ...chesscom }, lichess: { nom: 'Lichess', ...lichess } };
+const leSite = () => SITES[reglages.site] ?? SITES['chess.com'];
+const optionsSites = () => Object.entries(SITES).map(([cle, { nom }]) => el('option', { value: cle, selected: cle === reglages.site }, nom));
 let onglet = null;   // entrainement, partie ou analyse
 const cleOnglet = () => (onglet === 'analyse' ? CLES.analyse : CLES.partie);
 
@@ -337,7 +346,7 @@ const etat = {
   dernierCoup: null,
   apercu: null,           // variante montrée sur le plateau, hors partie
   terminee: true,
-  importee: false,        // partie relue depuis chess.com : elle n'a pas été jouée ici
+  importee: false,        // partie relue depuis chess.com ou Lichess : elle n'a pas été jouée ici
   adversaire: null,       // l'adversaire d'une partie relue ; sinon, c'est le niveau du moteur qui s'affiche
   resultat: null,
   reprises: 0,            // coups à toi repris, comptés dans la revue
@@ -568,7 +577,7 @@ async function tourAdversaire() {
   tourJoueur();
 }
 
-// `termine` : une partie déjà finie, qu'on rouvre sur sa revue — relue depuis chess.com, ou jouée ici
+// `termine` : une partie déjà finie, qu'on rouvre sur sa revue — relue depuis chess.com ou Lichess, ou jouée ici
 // (`jouee`) et gardée dans son onglet jusqu'à la suivante.
 async function nouvellePartie({ couleur, elo, gardeFou, pgn = null, retours = [], reprises = 0, debut = new Date().toISOString(), termine = null, jouee = false }) {
   etat.id += 1;
@@ -863,7 +872,7 @@ function reprendre(garder, repris) {
   // quelqu'un des coups joués par le moteur.
   if (relue) {
     const n = niveau(etat.elo);
-    const avant = etat.partie.getComment?.() ?? '';   // l'horloge de chess.com : on s'y ajoute, on ne l'efface pas
+    const avant = etat.partie.getComment?.() ?? '';   // l'horloge du site : on s'y ajoute, on ne l'efface pas
     etat.partie.setHeader(etat.couleur === 'w' ? 'Black' : 'White', n.nom);
     etat.partie.setComment(`${avant && `${avant} `}Reprise : la suite est jouée par ${n.nom}, pas par l’adversaire d’origine.`);
   }
@@ -1164,7 +1173,7 @@ $('#bouton-abandon').addEventListener('click', () => {
   if (!etat.terminee && confirm('Abandonner la partie ?')) terminer({ abandon: true });
 });
 
-// ── Analyse : relire tes parties chess.com ───────────────────────────────────────────────────
+// ── Analyse : relire tes parties en ligne ───────────────────────────────────────────────────
 
 const formulaireImport = $('#formulaire-import');
 
@@ -1172,18 +1181,30 @@ const formulaireImport = $('#formulaire-import');
 function montrerChoixAnalyse(ouvert) {
   $('#import-choix').hidden = !ouvert;
   $('#bouton-autre').hidden = ouvert;
-  if (ouvert) formulaireImport.elements.pseudo.value = reglages.pseudo;
+  if (!ouvert) return;
+  formulaireImport.elements.site.replaceChildren(...optionsSites());
+  formulaireImport.elements.pseudo.value = reglages.pseudo;
+}
+
+// Un autre compte : son paquet et ses nouvelles parties restent à chercher, et la liste d'Analyse est
+// celle de l'ancien. La collection, elle, garde tout.
+function definirCompte(site, pseudo) {
+  if (site === reglages.site && pseudo === reglages.pseudo) return;
+  Object.assign(reglages, { site, pseudo });
+  ecrire(CLES.reglages, reglages);
+  ent.paquetLu = false;
+  if (collection) collection.synchro = 0;
+  $('#import-liste').replaceChildren();
 }
 
 async function chargerMesParties() {
   const pseudo = formulaireImport.elements.pseudo.value.trim();
   if (!pseudo) return;
-  Object.assign(reglages, { pseudo });
-  ecrire(CLES.reglages, reglages);
+  definirCompte(formulaireImport.elements.site.value, pseudo);
   $('#import-etat').textContent = 'Lecture de tes parties…';
   $('#import-liste').replaceChildren();
   try {
-    const parties = await chargerParties(pseudo);
+    const parties = await leSite().chargerParties(pseudo);
     $('#import-etat').textContent = parties.length
       ? 'Touche une partie : l’app la relit et juge tes coups.'
       : 'Aucune partie d’échecs classiques dans tes derniers mois.';
@@ -1196,7 +1217,7 @@ async function chargerMesParties() {
 
 // Les verdicts dans le PGN d'une partie relue, comme pour une partie jouée ici. `setComment` écrit sur la
 // position courante : on remonte la partie coup par coup pour commenter, puis on la rejoue telle quelle.
-// Le commentaire s'ajoute à l'horloge de chess.com, il ne la remplace pas.
+// Le commentaire s'ajoute à l'horloge du site, il ne la remplace pas.
 function commenterPgn(partie, retours) {
   const aCommenter = new Map(retours.filter(r => !BONS.includes(r.verdict)).map(r => [r.demiCoup, r]));
   const rejouer = [];
@@ -1218,7 +1239,7 @@ function commenterPgn(partie, retours) {
 async function importerPartie(partie) {
   // Relire remplace la partie de l'onglet : une reprise commencée et non finie serait perdue sans retour.
   if (!etat.terminee && etat.retours.length
-    && !confirm('Ta reprise en cours sera perdue. Relire cette partie chess.com ?')) return;
+    && !confirm('Ta reprise en cours sera perdue. Relire cette partie ?')) return;
   etat.id += 1;
   const id = etat.id;
   analyste.arreter();
@@ -1246,8 +1267,8 @@ async function importerPartie(partie) {
   }
   if (id !== etat.id) return;
   const ajoutes = await alimenter({
-    partie: partie.uuid, origine: 'chess.com', url: partie.url, fin: partie.fin.getTime(),
-    adversaire: `${partie.adversaire} (${partie.sonElo})`, couleur: partie.couleur, retours, pgn: partie.pgn, cadence: partie.cadence,
+    partie: partie.uuid, origine: partie.site, url: partie.url, fin: partie.fin.getTime(),
+    adversaire: adversaireFr(partie), couleur: partie.couleur, retours, pgn: partie.pgn, cadence: partie.cadence,
   });
   if (id !== etat.id) return;
   if (ajoutes) $('#import-etat').textContent = `${ajoutes} position${s(ajoutes)} ajoutée${s(ajoutes)} à ton entraînement.`;
@@ -1258,9 +1279,9 @@ async function importerPartie(partie) {
   await nouvellePartie({
     couleur: partie.couleur, elo: reglages.elo, gardeFou: reglages.gardeFou, pgn: commente.pgn(), retours,
     termine: {
-      texte: `Partie chess.com — ${resumeFr(partie)}`,
+      texte: `Partie ${SITES[partie.site].nom} — ${resumeFr(partie)}`,
       score: partie.score,
-      adversaire: `${partie.adversaire} (${partie.sonElo}), sur chess.com`,
+      adversaire: `${adversaireFr(partie)}, sur ${SITES[partie.site].nom}`,
     },
   });
 }
@@ -1356,7 +1377,7 @@ for (const bouton of document.querySelectorAll('.onglet')) bouton.addEventListen
 //
 // La collection vit dans le navigateur (CLES.exercices). Elle se remplit de trois façons : le paquet
 // préparé hors de l'app (exercices/<pseudo>.json, par outils/exercices.mjs), tes nouvelles parties
-// chess.com dépouillées ici, et chaque partie relue dans Analyse ou jouée dans Partie. Le calendrier et
+// chess.com ou Lichess dépouillées ici, et chaque partie relue dans Analyse ou jouée dans Partie. Le calendrier et
 // les règles sont dans exercices.js ; ici, l'échiquier et les mots.
 
 const PROFONDEUR_VERIF = PROFONDEUR_RAPIDE;   // une autre réponse que celle attendue : le moteur tranche
@@ -1418,7 +1439,7 @@ async function alimenter({ partie, origine, url = null, fin, adversaire = null, 
   try {
     const c = await chargerCollection();
     const n = ajouter(c, exercicesDePartie({ partie, origine, url, fin, adversaire, couleur, retours, pgn }), Date.now());
-    if (origine === 'chess.com') marquerPartie(c, partie, resumePartie({ retours, fin, origine, cadence }));
+    if (SITES[origine]) marquerPartie(c, partie, resumePartie({ retours, fin, origine, cadence }));
     enregistrerCollection();
     return n;
   } catch (erreur) {
@@ -1455,9 +1476,11 @@ function quitterEntrainement() {
   plateau.removeMarkers();
 }
 
-// Le paquet préparé hors de l'app, s'il y en a un pour ce pseudo. Ton suivi local n'est jamais touché.
+// Le paquet préparé hors de l'app, s'il y en a un pour ce pseudo — chess.com seulement : sur Lichess, le
+// même pseudo peut être quelqu'un d'autre. Ton suivi local n'est jamais touché.
 async function lirePaquet(pseudo) {
   ent.paquetLu = true;
+  if (reglages.site !== 'chess.com') return;
   await chargerCollection();
   let paquet;
   try {
@@ -1474,17 +1497,13 @@ async function lirePaquet(pseudo) {
   if (onglet === 'entrainement' && ent.vue === 'tableau') afficherTableau();
 }
 
-// Tes nouvelles parties chess.com, relues ici par l'analyste — vingt au plus par passage, les plus
+// Tes nouvelles parties en ligne, relues ici par l'analyste — vingt au plus par passage, les plus
 // récentes d'abord. Elle tourne en fond : une séance peut commencer pendant ce temps, le moteur fait
 // passer la vérification d'une réponse entre deux coups relus.
-async function synchroniser(saisi) {
+async function synchroniser(saisi, site = reglages.site) {
   const pseudo = saisi.trim();
   if (!pseudo || ent.synchro) return;
-  if (pseudo !== reglages.pseudo) {
-    Object.assign(reglages, { pseudo });
-    ecrire(CLES.reglages, reglages);
-    ent.paquetLu = false;
-  }
+  definirCompte(site, pseudo);
   const tache = (ent.synchro = { arret: false });
   const dire = texte => {
     ent.etatSynchro = texte;
@@ -1496,7 +1515,7 @@ async function synchroniser(saisi) {
     if (!ent.paquetLu) await lirePaquet(pseudo);
     dire('Recherche de tes nouvelles parties…');
     const c = await chargerCollection();
-    const parties = await partiesAAnalyser(pseudo, { deja: new Set(Object.keys(c.parties)), mois: MOIS_SYNCHRO, max: PARTIES_PAR_SYNCHRO });
+    const parties = await leSite().partiesAAnalyser(pseudo, { deja: new Set(Object.keys(c.parties)), mois: MOIS_SYNCHRO, max: PARTIES_PAR_SYNCHRO });
     if (!parties.length) {
       c.synchro = Date.now();
       enregistrerCollection();
@@ -1513,7 +1532,7 @@ async function synchroniser(saisi) {
       const retours = await analyserPartie(analyste, { pgn: p.pgn, couleur: p.couleur, arrete: () => tache.arret });
       if (tache.arret) break;   // une partie à moitié relue ne compte pas : elle sera reprise la prochaine fois
       ajoutes += await alimenter({
-        partie: p.uuid, origine: 'chess.com', url: p.url, fin: p.fin.getTime(), adversaire: `${p.adversaire} (${p.sonElo})`,
+        partie: p.uuid, origine: p.site, url: p.url, fin: p.fin.getTime(), adversaire: adversaireFr(p),
         couleur: p.couleur, retours, pgn: p.pgn, cadence: p.cadence,
       });
       relues++;
@@ -1545,7 +1564,7 @@ function quand(t) {
 
 function origineDe(ex) {
   const { origine, fin, adversaire, gardeFou } = ex.source;
-  const ou = origine === 'chess.com' ? 'sur chess.com' : 'ici';
+  const ou = SITES[origine] ? `sur ${SITES[origine].nom}` : 'ici';
   return [`Partie ${fin ? `du ${dateCourte(fin)} ` : ''}${ou}${adversaire ? `, contre ${adversaire}` : ''}`, gardeFou ? 'gaffe rattrapée par le garde-fou' : null]
     .filter(Boolean).join(' · ');
 }
@@ -1571,7 +1590,7 @@ function afficherTableau() {
     el('h2', { class: 'titre-carte' }, 'Tes gaffes, en exercices'),
     tous.length
       ? el('p', {}, `${dus ? `${dus} à revoir aujourd’hui` : 'Rien à revoir aujourd’hui'} · ${nouveaux} nouvelle${s(nouveaux)} · ${tous.length} en tout.`)
-      : el('p', {}, 'Ta collection est vide : donne ton pseudo chess.com ci-dessous, ou relis une partie dans Analyse.'),
+      : el('p', {}, 'Ta collection est vide : donne ton pseudo chess.com ou Lichess ci-dessous, ou relis une partie dans Analyse.'),
     ent.message ? el('p', { class: 'signal discret' }, ent.message) : null,
     el('div', { class: 'boutons gauche' },
       dus + nouveaux
@@ -1601,7 +1620,7 @@ function afficherTableau() {
 
   const semaines = progresParSemaine(c).filter(w => w.semaine > maintenant - 12 * 7 * JOUR);   // les trois derniers mois
   const progres = semaines.length ? el('article', { class: 'carte' },
-    el('h3', {}, 'Gaffes par partie chess.com'),
+    el('h3', {}, 'Gaffes par partie en ligne'),
     el('div', { class: 'historique-conteneur' }, el('table', { class: 'historique' },
       el('thead', {}, el('tr', {}, ['Semaine du', 'Parties', 'Gaffes / partie'].map(t => el('th', {}, t)))),
       el('tbody', {}, semaines.map(w => el('tr', {},
@@ -1611,14 +1630,16 @@ function afficherTableau() {
     el('small', {}, 'L’indicateur qui compte : il baisse avant que le classement monte.'),
   ) : null;
 
-  const champ = el('input', { type: 'text', value: reglages.pseudo, placeholder: 'ton pseudo', autocapitalize: 'none', spellcheck: 'false', 'aria-label': 'Ton pseudo chess.com' });
-  champ.addEventListener('keydown', e => { if (e.key === 'Enter') synchroniser(champ.value); });
+  const champ = el('input', { type: 'text', value: reglages.pseudo, placeholder: 'ton pseudo', autocapitalize: 'none', spellcheck: 'false', 'aria-label': 'Ton pseudo' });
+  const choixSite = el('select', { 'aria-label': 'Site où tu joues' }, optionsSites());
+  const chercher = () => synchroniser(champ.value, choixSite.value);
+  champ.addEventListener('keydown', e => { if (e.key === 'Enter') chercher(); });
   const synchro = el('article', { class: 'carte' },
-    el('h3', {}, 'Tes nouvelles parties chess.com'),
-    el('div', { class: 'champ-ligne' }, champ,
+    el('h3', {}, 'Tes nouvelles parties en ligne'),
+    el('div', { class: 'champ-ligne' }, choixSite, champ,
       ent.synchro
         ? el('button', { class: 'bouton discret', onclick: arreterSynchro }, 'Arrêter')
-        : el('button', { class: 'bouton discret', onclick: () => synchroniser(champ.value) }, 'Chercher')),
+        : el('button', { class: 'bouton discret', onclick: chercher }, 'Chercher')),
     el('p', { id: 'synchro-etat', class: 'doux' }, ent.etatSynchro),
     el('small', {}, `Cherchées toutes seules en ouvrant l’entraînement, au plus toutes les six heures. Chaque partie terminée des ${MOIS_SYNCHRO} derniers mois est relue une fois ; les parties relues dans Analyse et celles jouées ici comptent aussi.`),
   );

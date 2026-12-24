@@ -1,4 +1,4 @@
-const CACHE = 'coup-d-oeil-v15';
+const CACHE = 'coup-d-oeil-v16';
 // Tout est précaché, moteurs compris (.wasm, 7 Mo et 1,6 Mo) : sans eux l'app ne joue ni n'analyse hors-ligne.
 const ASSETS = [
   './',
@@ -9,6 +9,7 @@ const ASSETS = [
   './uci.js',
   './analyste.js',
   './chesscom.js',
+  './lichess.js',
   './exercices.js',
   './fairy.js',
   './manifest.json',

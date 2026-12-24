@@ -14,7 +14,7 @@ export const PARTIES_MAX = 20;    // parties proposées, de la plus récente à 
 export const normaliserPseudo = pseudo => pseudo.trim().replace(/^@/, '').toLowerCase();
 
 const CADENCES = { bullet: 'éclair', blitz: 'blitz', rapid: 'rapide', daily: 'par jour' };
-const NULLES = new Set(['agreed', 'repetition', 'stalemate', 'insufficient', '50move', 'timevsinsufficient']);
+const NULLES = new Set(['agreed', 'repetition', 'stalemate', 'insufficient', '50move', 'timevsinsufficient', 'draw']);
 const CAUSES = {
   checkmated: 'mat', resigned: 'abandon', timeout: 'au temps', abandoned: 'partie quittée',
   agreed: 'par accord', repetition: 'par répétition', stalemate: 'pat',
@@ -31,7 +31,7 @@ export function partieJouable(partie, pseudo) {
   if (!couleur) return null;
   const [moi, lui] = couleur === 'w' ? [partie.white, partie.black] : [partie.black, partie.white];
   return {
-    uuid: partie.uuid, url: partie.url, pgn: partie.pgn, couleur,
+    site: 'chess.com', uuid: partie.uuid, url: partie.url, pgn: partie.pgn, couleur,
     fin: new Date((partie.end_time ?? 0) * 1000),
     cadence: CADENCES[partie.time_class] ?? partie.time_class,
     adversaire: lui.username, sonElo: lui.rating, tonElo: moi.rating,
@@ -47,9 +47,12 @@ export function issueFr({ tonIssue }) {
   return cause ? `perdu, ${cause}` : 'perdu';
 }
 
+// Un adversaire anonyme (Lichess) n'a pas de classement.
+export const adversaireFr = ({ adversaire, sonElo }) => (sonElo ? `${adversaire} (${sonElo})` : adversaire);
+
 export function resumeFr(partie) {
   const date = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short' }).format(partie.fin);
-  return `${date} · ${partie.cadence} · contre ${partie.adversaire} (${partie.sonElo}) · ${issueFr(partie)}`;
+  return `${date} · ${partie.cadence} · contre ${adversaireFr(partie)} · ${issueFr(partie)}`;
 }
 
 export const trier = parties => [...parties].sort((a, b) => b.fin - a.fin);
