@@ -1,6 +1,138 @@
 {
  "editions": [
   {
+   "date": "2026-12-25",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-25T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Le patron d'OpenAI demande à l'État de limiter l'intelligence des IA",
+     "pour": "Vous deux",
+     "usage": "general",
+     "fait": "Sam Altman, patron d'OpenAI, écrit que les IA sont désormais plus intelligentes que les humains à certains égards. Il demande au gouvernement américain de fixer une limite à leurs capacités.",
+     "concretement": "Par exemple, c'est comme si les constructeurs de voitures réclamaient eux-mêmes une vitesse maximale fixée par la loi : les règles de demain pourraient changer les outils que vous utilisez au travail.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html",
+     "source": "Numerama"
+    },
+    {
+     "titre": "Cyberattaques : les demandes d'aide explosent chez Cloudflare",
+     "pour": "Alix",
+     "usage": "general",
+     "fait": "Cloudflare, société de sécurité sur internet, reçoit 3 000 % de demandes d'intervention en plus depuis début décembre. Des pirates utilisent des agents IA, c'est-à-dire des IA qui enchaînent les tâches seules, pour chercher des failles.",
+     "concretement": "Par exemple, si un client te demande si ses données sont à l'abri, tu peux lui rappeler qu'un outil automatique teste sans relâche les systèmes les moins protégés, y compris ceux réservés aux essais.",
+     "origine_exemple": "illustration",
+     "lien": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "ChatGPT crée désormais des bruitages, des musiques et des voix",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "OpenAI ajoute à ChatGPT la création de sons à partir d'une simple description : bruits d'ambiance, musiques sans paroles, voix de synthèse. C'est réservé aux abonnés payants, partout dans le monde.",
+     "concretement": "Vous pouvez demander le bruit d'une forte pluie, puis l'intensifier ou le décaler de trois secondes. Copier une voix existante est interdit.",
+     "origine_exemple": "article",
+     "lien": "https://siecledigital.fr/2026/12/24/chatgpt-sait-desormais-generer-des-bruitages-des-musiques-et-des-voix-a-partir-dun-simple-texte/",
+     "source": "Siècle Digital"
+    },
+    {
+     "titre": "L'appli de tâches Things se pilote désormais depuis ChatGPT et Claude",
+     "pour": "Côme",
+     "usage": "outil",
+     "fait": "Things, une appli de listes de tâches, s'ouvre aux assistants IA en version d'essai public. Tu peux leur demander de créer des tâches, d'organiser des projets ou de relire tes listes. Il faut d'abord mettre l'appli à jour.",
+     "concretement": "Par exemple, depuis ton téléphone, tu dictes à ton assistant d'ajouter « relire mes notes d'entretien » à ta liste, sans ouvrir l'appli.",
+     "origine_exemple": "illustration",
+     "lien": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Prêts aux centres de données : TD privée d'un allègement de réserves",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "Le régulateur bancaire canadien a refusé à la banque TD d'alléger ses réserves obligatoires sur un ensemble de prêts aux centres de données, ces bâtiments qui font tourner l'IA. L'opération ne remplissait pas ses exigences, selon des sources proches du dossier.",
+     "concretement": "Par exemple, si une banque cliente finance des centres de données, ces prêts pourraient lui coûter plus de réserves que prévu : un point à soulever dans tes missions.",
+     "origine_exemple": "illustration",
+     "lien": "https://www.americanbanker.com/external-article/regulators-block-td-from-capital-relief-on-data-center-loans",
+     "source": "American Banker"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Meta savait que ses réponses IA pouvaient détourner les lecteurs des sites",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "source": "The Verge"
+    },
+    {
+     "titre": "OpenAI reprend les tests de son IA qui écrivait des poèmes et se mariait",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "source": "The Verge"
+    },
+    {
+     "titre": "Anthropic aurait 900 milliards d'engagements d'achat, la BCE s'inquiète de la dette",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem9ERklUQXM4T3lXX1pfU1o2Z3YxNE1TTEVsSmsySnpJWU1ocjI0NFVZRTA5MDVyZ3pxdVAwTnRaRnpya0t0SXlVRE81czYtY3FkNDFiYm8tS3Q0N1E4SVg1U1JzZDZMczBITFFTVUluRDRqaGozWUZlcFkxRmZKdEs2TGtNb0du?oc=5",
+     "source": "InformatiqueNews"
+    },
+    {
+     "titre": "La Banque du Japon tient compte de l'IA pour ajuster ses taux d'intérêt",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnI4cy1SNDJ6UjZXYXlyaTFYUWVPMVNuX2VXYVAzeGpCNDRtUVJHbnJGRHh2RkRkNGVzVEN2SjBMRDQ5dVMybEg5SUNYY0ZxSXkzMUc2QVUtb05tQjhqYW1yTkhVUnVQVE9UdEJSY0JHZVpkeWkyakdHUkpIaC1NMXI5b2dDQzd4YVJUdGhmTlVYNlBERUNLMG1yT2FfUnNITEdWaU9rRQ?oc=5",
+     "source": "Vietnam.vn"
+    },
+    {
+     "titre": "Gemini peut fouiller tout l'historique de vos SMS sur Android, d'abord aux États-Unis",
+     "lien": "https://www.frandroid.com/marques/google/3376731_google-messages-souvre-a-gemini-lassistant-peut-desormais-parcourir-tout-votre-historique-de-sms",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Linux peut s'installer à côté de macOS sur la plupart des Mac, grâce à des agents IA",
+     "lien": "https://www.frandroid.com/marques/apple/3376927_nimporte-quel-mac-peut-desormais-faire-tourner-linux-et-cest-sans-surprise-grace-a-lia",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "Le gadget Rabbit R1 reçoit une grande mise à jour de son logiciel",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "source": "The Verge"
+    },
+    {
+     "titre": "L'agent Muse de Meta peut avoir sa propre adresse mail en France",
+     "lien": "https://www.frandroid.com/marques/meta/3377147_vous-pouvez-reserver-ladresse-muse-ai-de-votre-agent-muse-en-france",
+     "source": "Frandroid"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Synthèse vocale",
+     "theme": "ia",
+     "definition": "Technique qui fabrique une voix artificielle à partir d'un texte écrit.",
+     "exemple": "Un assistant lit à haute voix vos messages grâce à la synthèse vocale."
+    },
+    {
+     "terme": "Saisonnalité",
+     "theme": "data-bi",
+     "definition": "Variation régulière d'une courbe qui se répète à chaque période, comme chaque été ou chaque fin d'année.",
+     "exemple": "Les ventes de jouets montent chaque hiver : avant de conclure à un succès, on retire l'effet de la saisonnalité."
+    },
+    {
+     "terme": "Obligation",
+     "theme": "banque",
+     "definition": "Titre de dette : en l'achetant, on prête de l'argent à une entreprise ou à un État, qui le rembourse avec des intérêts.",
+     "exemple": "Un fonds achète une obligation d'une grande entreprise pour toucher des intérêts réguliers."
+    },
+    {
+     "terme": "Synchronisation",
+     "theme": "quotidien",
+     "definition": "Mise à jour automatique des mêmes données sur tous vos appareils.",
+     "exemple": "Une tâche ajoutée sur le téléphone apparaît aussitôt sur l'ordinateur grâce à la synchronisation."
+    },
+    {
+     "terme": "Capacité émergente",
+     "theme": "ia",
+     "definition": "Aptitude qu'une IA acquiert sans qu'on l'ait prévue, en devenant plus grosse ou mieux entraînée.",
+     "exemple": "Une IA entraînée à compléter des phrases se met à traduire, sans que personne le lui ait appris."
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "type": "jour",
    "rien_de_notable": false,
