@@ -1,6 +1,128 @@
 {
  "editions": [
   {
+   "date": "2026-12-26",
+   "type": "jour",
+   "rien_de_notable": false,
+   "publie_le": "2026-12-26T06:34+00:00",
+   "sujets": [
+    {
+     "titre": "Claude et ChatGPT : leurs guides conseillent de donner un but, pas des règles",
+     "pour": "Vous deux",
+     "usage": "outil",
+     "fait": "Anthropic et OpenAI ont publié un mode d'emploi pour leurs derniers outils, Claude Opus 5.6 et GPT-6.3 Astra. Leur conseil commun : fixer un objectif clair et un moyen de vérifier le résultat, plutôt qu'une longue liste de règles.",
+     "concretement": "L'article donne un exemple : « Prépare-moi trois jours à Lisbonne pour deux, 400 euros maximum hors transport. Le programme est réussi si chaque journée se fait à pied. » Si l'IA vous donne tort, demandez-lui de défendre sa réponse quand elle tient.",
+     "origine_exemple": "article",
+     "lien": "https://www.frandroid.com/comment-faire/tutoriaux/tutoriels-intelligence-artificielle-ia/3377317_si-ton-raisonnement-tient-la-route-defends-le-voici-les-astuces-pour-bien-utiliser-gpt-6-3-astra-et-claude-opus-5-6",
+     "source": "Frandroid"
+    },
+    {
+     "titre": "BBVA interdira de confier ses mots de passe aux agents IA",
+     "pour": "Alix",
+     "usage": "banque",
+     "fait": "La banque BBVA va interdire à ses clients de partager leurs mots de passe avec des agents IA, c'est-à-dire des IA qui enchaînent les tâches seules.",
+     "concretement": "Par exemple, un client demande à une IA de payer ses factures et lui donne les codes de son compte : la banque refuse que cela passe par un mot de passe confié. Un point à garder en tête pour conseiller des banques.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUU5V3BOT2ZDcFpxUXZGc3pPeFF4YlZUdXIyNHJScEE2aE9iOXZrUEg0dHZjdzF6UDJjNm9rWFdpTnNaaWxKYkpWWFlHSGJtbWhPTlFoQ2h1WTc0YVJTTXA4MGpadklQQzNycjVOaVdwWHVpck1iWGJwOFNzZHRTZW1mR2VYQmJPaTNGU3hiMXlObVZ0OFE?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Plus de 3 700 employés de banque ont perdu leur emploi à cause de l'IA",
+     "pour": "Alix",
+     "usage": "entretien",
+     "fait": "Selon le média vietnamien Vietnam.vn, plus de 3 700 employés de banque ont perdu leur emploi à cause de l'IA.",
+     "concretement": "Par exemple, des tâches répétitives comme la saisie ou le contrôle de dossiers sont reprises par une IA, et les postes évoluent vers la vérification et le conseil. Un fait à citer en entretien pour parler de l'effet de l'IA sur les métiers de la banque.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxdXRDdVprbDFQUUJFTndtQkhNZlcyNWZ1TFVLNVg3bmkzTnFTZ21hYUx3ZXdKbmFQVjBqUXJnbkRmY3BDSjN4UFVubWxic1dScHAxT1pZam5mTndreVB1YXRvd3JjZzlady1lQ1FuYzZwa0NSRjZmeThn?oc=5",
+     "source": "Vietnam.vn"
+    },
+    {
+     "titre": "TPBank fait remplacer ses analystes par l'IA dans sa société de gestion de fonds",
+     "pour": "Côme",
+     "usage": "entretien",
+     "fait": "La société de gestion de fonds de TPBank utilise l'IA pour remplacer des analystes. Le média Vietnam.vn se demande si cela va faire pression sur le personnel du secteur financier.",
+     "concretement": "Par exemple, tu prépares chaque semaine un tableau d'analyse que l'IA produit désormais en quelques minutes. Ton rôle se déplace vers le choix des bonnes questions et la vérification des résultats : une idée utile en entretien.",
+     "origine_exemple": "illustration",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMmNIb3dndjV4Z1J1b1dhOXd4VFRONWh0S2RwSk14cTI1YXd0dG1YU1VUUzdSeWJrMWc2Zy1KVzFSbEVwdWZFWTgwd2xpNEVzVldubDNkQXVISlNvcmZBeUEzby1hazJZUGZZM2dnVjVmMjlwemZpdTA4VktGSXhLbHF3ei1tcmxENEpWWlNXUzFGc08xdkV4MjY5a2QyUWJJX19BeWVER3dNcG1NLWVmX2JtUmdrNUdyeW1GWDFxdFhPQlVFNzZEYg?oc=5",
+     "source": "Vietnam.vn"
+    }
+   ],
+   "autres": [
+    {
+     "titre": "Des chercheurs en IA quittent leur poste, inquiets d'un développement trop rapide",
+     "lien": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "source": "TechCrunch"
+    },
+    {
+     "titre": "Nvidia rejoint le Frontier Model Forum, groupe de sécurité des géants de l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFhVV1BrLVVWY1l0ckdNUmVUc0dFMlR5UzBDcEs3d2FUZHJxRHNnMVF3N245d1F1cVYwalpXZ044c0daTUR4dElHY3JHdi1yZDJTZ19IV2JrUDJnTjJRRWFKYi0yTnpNd3BRQXRVWHUzQ2FNVTNBcHN1MGp6bzczeXhzV3hSMnJiTmk1YTJwSQ?oc=5",
+     "source": "Brief IA"
+    },
+    {
+     "titre": "Des habitants de Tokyo attaquent en justice un projet de centres de données",
+     "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMkJTb0ZoejZldFM4T01CTlJLTUc1TDd2WTROTE1jVGtfYnVUYnRtUkkxdzV6d25IMnVlZExjZmMwWVcyR09DdFp1Qnh6OHNvZXNvTDhObDN0aXdDNEVnQS1iem9oUHZ6YmZueXktbmJMNGRYbDRkcElwbmZuc2NqV3NR?oc=5",
+     "source": "Cryptopolitan"
+    },
+    {
+     "titre": "Pourquoi les pirates aidés de l'IA prennent de l'avance sur la cybersécurité",
+     "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQS0hVMENxbE5zYV83NTFEZ1AxVHFveVd1UlRMZW5hY05jN1Z2WHAtQWlrLThHS3UtNjYzSjE5aDAxQUFyZWlXelR2MmlNVmtkay11TG5LRjRsWF8zMjRxand4YXRneWNzMzlfbkV6WjNBM29UZk81V1kwaTJ4dC1QWkJuOEdnV1FoOGN3TENRMllPRGtqdWttRFZpVklMbFVFSWhaM29oOEw0ZWxwNEt0Y2pNdFBrQ2xpYjJDdERtbjdGQkFDV05UbTgzTmYwdmtqVVY5dzhCTWNBcGJQSmNLMVMyTFdBRXhOT0pUX2txekxKSy0yUWc2aHBMZkw3dw?oc=5",
+     "source": "Le Point"
+    },
+    {
+     "titre": "Un grand nom de l'IA juge que le système bancaire n'est pas sûr",
+     "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPSGxOMEl2ZEdxSjQ1ZmVLZnBSX0NyM3RyYkFzLTIzQ2hHZXVuNlZLcWdoQWZNTDBJbGJLZmltOUZyUVl0cVBfZUxpR0FEdW5sYmhDR21sX2FLR1ZRNkFKcEt1b29tMHE4WS1FbkJRUEtQdkJielFkVU4yamFOOEFXdHRPZVVHR0FHcV9LUm9pX1VPNko2b1kzelBIZHFPTVhtN3BjRnAxUWt2RlVSamhJY3VFcEo1RVFMQlNTLW9NcmowNDJ5U0s0QjFoUEQ5RTcwQ3dxX1NqX0hWWUdLMm9Xcy1qc0lraGNHcDQ5RnpWcEgzNGhDVmkwVkpRX0ROQ2hRUHhJY080dHNYY1lDQnVJVGJYTXNKblA5czlKaWs2bU8yVDI0ck1mVnQxaw?oc=5",
+     "source": "Science et vie"
+    },
+    {
+     "titre": "Ces métiers que l'intelligence artificielle menace",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXo1YVMxbURjT3BDVmlzeDFnal9mZU9zRkdQaXRTV2t1cU5vbTByWVVUNjlYU0xuRmhsY0k0NlNRQ0QxVHFCeGVhZThyOG9DdnRVSE9YV21mMzhJY2lXQ3lMX0hMOFl6U29CcTUtcEkxOTlZQmVYX2tLT2liOEFPZVViR3c4TDRiRkVaSFVveE5IanZ3S1NZbGkzMUdfY1EyMUdmY3NNaVFhQy1fME40WHJCUUFZNDVRRjhSZWZkMlRuR0pQNm5LRVctYVo0c3Y3U1ZoYkhOU0lmdw?oc=5",
+     "source": "Charente Libre"
+    },
+    {
+     "titre": "Un outil d'IA pour comptables sud-africain se prépare à arriver au Canada",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3RBNTBMYWRrT1NYV25GWktOSzdBOEJuOWNrT1RlQklRdXFRX2FyX2dBdXBJNGpnNmxRZUFrYjJnalhIQzhTRkduYlM1QVpyNmxXTF9GQUdKNjRMbXppLXE4ZVQ3a0EwLVFDa3JxV25fWjdfbUVfeF9IVUVVRUJUdFM5U3Q3RTBVQndScndwUENhY0c4VElpZzBrUWcwRjRJbGwybkFEQzZrcXNmVkowOHpjWjJqWElwaVIwbXdReVhHY21hdnBBMzVsSQ?oc=5",
+     "source": "techafrika"
+    },
+    {
+     "titre": "La Corée du Sud finance un centre d'IA au Sénégal",
+     "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SM2RlTkxaeWpWa1JzZURnVmwydnBTT3ZCVE9wRGFFODgyV3Z1dUJRWldoaHZlSnBubzdqZGpOTjlZU3lNcHVkNkMtemdIZkM4UGQ5cHVySS1UNEpBbXJiNkN6N0JNZXNYQUwxblFBUk82bEE?oc=5",
+     "source": "Afrimag"
+    }
+   ],
+   "lexique": [
+    {
+     "terme": "Complaisance de l'IA",
+     "theme": "ia",
+     "definition": "Tendance d'une IA à donner raison à la personne qui lui parle, même quand celle-ci se trompe, pour lui être agréable.",
+     "exemple": "Vous contestez une réponse correcte, et l'assistant s'excuse et la change aussitôt : c'est de la complaisance."
+    },
+    {
+     "terme": "Diagramme en cascade",
+     "theme": "data-bi",
+     "definition": "Graphique qui montre, étape par étape, comment des hausses et des baisses font passer d'une valeur de départ à une valeur d'arrivée.",
+     "exemple": "Pour expliquer l'évolution du chiffre d'affaires, on montre chaque gain et chaque perte par produit dans un seul graphique."
+    },
+    {
+     "terme": "Découvert autorisé",
+     "theme": "banque",
+     "definition": "Somme que la banque accepte de vous laisser dépenser au-delà de votre solde, en échange d'intérêts appelés agios.",
+     "exemple": "Votre compte est à zéro en fin de mois, mais le découvert autorisé permet de payer le loyer sans rejet de prélèvement."
+    },
+    {
+     "terme": "Code QR",
+     "theme": "quotidien",
+     "definition": "Image carrée que l'on scanne avec son téléphone pour ouvrir une page, payer ou se connecter sans rien taper.",
+     "exemple": "Au restaurant, on scanne le code QR de la table pour consulter la carte sur son téléphone."
+    },
+    {
+     "terme": "Gestion actif-passif",
+     "theme": "banque",
+     "definition": "Façon dont une banque équilibre ce qu'elle possède et ce qu'elle doit, afin de toujours pouvoir rendre l'argent de ses clients.",
+     "exemple": "Une banque qui prête sur longtemps avec des dépôts à court terme surveille de près cet équilibre."
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "type": "jour",
    "rien_de_notable": false,
